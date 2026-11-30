@@ -13,22 +13,36 @@
   "pipe_name": "\\\\.\\pipe\\ValorMortis_Trainer",
   "cheats": [
     {
-      "id": "inf_health",
-      "name": "Vida Infinita",
-      "hotkey": "NUMPAD 1",
-      "type": "toggle",
-      "enabled": false,
-      "category": "Jogador",
-      "description": "Mantém a vida do personagem no valor máximo impedindo o dano."
+      "id": "save_pos",
+      "name": "Salvar Posição (Save Location)",
+      "hotkey": "F5",
+      "type": "action",
+      "category": "Teleporte",
+      "description": "Salva as coordenadas tridimensionais (X, Y, Z) exatas da posição atual do jogador."
     },
     {
-      "id": "inf_ammo",
-      "name": "Munição Infinita",
-      "hotkey": "NUMPAD 2",
-      "type": "toggle",
-      "enabled": false,
-      "category": "Combate",
-      "description": "Impede o consumo de munição nas armas de fogo."
+      "id": "teleport",
+      "name": "Teleporte para Ponto Salvo",
+      "hotkey": "F6",
+      "type": "action",
+      "category": "Teleporte",
+      "description": "Teleporta instantaneamente o jogador para as coordenadas previamente salvas na memória com margem de segurança vertical."
+    },
+    {
+      "id": "undo_teleport",
+      "name": "Desfazer Último Teleporte",
+      "hotkey": "F7",
+      "type": "action",
+      "category": "Teleporte",
+      "description": "Retorna o jogador para a posição imediatamente anterior ao último teleporte realizado."
+    },
+    {
+      "id": "teleport_up",
+      "name": "Teleporte para Cima (+3 Metros)",
+      "hotkey": "F8",
+      "type": "action",
+      "category": "Teleporte",
+      "description": "Eleva a posição do jogador verticalmente em 3 metros (+300 unidades), útil para ultrapassar obstáculos ou desatolar."
     }
   ],
   "ea_offer_id": null,
@@ -37,6 +51,6 @@
     "steam",
     "epic"
   ],
-  "metadata_version": 2,
-  "updated_at": "2026-10-24T00:00:00.000Z"
+  "metadata_version": 3,
+  "updated_at": "2026-11-30T20:00:00.000Z"
 }
