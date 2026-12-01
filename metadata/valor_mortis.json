@@ -28,7 +28,16 @@
       "type": "action",
       "actionText": "Teleportar",
       "category": "Teleporte",
-      "description": "Teleporta instantaneamente o jogador para as coordenadas previamente salvas na memória com estabilização de inércia."
+      "description": "Teleporta instantaneamente o jogador para as coordenadas previamente salvas na memória."
+    },
+    {
+      "id": "inf_jumps",
+      "name": "Pulos Infinitos (Infinite Jumps)",
+      "hotkey": "F7",
+      "type": "toggle",
+      "enabled": false,
+      "category": "Movimentação",
+      "description": "Permite pular infinitamente no ar sem limites (altera JumpMaxCount para 999 e restaura para 1 ao desativar)."
     }
   ],
   "ea_offer_id": null,
@@ -37,6 +46,6 @@
     "steam",
     "epic"
   ],
-  "metadata_version": 4,
-  "updated_at": "2026-11-30T22:30:00.000Z"
+  "metadata_version": 5,
+  "updated_at": "2026-12-01T10:15:00.000Z"
 }
