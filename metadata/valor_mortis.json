@@ -14,7 +14,7 @@
   "cheats": [
     {
       "id": "save_pos",
-      "name": "Salvar Posição (Save Location)",
+      "name": "Salvar Posição",
       "hotkey": "F5",
       "type": "action",
       "actionText": "Salvar",
@@ -32,7 +32,7 @@
     },
     {
       "id": "inf_jumps",
-      "name": "Pulos Infinitos (Infinite Jumps)",
+      "name": "Pulos Infinitos",
       "hotkey": "F7",
       "type": "toggle",
       "enabled": false,
