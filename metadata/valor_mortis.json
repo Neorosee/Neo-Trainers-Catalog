@@ -14,7 +14,7 @@
   "cheats": [
     {
       "id": "save_pos",
-      "name": "Salvar Posição",
+      "name": "Salvar Posição (Save Location)",
       "hotkey": "F5",
       "type": "action",
       "actionText": "Salvar",
@@ -32,12 +32,21 @@
     },
     {
       "id": "inf_jumps",
-      "name": "Pulos Infinitos",
+      "name": "Pulos Infinitos (Infinite Jumps)",
       "hotkey": "F7",
       "type": "toggle",
       "enabled": false,
       "category": "Movimentação",
       "description": "Permite pular infinitamente no ar sem limites (altera JumpMaxCount para 999 e restaura para 1 ao desativar)."
+    },
+    {
+      "id": "inf_ammo",
+      "name": "Munição Infinita (Infinite Ammo)",
+      "hotkey": "F8",
+      "type": "toggle",
+      "enabled": false,
+      "category": "Armas",
+      "description": "Mantém o pente (100) e a reserva (999) de munição da Pistola e do Rifle sempre cheios."
     }
   ],
   "ea_offer_id": null,
@@ -46,6 +55,6 @@
     "steam",
     "epic"
   ],
-  "metadata_version": 5,
-  "updated_at": "2026-12-01T10:15:00.000Z"
+  "metadata_version": 6,
+  "updated_at": "2026-12-01T15:38:00.000Z"
 }
