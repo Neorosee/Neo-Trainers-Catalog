@@ -14,16 +14,25 @@
   "cheats": [
     {
       "id": "inf_weapon_durability",
-      "name": "Durabilidade da Arma Ilimitada",
+      "name": "Durabilidade da Arma Ilimitada (Infinite Weapon Durability)",
       "hotkey": "NUMPAD 1",
       "type": "toggle",
       "enabled": false,
       "category": "Armas",
-      "description": ""
+      "description": "Mantém a durabilidade das armas corpo a corpo sempre em 100% (30.0), impedindo o desgaste ou quebra."
+    },
+    {
+      "id": "inf_weapon_mod_durability",
+      "name": "Durabilidade Ilimitada de Mods de Armas (Infinite Weapon Mod Durability)",
+      "hotkey": "NUMPAD 2",
+      "type": "toggle",
+      "enabled": false,
+      "category": "Armas",
+      "description": "Impede o desgaste da durabilidade dos mods acoplados às armas (como silenciadores), mantendo sempre no valor máximo."
     },
     {
       "id": "exp_multiplier",
-      "name": "Multiplicador de Experiência",
+      "name": "Multiplicador de Experiência (XP Multiplier)",
       "type": "slider",
       "value": 2.0,
       "defaultValue": 1.0,
@@ -33,7 +42,7 @@
       "hotkeyUp": "Shift+F2",
       "hotkeyDown": "Ctrl+F2",
       "category": "Jogador",
-      "description": ""
+      "description": "Multiplica a experiência (XP) recebida pelo jogador (1.0 padrão, 2.0x padrão do mod, até 9999.9x)."
     }
   ],
   "ea_offer_id": null,
@@ -42,6 +51,6 @@
     "steam",
     "epic"
   ],
-  "metadata_version": 4,
-  "updated_at": "2026-12-02T21:40:00.000Z"
+  "metadata_version": 5,
+  "updated_at": "2026-12-02T23:41:00.000Z"
 }
