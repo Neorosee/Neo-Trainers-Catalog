@@ -14,16 +14,16 @@
   "cheats": [
     {
       "id": "inf_weapon_durability",
-      "name": "Durabilidade da Arma Ilimitada (Infinite Weapon Durability)",
+      "name": "Durabilidade da Arma Ilimitada",
       "hotkey": "NUMPAD 1",
       "type": "toggle",
       "enabled": false,
       "category": "Armas",
-      "description": "Mantém a durabilidade das armas corpo a corpo sempre em 100% (30.0), impedindo o desgaste ou quebra."
+      "description": ""
     },
     {
       "id": "exp_multiplier",
-      "name": "Multiplicador de Experiência (XP Multiplier)",
+      "name": "Multiplicador de Experiência",
       "type": "slider",
       "value": 2.0,
       "defaultValue": 1.0,
@@ -33,7 +33,7 @@
       "hotkeyUp": "Shift+F2",
       "hotkeyDown": "Ctrl+F2",
       "category": "Jogador",
-      "description": "Multiplica a experiência (XP) recebida pelo jogador (1.0 padrão, 2.0x padrão do mod, até 9999.9x)."
+      "description": ""
     }
   ],
   "ea_offer_id": null,
