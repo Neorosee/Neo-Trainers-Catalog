@@ -20,6 +20,20 @@
       "enabled": false,
       "category": "Armas",
       "description": "Mantém a durabilidade das armas corpo a corpo sempre em 100% (30.0), impedindo o desgaste ou quebra."
+    },
+    {
+      "id": "exp_multiplier",
+      "name": "Multiplicador de Experiência (XP Multiplier)",
+      "type": "slider",
+      "value": 2.0,
+      "defaultValue": 1.0,
+      "min": 1.0,
+      "max": 9999.9,
+      "step": 0.1,
+      "hotkeyUp": "Shift+F2",
+      "hotkeyDown": "Ctrl+F2",
+      "category": "Jogador",
+      "description": "Multiplica a experiência (XP) recebida pelo jogador (1.0 padrão, 2.0x padrão do mod, até 9999.9x)."
     }
   ],
   "ea_offer_id": null,
@@ -28,6 +42,6 @@
     "steam",
     "epic"
   ],
-  "metadata_version": 3,
-  "updated_at": "2026-12-02T21:15:00.000Z"
+  "metadata_version": 4,
+  "updated_at": "2026-12-02T21:40:00.000Z"
 }
