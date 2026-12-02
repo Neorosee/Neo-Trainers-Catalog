@@ -5,52 +5,21 @@
   "process_name": "DaysGone.exe",
   "version": "1.0.0",
   "cover_url": "https://images.unsplash.com/photo-1509198397868-475647b2a1e5?q=80&w=800&auto=format&fit=crop",
+  "poster_url": "https://images.unsplash.com/photo-1509198397868-475647b2a1e5?q=80&w=800&auto=format&fit=crop",
+  "banner_url": "https://images.unsplash.com/photo-1509198397868-475647b2a1e5?q=80&w=800&auto=format&fit=crop",
   "dll_url": "https://api.github.com/repos/Neorosee/Neo-Trainers-DLLS/releases/tags/V1.0.0",
   "dll_asset_name": "DaysGoneMod.dll",
   "sha256": "bypass",
   "pipe_name": "\\\\.\\pipe\\DaysGone_Trainer",
   "cheats": [
     {
-      "id": "inf_health",
-      "name": "Vida Infinita",
+      "id": "inf_weapon_durability",
+      "name": "Durabilidade da Arma Ilimitada (Infinite Weapon Durability)",
       "hotkey": "NUMPAD 1",
+      "type": "toggle",
       "enabled": false,
-      "category": "Jogador"
-    },
-    {
-      "id": "inf_stamina",
-      "name": "Estamina Infinita",
-      "hotkey": "NUMPAD 2",
-      "enabled": false,
-      "category": "Jogador"
-    },
-    {
-      "id": "inf_bike_fuel",
-      "name": "Gasolina Infinita da Moto",
-      "hotkey": "NUMPAD 3",
-      "enabled": false,
-      "category": "Veículos"
-    },
-    {
-      "id": "inf_bike_dur",
-      "name": "Durabilidade Infinita da Moto",
-      "hotkey": "NUMPAD 4",
-      "enabled": false,
-      "category": "Veículos"
-    },
-    {
-      "id": "inf_ammo",
-      "name": "Munição Infinita",
-      "hotkey": "NUMPAD 5",
-      "enabled": false,
-      "category": "Armas"
-    },
-    {
-      "id": "one_hit_kill",
-      "name": "Morte com 1 Golpe",
-      "hotkey": "NUMPAD 6",
-      "enabled": false,
-      "category": "Combate"
+      "category": "Armas",
+      "description": "Mantém a durabilidade das armas corpo a corpo sempre em 100% (30.0), impedindo o desgaste ou quebra."
     }
   ],
   "ea_offer_id": null,
@@ -58,5 +27,7 @@
   "supported_platforms": [
     "steam",
     "epic"
-  ]
+  ],
+  "metadata_version": 3,
+  "updated_at": "2026-12-02T21:15:00.000Z"
 }
