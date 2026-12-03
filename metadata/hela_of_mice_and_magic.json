@@ -1,0 +1,42 @@
+{
+  "id": "hela_of_mice_and_magic",
+  "title": "Hela: of Mice & Magic",
+  "steam_appid": 3161310,
+  "process_name": "Hela-Win64-Shipping.exe",
+  "version": "1.0.0",
+  "cover_url": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/3161310/library_600x900_2x.jpg",
+  "poster_url": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/3161310/library_600x900_2x.jpg",
+  "banner_url": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/3161310/header.jpg",
+  "dll_url": "https://api.github.com/repos/Neorosee/Neo-Trainers-DLLS/releases/tags/V1.0.0",
+  "dll_asset_name": "HelaofMiceandMagicMod.dll",
+  "sha256": "bypass",
+  "pipe_name": "\\\\.\\pipe\\HelaofMiceandMagic_Trainer",
+  "cheats": [
+    {
+      "id": "save_pos",
+      "name": "Salvar Posição (Save Location)",
+      "hotkey": "F5",
+      "type": "action",
+      "actionText": "Salvar",
+      "category": "Teleporte",
+      "description": "Salva as coordenadas tridimensionais (X, Y, Z) exatas da posição atual do jogador."
+    },
+    {
+      "id": "teleport",
+      "name": "Teleporte para Ponto Salvo",
+      "hotkey": "F6",
+      "type": "action",
+      "actionText": "Teleportar",
+      "category": "Teleporte",
+      "description": "Teleporta instantaneamente o jogador para as coordenadas previamente salvas na memória."
+    }
+  ],
+  "ea_offer_id": null,
+  "epic_app_name": null,
+  "supported_platforms": [
+    "steam",
+    "epic"
+  ],
+  "metadata_version": 1,
+  "updated_at": "2026-12-03T10:25:00.000Z"
+}
