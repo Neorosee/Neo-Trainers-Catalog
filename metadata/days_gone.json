@@ -31,6 +31,15 @@
       "description": "Impede o desgaste da durabilidade dos mods acoplados às armas (como silenciadores), mantendo sempre no valor máximo."
     },
     {
+      "id": "inf_stamina",
+      "name": "Estamina Ilimitada (Infinite Stamina)",
+      "hotkey": "NUMPAD 3",
+      "type": "toggle",
+      "enabled": false,
+      "category": "Jogador",
+      "description": "Mantém a estamina do jogador sempre cheia ao correr, esquivar ou atacar corpo a corpo."
+    },
+    {
       "id": "exp_multiplier",
       "name": "Multiplicador de Experiência (XP Multiplier)",
       "type": "slider",
@@ -51,6 +60,6 @@
     "steam",
     "epic"
   ],
-  "metadata_version": 5,
-  "updated_at": "2026-12-02T23:41:00.000Z"
+  "metadata_version": 6,
+  "updated_at": "2026-12-03T00:42:00.000Z"
 }
