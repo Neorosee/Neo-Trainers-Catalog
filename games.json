@@ -1,10 +1,10 @@
 [
   {
-    "id": "gta_vc",
+    "id": "gta_vcdefinitive",
     "title": "Grand Theft Auto: Vice City Definitive Edition",
-    "config_url": "https://raw.githubusercontent.com/Neorosee/Neo-Trainers-Catalog/main/metadata/gta_vc.json",
-    "metadata_version": 2,
-    "updated_at": "2026-10-20T00:46:24.479Z"
+    "config_url": "https://raw.githubusercontent.com/Neorosee/Neo-Trainers-Catalog/main/metadata/gta_vcdefinitive.json",
+    "metadata_version": 3,
+    "updated_at": "2026-12-06T19:22:00.000Z"
   },
   {
     "id": "gta_sa",
@@ -183,4 +183,16 @@
   },
   {
     "id": "hela_of_mice_and_magic",
-    "title":
+    "title": "Hela: of Mice & Magic",
+    "config_url": "https://raw.githubusercontent.com/Neorosee/Neo-Trainers-Catalog/main/metadata/hela_of_mice_and_magic.json",
+    "metadata_version": 1,
+    "updated_at": "2026-12-03T10:25:00.000Z"
+  },
+  {
+    "id": "cronos_the_new_dawn",
+    "title": "Cronos: The New Dawn",
+    "config_url": "https://raw.githubusercontent.com/Neorosee/Neo-Trainers-Catalog/main/metadata/cronos_the_new_dawn.json",
+    "metadata_version": 2,
+    "updated_at": "2026-12-05T23:52:00.000Z"
+  }
+]
