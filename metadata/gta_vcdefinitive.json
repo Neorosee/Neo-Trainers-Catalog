@@ -33,6 +33,20 @@
       "enabled": false,
       "category": "Missões",
       "description": "Congela o cronômetro durante desafios Rampage e missões cronometradas."
+    },
+    {
+      "id": "set_money",
+      "name": "Definir Dinheiro (Set Money)",
+      "hotkey": "NUMPAD 3",
+      "type": "action_input",
+      "actionText": "APPLY",
+      "value": 100000,
+      "defaultValue": 100000,
+      "min": 0,
+      "max": 99999999,
+      "step": 1,
+      "category": "Economia",
+      "description": "Define o dinheiro desejado sem congelar o valor. Digite a quantia e clique em APPLY ou pressione NUMPAD 3; depois disso você pode ganhar e gastar dinheiro normalmente no jogo."
     }
   ],
   "ea_offer_id": null,
@@ -41,6 +55,6 @@
     "steam",
     "epic"
   ],
-  "metadata_version": 3,
-  "updated_at": "2026-12-06T19:22:00.000Z"
+  "metadata_version": 4,
+  "updated_at": "2026-12-06T23:36:00.000Z"
 }
