@@ -56,6 +56,15 @@
       "enabled": false,
       "category": "Armas",
       "description": "Mantém o pente (100) e a reserva (1099) de munição sempre cheios ao atirar."
+    },
+    {
+      "id": "freeze_clock",
+      "name": "Congelar Relógio do Jogo (Freeze Game Clock)",
+      "hotkey": "NUMPAD 5",
+      "type": "toggle",
+      "enabled": false,
+      "category": "Mundo",
+      "description": "Congela o relógio do jogo no horário atual para missões ou exploração sem o tempo passar."
     }
   ],
   "ea_offer_id": null,
@@ -64,6 +73,6 @@
     "steam",
     "epic"
   ],
-  "metadata_version": 5,
-  "updated_at": "2026-12-07T20:22:00.000Z"
+  "metadata_version": 6,
+  "updated_at": "2026-12-07T21:23:00.000Z"
 }
