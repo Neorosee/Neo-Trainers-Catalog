@@ -1,0 +1,51 @@
+{
+  "id": "phantom_blade_zero",
+  "title": "Phantom Blade Zero",
+  "steam_appid": 4115450,
+  "process_name": "PBZ.exe",
+  "version": "1.0.0",
+  "cover_url": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/4115450/library_600x900_2x.jpg",
+  "poster_url": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/4115450/library_600x900_2x.jpg",
+  "banner_url": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/4115450/header.jpg",
+  "dll_url": "https://api.github.com/repos/Neorosee/Neo-Trainers-DLLS/releases/tags/V1.0.0",
+  "dll_asset_name": "PhantomBladeZeroMod.dll",
+  "sha256": "bypass",
+  "pipe_name": "\\\\.\\pipe\\PhantomBladeZero_Trainer",
+  "cheats": [
+    {
+      "id": "save_pos",
+      "name": "Salvar Posição (Save Location)",
+      "hotkey": "F5",
+      "type": "action",
+      "actionText": "Salvar",
+      "category": "Teleporte",
+      "description": "Salva as coordenadas tridimensionais (X, Y, Z) exatas da posição atual do jogador."
+    },
+    {
+      "id": "teleport",
+      "name": "Teleporte para Ponto Salvo",
+      "hotkey": "F6",
+      "type": "action",
+      "actionText": "Teleportar",
+      "category": "Teleporte",
+      "description": "Teleporta instantaneamente o jogador para as coordenadas previamente salvas na memória."
+    },
+    {
+      "id": "undo_teleport",
+      "name": "Desfazer Teleporte (Undo Teleport)",
+      "hotkey": "F7",
+      "type": "action",
+      "actionText": "Voltar",
+      "category": "Teleporte",
+      "description": "Retorna o jogador para a posição onde ele estava antes do último teleporte."
+    }
+  ],
+  "ea_offer_id": null,
+  "epic_app_name": null,
+  "supported_platforms": [
+    "steam",
+    "epic"
+  ],
+  "metadata_version": 1,
+  "updated_at": "2026-12-07T16:10:00.000Z"
+}
