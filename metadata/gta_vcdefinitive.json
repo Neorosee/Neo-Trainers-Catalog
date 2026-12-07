@@ -47,6 +47,15 @@
       "step": 1,
       "category": "Economia",
       "description": "Define o dinheiro desejado sem congelar o valor. Digite a quantia e clique em APPLY ou pressione NUMPAD 3; depois disso você pode ganhar e gastar dinheiro normalmente no jogo."
+    },
+    {
+      "id": "inf_ammo",
+      "name": "Munição Infinita (Infinite Ammo)",
+      "hotkey": "NUMPAD 4",
+      "type": "toggle",
+      "enabled": false,
+      "category": "Armas",
+      "description": "Mantém o pente (100) e a reserva (1099) de munição sempre cheios ao atirar."
     }
   ],
   "ea_offer_id": null,
@@ -55,6 +64,6 @@
     "steam",
     "epic"
   ],
-  "metadata_version": 4,
-  "updated_at": "2026-12-06T23:36:00.000Z"
+  "metadata_version": 5,
+  "updated_at": "2026-12-07T20:22:00.000Z"
 }
