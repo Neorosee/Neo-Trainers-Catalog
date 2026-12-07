@@ -194,5 +194,12 @@
     "config_url": "https://raw.githubusercontent.com/Neorosee/Neo-Trainers-Catalog/main/metadata/cronos_the_new_dawn.json",
     "metadata_version": 2,
     "updated_at": "2026-12-05T23:52:00.000Z"
+  },
+  {
+    "id": "phantom_blade_zero",
+    "title": "Phantom Blade Zero",
+    "config_url": "https://raw.githubusercontent.com/Neorosee/Neo-Trainers-Catalog/main/metadata/phantom_blade_zero.json",
+    "metadata_version": 1,
+    "updated_at": "2026-12-07T16:10:00.000Z"
   }
 ]
