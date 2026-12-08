@@ -12,34 +12,34 @@
   "cheats": [
     {
       "id": "inf_health",
-      "name": "Vida Infinita",
+      "name": "Vida Infinita (Infinite Health)",
       "hotkey": "NUMPAD 1",
       "type": "toggle",
       "enabled": false,
       "category": "Jogador",
-      "description": ""
+      "description": "Mantém a vida do jogador sempre no máximo (22222.0) de forma independente."
     },
     {
       "id": "inf_armor",
-      "name": "Colete Infinito",
+      "name": "Colete Infinito (Infinite Armor)",
       "hotkey": "NUMPAD 2",
       "type": "toggle",
       "enabled": false,
       "category": "Jogador",
-      "description": ""
+      "description": "Mantém o colete do jogador sempre no máximo (223.0) de forma independente."
     },
     {
       "id": "inf_stamina",
-      "name": "Stamina Infinita",
+      "name": "Stamina Infinita (Infinite Stamina)",
       "hotkey": "NUMPAD 6",
       "type": "toggle",
       "enabled": false,
       "category": "Jogador",
-      "description": ""
+      "description": "Impede a redução da stamina ao correr para correr sem se cansar."
     },
     {
       "id": "set_money",
-      "name": "Definir Dinheiro",
+      "name": "Definir Dinheiro (Set Money)",
       "hotkey": "NUMPAD 3",
       "type": "action_input",
       "actionText": "APPLY",
@@ -49,29 +49,29 @@
       "max": 99999999,
       "step": 1,
       "category": "Economia",
-      "description": ""
+      "description": "Define o dinheiro desejado sem congelar o valor. Digite a quantia e clique em APPLY ou pressione NUMPAD 3; depois disso você pode ganhar e gastar dinheiro normalmente no jogo."
     },
     {
       "id": "inf_ammo",
-      "name": "Munição Infinita",
+      "name": "Munição Infinita (Infinite Ammo)",
       "hotkey": "NUMPAD 4",
       "type": "toggle",
       "enabled": false,
       "category": "Armas",
-      "description": ""
+      "description": "Mantém o pente (100) e a reserva (1099) de munição sempre cheios ao atirar."
     },
     {
       "id": "freeze_clock",
-      "name": "Congelar Relógio do Jogo",
+      "name": "Congelar Relógio do Jogo (Freeze Game Clock)",
       "hotkey": "NUMPAD 5",
       "type": "toggle",
       "enabled": false,
       "category": "Mundo",
-      "description": ""
+      "description": "Congela o relógio do jogo no horário atual para missões ou exploração sem o tempo passar."
     },
     {
       "id": "wanted_level",
-      "name": "Nível de Procurado",
+      "name": "Nível de Procurado (Estrelas)",
       "hotkey": "NUMPAD 7",
       "hotkeyUp": "Shift+F1",
       "hotkeyDown": "Ctrl+F1",
@@ -82,16 +82,25 @@
       "max": 6,
       "step": 1,
       "category": "Mundo",
-      "description": ""
+      "description": "Defina de -1 a 6 (-1 = Modo Padrão do Jogo/IA Livre, 0 = Nunca Procurado, 1 a 6 = Travar Estrelas)."
     },
     {
       "id": "freeze_rampage_timer",
-      "name": "Congelar Tempo de Rampage/Desafio",
+      "name": "Congelar Tempo de Rampage/Desafio (Freeze Rampage Challenge Timer)",
       "hotkey": "NUMPAD 8",
       "type": "toggle",
       "enabled": false,
       "category": "Missões",
-      "description": ""
+      "description": "Congela o cronômetro durante desafios Rampage e missões cronometradas."
+    },
+    {
+      "id": "repair_vehicle",
+      "name": "Reparar Veículo (Repair Vehicle)",
+      "hotkey": "NUMPAD 9",
+      "type": "action",
+      "actionText": "REPARAR",
+      "category": "Veículos",
+      "description": "Restaura a vida do veículo atual para 1000 e conserta portas, vidros e lataria danificada."
     }
   ],
   "ea_offer_id": null,
@@ -100,6 +109,6 @@
     "steam",
     "epic"
   ],
-  "metadata_version": 9,
-  "updated_at": "2026-12-08T01:20:00.000Z"
+  "metadata_version": 10,
+  "updated_at": "2026-12-08T08:12:00.000Z"
 }
