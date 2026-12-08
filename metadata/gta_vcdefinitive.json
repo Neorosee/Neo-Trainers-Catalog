@@ -11,6 +11,15 @@
   "pipe_name": "\\\\.\\pipe\\GTAViceCityDefinitive_Trainer",
   "cheats": [
     {
+      "id": "godmode",
+      "name": "Godmode (Invencível)",
+      "hotkey": "F7",
+      "type": "toggle",
+      "enabled": false,
+      "category": "Jogador",
+      "description": "Torna o Tommy completamente invencível bloqueando todo dano recebido (tiros, explosões, fogo e quedas), mantendo NPCs vulneráveis normalmente."
+    },
+    {
       "id": "inf_health",
       "name": "Vida Infinita (Infinite Health)",
       "hotkey": "NUMPAD 1",
@@ -319,6 +328,6 @@
     "steam",
     "epic"
   ],
-  "metadata_version": 14,
-  "updated_at": "2026-12-08T17:15:00.000Z"
+  "metadata_version": 15,
+  "updated_at": "2026-12-08T18:08:00.000Z"
 }
