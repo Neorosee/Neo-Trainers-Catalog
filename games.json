@@ -3,15 +3,15 @@
     "id": "gta_vcdefinitive",
     "title": "Grand Theft Auto: Vice City Definitive Edition",
     "config_url": "https://raw.githubusercontent.com/Neorosee/Neo-Trainers-Catalog/main/metadata/gta_vcdefinitive.json",
-    "metadata_version": 4,
-    "updated_at": "2026-12-06T23:36:00.000Z"
+    "metadata_version": 9,
+    "updated_at": "2026-12-08T01:20:00.000Z"
   },
   {
-    "id": "gta_sa",
+    "id": "gta_sadefinitive",
     "title": "Grand Theft Auto: San Andreas Definitive Edition",
-    "config_url": "https://raw.githubusercontent.com/Neorosee/Neo-Trainers-Catalog/main/metadata/gta_sa.json",
-    "metadata_version": 2,
-    "updated_at": "2026-10-20T00:46:24.479Z"
+    "config_url": "https://raw.githubusercontent.com/Neorosee/Neo-Trainers-Catalog/main/metadata/gta_sadefinitive.json",
+    "metadata_version": 4,
+    "updated_at": "2026-12-08T19:30:00.000Z"
   },
   {
     "id": "dying_light_beast",
@@ -170,7 +170,7 @@
   {
     "id": "doom_the_dark_ages",
     "title": "DOOM: The Dark Ages",
-    "config_url": "https://raw.githubusercontent.com/Neorosee/Neo-Trainers-Catalog/main/metadata/doom_the_dark_ages.json",
+    "config_url": "https://raw.githubusercontent.com/Neorose/Neo-Trainers-Catalog/main/metadata/doom_the_dark_ages.json",
     "metadata_version": 4,
     "updated_at": "2026-11-19T07:45:00.000Z"
   },
