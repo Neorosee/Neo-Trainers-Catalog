@@ -65,6 +65,15 @@
       "enabled": false,
       "category": "Mundo",
       "description": "Congela o relógio do jogo no horário atual para missões ou exploração sem o tempo passar."
+    },
+    {
+      "id": "inf_stamina",
+      "name": "Stamina Infinita (Infinite Stamina)",
+      "hotkey": "NUMPAD 6",
+      "type": "toggle",
+      "enabled": false,
+      "category": "Jogador",
+      "description": "Impede a redução da stamina ao correr para correr sem se cansar."
     }
   ],
   "ea_offer_id": null,
@@ -73,6 +82,6 @@
     "steam",
     "epic"
   ],
-  "metadata_version": 6,
-  "updated_at": "2026-12-07T21:23:00.000Z"
+  "metadata_version": 7,
+  "updated_at": "2026-12-07T23:54:00.000Z"
 }
