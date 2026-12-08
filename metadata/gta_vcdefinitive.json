@@ -101,6 +101,15 @@
       "actionText": "REPARAR",
       "category": "Veículos",
       "description": "Restaura a vida do veículo atual para 1000 e conserta portas, vidros e lataria danificada."
+    },
+    {
+      "id": "no_fall_bike",
+      "name": "Não Cair da Moto (Can't Fall Off Bike)",
+      "hotkey": "NUMPAD 0",
+      "type": "toggle",
+      "enabled": false,
+      "category": "Veículos",
+      "description": "Impede que o jogador seja arremessado da moto em colisões (NPCs continuam caindo normalmente)."
     }
   ],
   "ea_offer_id": null,
@@ -109,6 +118,6 @@
     "steam",
     "epic"
   ],
-  "metadata_version": 10,
-  "updated_at": "2026-12-08T08:12:00.000Z"
+  "metadata_version": 11,
+  "updated_at": "2026-12-08T09:00:00.000Z"
 }
