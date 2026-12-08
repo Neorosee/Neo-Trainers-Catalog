@@ -1,0 +1,31 @@
+{
+  "id": "gta_sadefinitive",
+  "title": "Grand Theft Auto: San Andreas Definitive Edition",
+  "steam_appid": 1547010,
+  "process_name": "SanAndreas.exe",
+  "version": "1.0.0",
+  "cover_url": "https://images.unsplash.com/photo-1511512578047-dfb367046420?q=80&w=800&auto=format&fit=crop",
+  "dll_url": "https://api.github.com/repos/Neorosee/Neo-Trainers-DLLS/releases/tags/V1.0.0",
+  "dll_asset_name": "GTASADE.dll",
+  "sha256": "bypass",
+  "pipe_name": "\\\\.\\pipe\\GTASanAndreasDefinitive_Trainer",
+  "cheats": [
+    {
+      "id": "godmode",
+      "name": "Godmode (Invencível)",
+      "hotkey": "F7",
+      "type": "toggle",
+      "enabled": false,
+      "category": "Jogador",
+      "description": "Torna o CJ completamente invencível bloqueando todo dano recebido (tiros, explosões, fogo e quedas), mantendo NPCs vulneráveis normalmente."
+    }
+  ],
+  "ea_offer_id": null,
+  "epic_app_name": null,
+  "supported_platforms": [
+    "steam",
+    "epic"
+  ],
+  "metadata_version": 4,
+  "updated_at": "2026-12-08T19:30:00.000Z"
+}
