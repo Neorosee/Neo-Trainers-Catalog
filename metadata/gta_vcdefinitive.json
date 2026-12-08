@@ -61,6 +61,33 @@
       "description": "Mantém o pente (100) e a reserva (1099) de munição sempre cheios ao atirar."
     },
     {
+      "id": "give_thugstools",
+      "name": "Kit de Armas: THUGSTOOLS",
+      "hotkey": "F4",
+      "type": "action",
+      "actionText": "DAR",
+      "category": "Armas",
+      "description": "Entrega o conjunto de armas THUGSTOOLS (Soco Inglês, Taco, Molotov, Colt .45, Tec-9, Ruger, Escopeta, Sniper e Lança-chamas)."
+    },
+    {
+      "id": "give_professionaltools",
+      "name": "Kit de Armas: PROFESSIONALTOOLS",
+      "hotkey": "F5",
+      "type": "action",
+      "actionText": "DAR",
+      "category": "Armas",
+      "description": "Entrega o conjunto de armas PROFESSIONALTOOLS (Katana, Granadas Remotas, Python .357, MP5, M4, Stubby, Sniper Laser e RPG)."
+    },
+    {
+      "id": "give_nuttertools",
+      "name": "Kit de Armas: NUTTERTOOLS",
+      "hotkey": "F6",
+      "type": "action",
+      "actionText": "DAR",
+      "category": "Armas",
+      "description": "Entrega o conjunto de armas NUTTERTOOLS (Motosserra, Granada, Python .357, MP5, M4, SPAS-12, Sniper Laser e Minigun)."
+    },
+    {
       "id": "freeze_clock",
       "name": "Congelar Relógio do Jogo (Freeze Game Clock)",
       "hotkey": "NUMPAD 5",
@@ -292,6 +319,6 @@
     "steam",
     "epic"
   ],
-  "metadata_version": 13,
-  "updated_at": "2026-12-08T10:45:00.000Z"
+  "metadata_version": 14,
+  "updated_at": "2026-12-08T17:15:00.000Z"
 }
