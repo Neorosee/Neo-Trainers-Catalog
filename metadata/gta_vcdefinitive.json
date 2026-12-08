@@ -110,6 +110,57 @@
       "enabled": false,
       "category": "Veículos",
       "description": "Impede que o jogador seja arremessado da moto em colisões (NPCs continuam caindo normalmente)."
+    },
+    {
+      "id": "vehicle_color",
+      "name": "Cor do Veículo (Vehicle Color)",
+      "hotkey": "Shift+F2",
+      "hotkeyUp": "Shift+F2",
+      "hotkeyDown": "Ctrl+F2",
+      "type": "stepper",
+      "value": 0,
+      "defaultValue": 0,
+      "min": 0,
+      "max": 15,
+      "step": 1,
+      "valueLabels": [
+        "Roxo (Purple)",
+        "Verde (Green)",
+        "Amarelo (Yellow)",
+        "Dourado (Gold)",
+        "Laranja (Orange)",
+        "Salmão (Salmon)",
+        "Vermelho Cereja (Cherry Red)",
+        "Vermelho (Red)",
+        "Azul (Blue)",
+        "Azul Brilhante (Bright Blue)",
+        "Azul Claro (Light Blue)",
+        "Azul Marinho (Navy)",
+        "Turquesa (Teal)",
+        "Cinza (Grey)",
+        "Preto (Black)",
+        "Branco (White)"
+      ],
+      "valueColors": [
+        "#8B5CF6",
+        "#22C55E",
+        "#EAB308",
+        "#D97706",
+        "#F97316",
+        "#FB7185",
+        "#991B1B",
+        "#EF4444",
+        "#2563EB",
+        "#3B82F6",
+        "#38BDF8",
+        "#1E3A8A",
+        "#14B8A6",
+        "#6B7280",
+        "#18181B",
+        "#F4F4F5"
+      ],
+      "category": "Veículos",
+      "description": "Altera a cor primária e secundária do veículo atual com nomes pré-definidos."
     }
   ],
   "ea_offer_id": null,
@@ -118,6 +169,6 @@
     "steam",
     "epic"
   ],
-  "metadata_version": 11,
-  "updated_at": "2026-12-08T09:00:00.000Z"
+  "metadata_version": 12,
+  "updated_at": "2026-12-08T09:45:00.000Z"
 }
