@@ -29,6 +29,21 @@
       "description": "Elimina qualquer inimigo ou NPC com apenas 1 golpe ou tiro (a pé ou de veículo, força o dano causado pelo jogador para 2000.0)."
     },
     {
+      "id": "damage_multiplier",
+      "name": "Multiplicador de Dano (Damage Multiplier)",
+      "hotkey": "F9",
+      "hotkeyUp": "Shift+F3",
+      "hotkeyDown": "Ctrl+F3",
+      "type": "slider",
+      "value": 1,
+      "defaultValue": 1,
+      "min": 1,
+      "max": 20,
+      "step": 1,
+      "category": "Jogador",
+      "description": "Multiplica o dano causado pelo CJ (1 = padrão do jogo, 2 a 20 = dano multiplicado a pé ou de veículo)."
+    },
+    {
       "id": "inf_health",
       "name": "Vida Infinita (Infinite Health)",
       "hotkey": "NUMPAD 1",
@@ -53,6 +68,6 @@
     "steam",
     "epic"
   ],
-  "metadata_version": 6,
-  "updated_at": "2026-12-08T21:15:00.000Z"
+  "metadata_version": 7,
+  "updated_at": "2026-12-08T21:40:00.000Z"
 }
