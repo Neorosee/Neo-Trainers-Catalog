@@ -60,6 +60,21 @@
       "enabled": false,
       "category": "Jogador",
       "description": "Mantém o colete do CJ sempre no máximo (999.0) de forma independente."
+    },
+    {
+      "id": "wanted_level",
+      "name": "Nível de Procurado (Estrelas)",
+      "hotkey": "NUMPAD 7",
+      "hotkeyUp": "Shift+F1",
+      "hotkeyDown": "Ctrl+F1",
+      "type": "slider",
+      "value": -1,
+      "defaultValue": -1,
+      "min": -1,
+      "max": 6,
+      "step": 1,
+      "category": "Mundo",
+      "description": "Defina de -1 a 6 (-1 = Modo Padrão do Jogo/IA Livre, 0 = Nunca Procurado, 1 a 6 = Travar Estrelas)."
     }
   ],
   "ea_offer_id": null,
@@ -68,6 +83,6 @@
     "steam",
     "epic"
   ],
-  "metadata_version": 7,
-  "updated_at": "2026-12-08T21:40:00.000Z"
+  "metadata_version": 8,
+  "updated_at": "2026-12-08T22:53:00.000Z"
 }
