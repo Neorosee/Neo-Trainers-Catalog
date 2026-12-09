@@ -20,6 +20,21 @@
       "enabled": false,
       "category": "Jogador",
       "description": "Mantém a vida do personagem sempre cheia (100000) impedindo que morra em combate."
+    },
+    {
+      "id": "move_speed",
+      "name": "Velocidade de Movimento (Move Speed)",
+      "hotkey": "NUMPAD 2",
+      "hotkeyUp": "Shift+F1",
+      "hotkeyDown": "Ctrl+F1",
+      "type": "slider",
+      "value": 1.0,
+      "defaultValue": 1.0,
+      "min": 1.0,
+      "max": 10.0,
+      "step": 0.5,
+      "category": "Jogador",
+      "description": "Multiplica a velocidade de movimento apenas do jogador (1.0 = padrão do jogo, até 10.0x)."
     }
   ],
   "ea_offer_id": null,
@@ -27,6 +42,6 @@
   "supported_platforms": [
     "steam"
   ],
-  "metadata_version": 1,
-  "updated_at": "2026-11-11T11:45:00.000Z"
+  "metadata_version": 2,
+  "updated_at": "2026-12-09T08:05:00.000Z"
 }
