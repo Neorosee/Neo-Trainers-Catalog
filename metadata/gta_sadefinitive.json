@@ -20,6 +20,15 @@
       "description": "Torna o CJ completamente invencível bloqueando todo dano recebido (tiros, explosões, fogo e quedas), mantendo NPCs vulneráveis normalmente."
     },
     {
+      "id": "super_damage",
+      "name": "Super Damage (One Hit Kill)",
+      "hotkey": "F8",
+      "type": "toggle",
+      "enabled": false,
+      "category": "Jogador",
+      "description": "Elimina qualquer inimigo ou NPC com apenas 1 golpe ou tiro (a pé ou de veículo, força o dano causado pelo jogador para 2000.0)."
+    },
+    {
       "id": "inf_health",
       "name": "Vida Infinita (Infinite Health)",
       "hotkey": "NUMPAD 1",
@@ -44,6 +53,6 @@
     "steam",
     "epic"
   ],
-  "metadata_version": 5,
-  "updated_at": "2026-12-08T20:03:00.000Z"
+  "metadata_version": 6,
+  "updated_at": "2026-12-08T21:15:00.000Z"
 }
