@@ -31,6 +31,87 @@
       "description": "Mantém seus companheiros de esquadrão invencíveis bloqueando todo dano recebido por eles."
     },
     {
+      "id": "inf_ammo",
+      "name": "Munição Infinita (Infinite Ammo)",
+      "hotkey": "NUMPAD 8",
+      "type": "toggle",
+      "enabled": false,
+      "category": "Armas",
+      "description": "Mantém a munição reserva das armas do jogador sempre cheia (900)."
+    },
+    {
+      "id": "no_reload",
+      "name": "Sem Recarga (No Reload)",
+      "hotkey": "NUMPAD 9",
+      "type": "toggle",
+      "enabled": false,
+      "category": "Armas",
+      "description": "Mantém o pente da arma do jogador sempre cheio (99) para atirar sem precisar recarregar."
+    },
+    {
+      "id": "inf_grenades",
+      "name": "Granadas Infinitas (Infinite Grenades)",
+      "hotkey": "NUMPAD 0",
+      "type": "toggle",
+      "enabled": false,
+      "category": "Armas",
+      "description": "Mantém suas granadas sempre cheias (9) sem gastar ao arremessar."
+    },
+    {
+      "id": "instant_reload",
+      "name": "Recarga Instantânea (Instant Reload)",
+      "hotkey": "F1",
+      "type": "toggle",
+      "enabled": false,
+      "category": "Armas",
+      "description": "Acelera a animação de recarga da arma para acontecer quase instantaneamente (0.05s)."
+    },
+    {
+      "id": "rapid_fire",
+      "name": "Tiro Rápido (Rapid Fire)",
+      "hotkey": "F2",
+      "type": "toggle",
+      "enabled": false,
+      "category": "Armas",
+      "description": "Aumenta drasticamente a cadência de tiro apenas das armas do jogador."
+    },
+    {
+      "id": "super_accuracy",
+      "name": "Precisão Máxima (Super Accuracy / No Spread)",
+      "hotkey": "F4",
+      "type": "toggle",
+      "enabled": false,
+      "category": "Armas",
+      "description": "Elimina a dispersão dos disparos (bloom/spread), deixando a mira sempre fechada e precisa."
+    },
+    {
+      "id": "no_recoil",
+      "name": "Sem Recuo (No Recoil)",
+      "hotkey": "F5",
+      "type": "toggle",
+      "enabled": false,
+      "category": "Armas",
+      "description": "Remove completamente o recuo vertical e horizontal das armas ao atirar."
+    },
+    {
+      "id": "no_overheat",
+      "name": "Sem Superaquecimento (No Weapon Overheat)",
+      "hotkey": "F6",
+      "type": "toggle",
+      "enabled": false,
+      "category": "Armas",
+      "description": "Impede que armas térmicas e torretas superaqueçam durante disparos contínuos."
+    },
+    {
+      "id": "instant_cooldown",
+      "name": "Recarga de Habilidade Instantânea (Instant Gear Cooldown)",
+      "hotkey": "NUMPAD 7",
+      "type": "toggle",
+      "enabled": false,
+      "category": "Combate",
+      "description": "Zera instantaneamente o tempo de recarga das habilidades e equipamentos."
+    },
+    {
       "id": "super_damage",
       "name": "Super Dano / One Hit Kill",
       "hotkey": "NUMPAD 4",
@@ -70,13 +151,19 @@
       "description": "Divide o dano recebido pelo jogador pelo fator configurado (1.0 = padrão do jogo até 20.0x)."
     },
     {
-      "id": "instant_cooldown",
-      "name": "Recarga Instantânea (Instant Gear Cooldown)",
-      "hotkey": "NUMPAD 7",
-      "type": "toggle",
-      "enabled": false,
-      "category": "Combate",
-      "description": "Zera instantaneamente o tempo de recarga das habilidades e equipamentos."
+      "id": "set_fov",
+      "name": "Campo de Visão (Set FOV)",
+      "hotkey": "F3",
+      "hotkeyUp": "Shift+F4",
+      "hotkeyDown": "Ctrl+F4",
+      "type": "slider",
+      "value": 0.0,
+      "defaultValue": 0.0,
+      "min": 0.0,
+      "max": 140.0,
+      "step": 5.0,
+      "category": "Câmera",
+      "description": "Define o campo de visão (FOV) da câmera. Use 0 para o padrão do jogo ou ajuste até 140 (ex: 100)."
     },
     {
       "id": "move_speed",
@@ -99,6 +186,6 @@
   "supported_platforms": [
     "steam"
   ],
-  "metadata_version": 3,
-  "updated_at": "2026-12-09T15:27:00.000Z"
+  "metadata_version": 4,
+  "updated_at": "2026-12-09T19:02:00.000Z"
 }
