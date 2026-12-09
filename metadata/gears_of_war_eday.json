@@ -103,6 +103,41 @@
       "description": "Impede que armas térmicas e torretas superaqueçam durante disparos contínuos."
     },
     {
+      "id": "scan_weapons",
+      "name": "Escanear Armas da Fase (Scan Weapons)",
+      "hotkey": "",
+      "type": "action",
+      "actionText": "ESCANEAR",
+      "category": "Armas",
+      "description": "Procura na memória da fase atual todas as armas carregadas e preenche a lista do Weapon Spawner."
+    },
+    {
+      "id": "replace_weapon",
+      "name": "Substituir Arma Atual ao Gerar",
+      "hotkey": "",
+      "type": "toggle",
+      "enabled": false,
+      "category": "Armas",
+      "description": "Quando ativado, remove a arma equipada nas suas mãos se necessário para equipar a nova arma."
+    },
+    {
+      "id": "spawn_weapon",
+      "name": "Gerar Arma (Weapon Spawner)",
+      "hotkey": "F7",
+      "type": "action_input",
+      "actionText": "GERAR",
+      "value": 0,
+      "defaultValue": 0,
+      "min": 0,
+      "max": 0,
+      "step": 1,
+      "valueLabels": [
+        "(Entre na fase e clique Escanear)"
+      ],
+      "category": "Armas",
+      "description": "Escolhe uma arma carregada na fase atual e equipa no personagem via AddInventoryItem."
+    },
+    {
       "id": "instant_cooldown",
       "name": "Recarga de Habilidade Instantânea (Instant Gear Cooldown)",
       "hotkey": "NUMPAD 7",
@@ -186,6 +221,6 @@
   "supported_platforms": [
     "steam"
   ],
-  "metadata_version": 4,
-  "updated_at": "2026-12-09T19:02:00.000Z"
+  "metadata_version": 5,
+  "updated_at": "2026-12-09T19:40:00.000Z"
 }
