@@ -14,12 +14,69 @@
   "cheats": [
     {
       "id": "inf_health",
-      "name": "Vida Infinita",
+      "name": "Vida Infinita (Infinite Health)",
       "hotkey": "NUMPAD 1",
       "type": "toggle",
       "enabled": false,
       "category": "Jogador",
-      "description": "Mantém a vida do personagem sempre cheia (100000) impedindo que morra em combate."
+      "description": "Bloqueia todo dano recebido pelo jogador impedindo que morra em combate."
+    },
+    {
+      "id": "inf_companions_health",
+      "name": "Vida Infinita para Aliados (Infinite Companions Health)",
+      "hotkey": "NUMPAD 3",
+      "type": "toggle",
+      "enabled": false,
+      "category": "Aliados",
+      "description": "Mantém seus companheiros de esquadrão invencíveis bloqueando todo dano recebido por eles."
+    },
+    {
+      "id": "super_damage",
+      "name": "Super Dano / One Hit Kill",
+      "hotkey": "NUMPAD 4",
+      "type": "toggle",
+      "enabled": false,
+      "category": "Combate",
+      "description": "Elimina inimigos com 1 hit (força o dano contra inimigos para 9999999 sem afetar você ou seus aliados)."
+    },
+    {
+      "id": "damage_multiplier",
+      "name": "Multiplicador de Dano (Damage Multiplier)",
+      "hotkey": "NUMPAD 5",
+      "hotkeyUp": "Shift+F2",
+      "hotkeyDown": "Ctrl+F2",
+      "type": "slider",
+      "value": 1.0,
+      "defaultValue": 1.0,
+      "min": 1.0,
+      "max": 20.0,
+      "step": 1.0,
+      "category": "Combate",
+      "description": "Multiplica o dano causado apenas aos inimigos (1.0 = padrão do jogo até 20.0x)."
+    },
+    {
+      "id": "defense_multiplier",
+      "name": "Multiplicador de Defesa (Defense Multiplier)",
+      "hotkey": "NUMPAD 6",
+      "hotkeyUp": "Shift+F3",
+      "hotkeyDown": "Ctrl+F3",
+      "type": "slider",
+      "value": 1.0,
+      "defaultValue": 1.0,
+      "min": 1.0,
+      "max": 20.0,
+      "step": 1.0,
+      "category": "Jogador",
+      "description": "Divide o dano recebido pelo jogador pelo fator configurado (1.0 = padrão do jogo até 20.0x)."
+    },
+    {
+      "id": "instant_cooldown",
+      "name": "Recarga Instantânea (Instant Gear Cooldown)",
+      "hotkey": "NUMPAD 7",
+      "type": "toggle",
+      "enabled": false,
+      "category": "Combate",
+      "description": "Zera instantaneamente o tempo de recarga das habilidades e equipamentos."
     },
     {
       "id": "move_speed",
@@ -34,7 +91,7 @@
       "max": 10.0,
       "step": 0.5,
       "category": "Jogador",
-      "description": "Multiplica a velocidade de movimento apenas do jogador (1.0 = padrão do jogo, até 10.0x)."
+      "description": "Multiplica a velocidade de movimento apenas do jogador (1.0 = padrão do jogo até 10.0x)."
     }
   ],
   "ea_offer_id": null,
@@ -42,6 +99,6 @@
   "supported_platforms": [
     "steam"
   ],
-  "metadata_version": 2,
-  "updated_at": "2026-12-09T08:05:00.000Z"
+  "metadata_version": 3,
+  "updated_at": "2026-12-09T15:27:00.000Z"
 }
