@@ -87,8 +87,8 @@
     "id": "sand_land",
     "title": "SAND LAND",
     "config_url": "https://raw.githubusercontent.com/Neorosee/Neo-Trainers-Catalog/main/metadata/sand_land.json",
-    "metadata_version": 2,
-    "updated_at": "2026-10-20T00:46:24.479Z"
+    "metadata_version": 3,
+    "updated_at": "2026-12-10T23:15:00.000Z"
   },
   {
     "id": "atomfall",
@@ -157,8 +157,8 @@
     "id": "gears_of_war_eday",
     "title": "Gears of War: E-Day",
     "config_url": "https://raw.githubusercontent.com/Neorosee/Neo-Trainers-Catalog/main/metadata/gears_of_war_eday.json",
-    "metadata_version": 7,
-    "updated_at": "2026-12-09T21:02:00.000Z"
+    "metadata_version": 5,
+    "updated_at": "2026-12-09T19:40:00.000Z"
   },
   {
     "id": "star_wars_galactic_racer",
