@@ -71,5 +71,7 @@
   "epic_app_name": null,
   "supported_platforms": [
     "steam"
-  ]
+  ],
+  "metadata_version": 2,
+  "updated_at": "2026-10-20T00:46:24.479Z"
 }
