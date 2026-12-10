@@ -214,51 +214,6 @@
       "step": 0.5,
       "category": "Jogador",
       "description": "Multiplica a velocidade de movimento apenas do jogador (1.0 = padrão do jogo até 10.0x)."
-    },
-    {
-      "id": "esp_enabled",
-      "name": "ESP Ativo (Experimental - DirectX 12)",
-      "hotkey": "INSERT",
-      "type": "toggle",
-      "enabled": false,
-      "category": "ESP (Experimental)",
-      "description": "Desenha ESP interno direto no DirectX 12 (nome, distância, caixas, vida e arma). Recurso experimental: desative caso haja conflito gráfico ou de overlay."
-    },
-    {
-      "id": "esp_boxes",
-      "name": "ESP: Caixas (Boxes)",
-      "hotkey": "",
-      "type": "toggle",
-      "enabled": true,
-      "category": "ESP (Experimental)",
-      "description": "Exibe ou oculta as caixas delimitadoras nos personagens detectados pelo ESP."
-    },
-    {
-      "id": "esp_tracers",
-      "name": "ESP: Linhas (Snaplines)",
-      "hotkey": "",
-      "type": "toggle",
-      "enabled": true,
-      "category": "ESP (Experimental)",
-      "description": "Exibe ou oculta as linhas da base da tela até cada personagem."
-    },
-    {
-      "id": "esp_weapons",
-      "name": "ESP: Armas Equipadas",
-      "hotkey": "",
-      "type": "toggle",
-      "enabled": true,
-      "category": "ESP (Experimental)",
-      "description": "Exibe ou oculta o nome da arma equipada abaixo da barra de vida."
-    },
-    {
-      "id": "esp_health",
-      "name": "ESP: Barra de Vida",
-      "hotkey": "",
-      "type": "toggle",
-      "enabled": true,
-      "category": "ESP (Experimental)",
-      "description": "Exibe ou oculta a barra de vida dos personagens no ESP."
     }
   ],
   "ea_offer_id": null,
@@ -266,6 +221,6 @@
   "supported_platforms": [
     "steam"
   ],
-  "metadata_version": 6,
-  "updated_at": "2026-12-09T20:25:00.000Z"
+  "metadata_version": 7,
+  "updated_at": "2026-12-09T21:02:00.000Z"
 }
