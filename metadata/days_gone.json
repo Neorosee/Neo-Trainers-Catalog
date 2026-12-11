@@ -40,6 +40,24 @@
       "description": "Mantém a estamina do jogador sempre cheia ao correr, esquivar ou atacar corpo a corpo."
     },
     {
+      "id": "inf_health",
+      "name": "Vida Infinita (Infinite Health)",
+      "hotkey": "NUMPAD 4",
+      "type": "toggle",
+      "enabled": false,
+      "category": "Jogador",
+      "description": "Mantém a vida do jogador sempre no máximo (9999.0) durante combates e quedas."
+    },
+    {
+      "id": "godmode",
+      "name": "Modo Deus / Ignorar Golpes (God Mode)",
+      "hotkey": "NUMPAD 5",
+      "type": "toggle",
+      "enabled": false,
+      "category": "Jogador",
+      "description": "Impede que golpes e danos sejam contabilizados contra o personagem do jogador."
+    },
+    {
       "id": "exp_multiplier",
       "name": "Multiplicador de Experiência (XP Multiplier)",
       "type": "slider",
@@ -60,6 +78,6 @@
     "steam",
     "epic"
   ],
-  "metadata_version": 6,
-  "updated_at": "2026-12-03T00:42:00.000Z"
+  "metadata_version": 7,
+  "updated_at": "2026-12-11T08:55:00.000Z"
 }
