@@ -14,52 +14,52 @@
   "cheats": [
     {
       "id": "inf_weapon_durability",
-      "name": "Durabilidade da Arma Ilimitada (Infinite Weapon Durability)",
+      "name": "Durabilidade da Arma Ilimitada",
       "hotkey": "NUMPAD 1",
       "type": "toggle",
       "enabled": false,
       "category": "Armas",
-      "description": "Mantém a durabilidade das armas corpo a corpo sempre em 100% (30.0), impedindo o desgaste ou quebra."
+      "description": ""
     },
     {
       "id": "inf_weapon_mod_durability",
-      "name": "Durabilidade Ilimitada de Mods de Armas (Infinite Weapon Mod Durability)",
+      "name": "Durabilidade Ilimitada de Mods de Armas",
       "hotkey": "NUMPAD 2",
       "type": "toggle",
       "enabled": false,
       "category": "Armas",
-      "description": "Impede o desgaste da durabilidade dos mods acoplados às armas (como silenciadores), mantendo sempre no valor máximo."
+      "description": ""
     },
     {
       "id": "inf_stamina",
-      "name": "Estamina Ilimitada (Infinite Stamina)",
+      "name": "Estamina Ilimitada",
       "hotkey": "NUMPAD 3",
       "type": "toggle",
       "enabled": false,
       "category": "Jogador",
-      "description": "Mantém a estamina do jogador sempre cheia ao correr, esquivar ou atacar corpo a corpo."
+      "description": ""
     },
     {
       "id": "inf_health",
-      "name": "Vida Infinita (Infinite Health)",
+      "name": "Vida Infinita",
       "hotkey": "NUMPAD 4",
       "type": "toggle",
       "enabled": false,
       "category": "Jogador",
-      "description": "Mantém a vida do jogador sempre no máximo (9999.0) durante combates e quedas."
+      "description": ""
     },
     {
       "id": "godmode",
-      "name": "Modo Deus / Ignorar Golpes (God Mode)",
+      "name": "Modo Deus/Ignorar Golpes",
       "hotkey": "NUMPAD 5",
       "type": "toggle",
       "enabled": false,
       "category": "Jogador",
-      "description": "Impede que golpes e danos sejam contabilizados contra o personagem do jogador."
+      "description": ""
     },
     {
       "id": "exp_multiplier",
-      "name": "Multiplicador de Experiência (XP Multiplier)",
+      "name": "Multiplicador de Experiência",
       "type": "slider",
       "value": 2.0,
       "defaultValue": 1.0,
@@ -69,7 +69,7 @@
       "hotkeyUp": "Shift+F2",
       "hotkeyDown": "Ctrl+F2",
       "category": "Jogador",
-      "description": "Multiplica a experiência (XP) recebida pelo jogador (1.0 padrão, 2.0x padrão do mod, até 9999.9x)."
+      "description": ""
     }
   ],
   "ea_offer_id": null,
