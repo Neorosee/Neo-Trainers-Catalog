@@ -14,61 +14,61 @@
   "cheats": [
     {
       "id": "godmode",
-      "name": "Modo Deus / Ignorar Golpes (God Mode / Ignore Hits)",
+      "name": "Modo Deus / Ignorar Golpes",
       "hotkey": "NUMPAD 1",
       "type": "toggle",
       "enabled": false,
       "category": "Jogador",
-      "description": "Impede que golpes e danos sejam contabilizados contra o personagem do jogador."
+      "description": ""
     },
     {
       "id": "inf_health",
-      "name": "Vida Infinita (Infinite Health)",
+      "name": "Vida Infinita",
       "hotkey": "NUMPAD 2",
       "type": "toggle",
       "enabled": false,
       "category": "Jogador",
-      "description": "Mantém a vida do jogador sempre no máximo durante combates e quedas."
+      "description": ""
     },
     {
       "id": "inf_water",
-      "name": "Água Infinita (Infinite Water)",
+      "name": "Água Infinita",
       "hotkey": "NUMPAD 3",
       "type": "toggle",
       "enabled": false,
       "category": "Jogador",
-      "description": "Mantém o suprimento de água sempre no limite máximo atual."
+      "description": ""
     },
     {
       "id": "inf_darkness",
-      "name": "Poder das Trevas Infinito (Infinite Power of Darkness)",
+      "name": "Poder das Trevas Infinito",
       "hotkey": "NUMPAD 4",
       "type": "toggle",
       "enabled": false,
       "category": "Jogador",
-      "description": "Mantém a barra de Power of Darkness sempre cheia no máximo."
+      "description": ""
     },
     {
       "id": "inf_jumps",
-      "name": "Pulos Infinitos (Infinite Jumps)",
+      "name": "Pulos Infinitos",
       "hotkey": "NUMPAD 6",
       "type": "toggle",
       "enabled": false,
       "category": "Jogador",
-      "description": "Permite pular infinitamente no ar com o personagem do jogador."
+      "description": ""
     },
     {
       "id": "stealth_mode",
-      "name": "Modo Furtivo (Stealth Mode)",
+      "name": "Modo Furtivo",
       "hotkey": "NUMPAD 5",
       "type": "toggle",
       "enabled": false,
       "category": "Jogador",
-      "description": "Impede que inimigos detectem o jogador."
+      "description": ""
     },
     {
       "id": "player_speed",
-      "name": "Velocidade do Jogador (Set Player Speed)",
+      "name": "Velocidade do Jogador",
       "type": "slider",
       "value": 1.0,
       "defaultValue": 1.0,
@@ -78,11 +78,11 @@
       "hotkeyUp": "Shift+F1",
       "hotkeyDown": "Ctrl+F1",
       "category": "Jogador",
-      "description": "Multiplica a velocidade geral do jogador (1.0 padrão, até 20.0x)."
+      "description": ""
     },
     {
       "id": "movement_speed",
-      "name": "Velocidade de Movimento (Set Movement Speed)",
+      "name": "Velocidade de Movimento",
       "type": "slider",
       "value": 1.0,
       "defaultValue": 1.0,
@@ -92,11 +92,11 @@
       "hotkeyUp": "Shift+F2",
       "hotkeyDown": "Ctrl+F2",
       "category": "Jogador",
-      "description": "Multiplica a velocidade de deslocamento do jogador (1.0 padrão, até 20.0x)."
+      "description": ""
     },
     {
       "id": "jump_height",
-      "name": "Altura do Pulo (Set Jump Height)",
+      "name": "Altura do Pulo",
       "type": "slider",
       "value": 1.0,
       "defaultValue": 1.0,
@@ -106,20 +106,20 @@
       "hotkeyUp": "Shift+F3",
       "hotkeyDown": "Ctrl+F3",
       "category": "Jogador",
-      "description": "Multiplica a altura do pulo do jogador (1.0 padrão, até 20.0x)."
+      "description": ""
     },
     {
       "id": "super_damage",
-      "name": "Super Dano / Morte em Um Golpe (Super Damage / OHK)",
+      "name": "Morte com Um Golpe",
       "hotkey": "NUMPAD 0",
       "type": "toggle",
       "enabled": false,
       "category": "Combate",
-      "description": "Faz qualquer golpe contra inimigos causar dano máximo (9.999.999)."
+      "description": ""
     },
     {
       "id": "damage_multiplier",
-      "name": "Multiplicador de Dano (Damage Multiplier)",
+      "name": "Multiplicador de Dano",
       "type": "slider",
       "value": 1.0,
       "defaultValue": 1.0,
@@ -129,11 +129,11 @@
       "hotkeyUp": "Shift+F4",
       "hotkeyDown": "Ctrl+F4",
       "category": "Combate",
-      "description": "Multiplica o dano causado aos inimigos (1.0 padrão, até 9999.9x)."
+      "description": ""
     },
     {
       "id": "defense_multiplier",
-      "name": "Multiplicador de Defesa (Defense Multiplier)",
+      "name": "Multiplicador de Defesa",
       "type": "slider",
       "value": 1.0,
       "defaultValue": 1.0,
@@ -143,29 +143,29 @@
       "hotkeyUp": "Shift+F5",
       "hotkeyDown": "Ctrl+F5",
       "category": "Combate",
-      "description": "Divide o dano recebido pelo jogador pelo valor configurado (1.0 padrão)."
+      "description": ""
     },
     {
       "id": "inf_player_skill_points",
-      "name": "Pontos de Habilidade Infinitos - Jogador (Infinite Player Skill Points)",
+      "name": "Pontos de Habilidade Infinitos",
       "hotkey": "NUMPAD 7",
       "type": "toggle",
       "enabled": false,
       "category": "Progressão",
-      "description": "Define os pontos de habilidade disponíveis do Beelzebub em 99 e zera o gasto."
+      "description": ""
     },
     {
       "id": "inf_ally_skill_points",
-      "name": "Pontos de Habilidade Infinitos - Aliados (Infinite Ally Skill Points)",
+      "name": "Pontos de Habilidade Infinitos - Aliados",
       "hotkey": "NUMPAD 9",
       "type": "toggle",
       "enabled": false,
       "category": "Progressão",
-      "description": "Define os pontos de habilidade disponíveis dos aliados em 99 e zera o gasto."
+      "description": ""
     },
     {
       "id": "edit_money",
-      "name": "Editar Dinheiro (Edit Money)",
+      "name": "Editar Dinheiro",
       "type": "slider",
       "value": 0,
       "defaultValue": 0,
@@ -175,11 +175,11 @@
       "hotkeyUp": "Shift+F6",
       "hotkeyDown": "Ctrl+F6",
       "category": "Progressão",
-      "description": "Se maior que 0, define seu dinheiro exato na próxima atualização de saldo."
+      "description": ""
     },
     {
       "id": "money_multiplier",
-      "name": "Multiplicador de Dinheiro (Money Multiplier)",
+      "name": "Multiplicador de Dinheiro",
       "type": "slider",
       "value": 1.0,
       "defaultValue": 1.0,
@@ -189,20 +189,20 @@
       "hotkeyUp": "Shift+F7",
       "hotkeyDown": "Ctrl+F7",
       "category": "Progressão",
-      "description": "Multiplica o dinheiro ganho (1.0 padrão, até 9999.9x)."
+      "description": ""
     },
     {
       "id": "inf_exp",
-      "name": "EXP Infinita (Infinite EXP)",
+      "name": "EXP Infinita",
       "hotkey": "Alt+NUMPAD 1",
       "type": "toggle",
       "enabled": false,
       "category": "Progressão",
-      "description": "Define a experiência atual para 99.999.999 ao ganhar EXP."
+      "description": ""
     },
     {
       "id": "exp_multiplier",
-      "name": "Multiplicador de EXP (EXP Multiplier)",
+      "name": "Multiplicador de EXP",
       "type": "slider",
       "value": 1.0,
       "defaultValue": 1.0,
@@ -212,25 +212,25 @@
       "hotkeyUp": "Shift+F8",
       "hotkeyDown": "Ctrl+F8",
       "category": "Progressão",
-      "description": "Multiplica a experiência recebida (1.0 padrão, até 9999.9x)."
+      "description": ""
     },
     {
       "id": "vehicle_inf_nitro",
-      "name": "Nitro Infinito do Veículo (Vehicle: Infinite Nitro)",
+      "name": "Nitro Infinito do Veículo",
       "hotkey": "NUMPAD /",
       "type": "toggle",
       "enabled": false,
       "category": "Veículos",
-      "description": "Mantém o nitro dos veículos sempre no máximo."
+      "description": ""
     },
     {
       "id": "vehicle_inf_ammo",
-      "name": "Munição Infinita do Veículo (Vehicle: Infinite Ammo)",
+      "name": "Munição Infinita do Veículo",
       "hotkey": "NUMPAD 8",
       "type": "toggle",
       "enabled": false,
       "category": "Veículos",
-      "description": "Mantém a munição das armas dos veículos sempre no limite máximo."
+      "description": ""
     }
   ],
   "ea_offer_id": null,
