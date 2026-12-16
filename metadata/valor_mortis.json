@@ -14,12 +14,12 @@
   "cheats": [
     {
       "id": "inf_health",
-      "name": "Vida Infinita",
+      "name": "Vida Infinita (Infinite Health)",
       "hotkey": "F1",
       "type": "toggle",
       "enabled": false,
       "category": "Jogador",
-      "description": ""
+      "description": "Mantém a vida no máximo e zera dano recebido."
     },
     {
       "id": "inf_stamina",
@@ -50,7 +50,7 @@
     },
     {
       "id": "rest_anywhere",
-      "name": "Descanse em Qualquer Lugar",
+      "name": "Descanse em Qualquer Lugar (Rest Anywhere)",
       "hotkey": "Ctrl+F4",
       "type": "action",
       "actionText": "Descansar",
@@ -68,11 +68,11 @@
     },
     {
       "id": "inf_nephtoglobin",
-      "name": "Nephtoglobina Ilimitada",
+      "name": "Nephtoglobina Ilimitada (Infinite Nephtoglobin)",
       "hotkey": "F6",
       "type": "toggle",
       "enabled": false,
-      "category": "Jogador",
+      "category": "Combate",
       "description": "Mantém a Nephtoglobina sempre no máximo (BloodAttributes)."
     },
     {
@@ -161,6 +161,15 @@
       "actionText": "Teleportar",
       "category": "Teleporte",
       "description": "Teleporta instantaneamente o jogador para a última lanterna descansada (SaveSubsystem::ResetPlayerTransformToLastRestingPlace)."
+    },
+    {
+      "id": "free_upgrades",
+      "name": "Melhorias Custo Zero (Free Upgrades)",
+      "hotkey": "Ctrl+F1",
+      "type": "toggle",
+      "enabled": false,
+      "category": "Economia",
+      "description": "Zera o custo em catalisadores e permite liberar qualquer melhoria gratuitamente sem descontar saldo."
     }
   ],
   "ea_offer_id": null,
@@ -169,6 +178,6 @@
     "steam",
     "epic"
   ],
-  "metadata_version": 9,
+  "metadata_version": 10,
   "updated_at": "2026-12-16T06:28:00.000Z"
 }
