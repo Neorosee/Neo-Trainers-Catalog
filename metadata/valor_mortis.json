@@ -107,12 +107,12 @@
     },
     {
       "id": "add_exp",
-      "name": "Adicionar +50.000 EXP",
+      "name": "Adicionar +10.000 Catalisadores",
       "hotkey": "Num 2",
       "type": "action",
-      "actionText": "+50K EXP",
+      "actionText": "+10K",
       "category": "Economia",
-      "description": "Adiciona 50.000 pontos de experiência ao personagem."
+      "description": "Adiciona 10.000 catalisadores imediatamente na tela via sistema oficial do jogo."
     },
     {
       "id": "inf_jumps",
@@ -178,6 +178,6 @@
     "steam",
     "epic"
   ],
-  "metadata_version": 10,
+  "metadata_version": 11,
   "updated_at": "2026-12-16T06:28:00.000Z"
 }
