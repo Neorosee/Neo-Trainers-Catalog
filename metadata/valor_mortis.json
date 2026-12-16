@@ -67,13 +67,13 @@
       "description": "Mantém seus frascos de cura (tecla F) sempre no máximo."
     },
     {
-      "id": "inf_blood",
-      "name": "Sangue Infinito (Infinite Blood Points)",
+      "id": "inf_nephtoglobin",
+      "name": "Nephtoglobina Ilimitada (Infinite Nephtoglobin)",
       "hotkey": "F6",
       "type": "toggle",
       "enabled": false,
       "category": "Combate",
-      "description": "Mantém seus pontos de sangue sempre no máximo."
+      "description": "Mantém a Nephtoglobina sempre no máximo (BloodAttributes)."
     },
     {
       "id": "inf_ammo",
@@ -169,6 +169,6 @@
     "steam",
     "epic"
   ],
-  "metadata_version": 8,
-  "updated_at": "2026-12-16T05:38:00.000Z"
+  "metadata_version": 9,
+  "updated_at": "2026-12-16T06:28:00.000Z"
 }
