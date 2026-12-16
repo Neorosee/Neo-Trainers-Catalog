@@ -14,16 +14,16 @@
   "cheats": [
     {
       "id": "inf_health",
-      "name": "Vida Infinita",
+      "name": "Vida Infinita (Infinite Health)",
       "hotkey": "F1",
       "type": "toggle",
       "enabled": false,
       "category": "Jogador",
-      "description": ""
+      "description": "Mantém a vida no máximo e zera dano recebido."
     },
     {
       "id": "inf_stamina",
-      "name": "Estamina Infinita",
+      "name": "Estamina Infinita (Infinite Stamina)",
       "hotkey": "F2",
       "type": "toggle",
       "enabled": false,
@@ -32,7 +32,7 @@
     },
     {
       "id": "always_parry",
-      "name": "Auto-Parry Perfeito 360°",
+      "name": "Auto-Parry Perfeito 360° (Always Perfect Parry)",
       "hotkey": "F3",
       "type": "toggle",
       "enabled": false,
@@ -41,16 +41,16 @@
     },
     {
       "id": "god_mode",
-      "name": "God Mode",
+      "name": "God Mode (Ignorar Dano)",
       "hotkey": "F4",
       "type": "toggle",
       "enabled": false,
       "category": "Jogador",
-      "description": ""
+      "description": "Desativa a flag bCanBeDamaged do personagem."
     },
     {
       "id": "rest_anywhere",
-      "name": "Descanse em Qualquer Lugar",
+      "name": "Descanse em Qualquer Lugar (Rest Anywhere)",
       "hotkey": "Ctrl+F4",
       "type": "action",
       "actionText": "Descansar",
@@ -152,6 +152,15 @@
       "actionText": "Teleportar",
       "category": "Teleporte",
       "description": "Teleporta instantaneamente o jogador para as coordenadas previamente salvas na memória."
+    },
+    {
+      "id": "tp_last_lantern",
+      "name": "Teleportar para Última Lanterna",
+      "hotkey": "Ctrl+Num 5",
+      "type": "action",
+      "actionText": "Teleportar",
+      "category": "Teleporte",
+      "description": "Teleporta instantaneamente o jogador para a última lanterna descansada (SaveSubsystem::ResetPlayerTransformToLastRestingPlace)."
     }
   ],
   "ea_offer_id": null,
@@ -160,6 +169,6 @@
     "steam",
     "epic"
   ],
-  "metadata_version": 7,
-  "updated_at": "2026-12-15T21:35:00.000Z"
+  "metadata_version": 8,
+  "updated_at": "2026-12-16T05:38:00.000Z"
 }
