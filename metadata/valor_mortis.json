@@ -14,16 +14,16 @@
   "cheats": [
     {
       "id": "inf_health",
-      "name": "Vida Infinita (Infinite Health)",
+      "name": "Vida Infinita",
       "hotkey": "F1",
       "type": "toggle",
       "enabled": false,
       "category": "Jogador",
-      "description": "Mantém a vida no máximo e zera dano recebido."
+      "description": ""
     },
     {
       "id": "inf_stamina",
-      "name": "Estamina Infinita (Infinite Stamina)",
+      "name": "Estamina Infinita",
       "hotkey": "F2",
       "type": "toggle",
       "enabled": false,
@@ -32,7 +32,7 @@
     },
     {
       "id": "always_parry",
-      "name": "Auto-Parry Perfeito 360° (Always Perfect Parry)",
+      "name": "Auto-Parry Perfeito 360°",
       "hotkey": "F3",
       "type": "toggle",
       "enabled": false,
@@ -41,16 +41,16 @@
     },
     {
       "id": "god_mode",
-      "name": "God Mode (Ignorar Dano)",
+      "name": "God Mode",
       "hotkey": "F4",
       "type": "toggle",
       "enabled": false,
       "category": "Jogador",
-      "description": "Desativa a flag bCanBeDamaged do personagem."
+      "description": ""
     },
     {
       "id": "rest_anywhere",
-      "name": "Descanse em Qualquer Lugar (Rest Anywhere)",
+      "name": "Descanse em Qualquer Lugar",
       "hotkey": "Ctrl+F4",
       "type": "action",
       "actionText": "Descansar",
