@@ -13,9 +13,132 @@
   "pipe_name": "\\\\.\\pipe\\ValorMortis_Trainer",
   "cheats": [
     {
+      "id": "inf_health",
+      "name": "Vida Infinita (Infinite Health)",
+      "hotkey": "F1",
+      "type": "toggle",
+      "enabled": false,
+      "category": "Jogador",
+      "description": "Mantém a vida no máximo e zera dano recebido."
+    },
+    {
+      "id": "inf_stamina",
+      "name": "Estamina Infinita (Infinite Stamina)",
+      "hotkey": "F2",
+      "type": "toggle",
+      "enabled": false,
+      "category": "Jogador",
+      "description": "Mantém a estamina sempre cheia durante ataques, bloqueios e esquivas."
+    },
+    {
+      "id": "always_parry",
+      "name": "Auto-Parry Perfeito 360° (Always Perfect Parry)",
+      "hotkey": "F3",
+      "type": "toggle",
+      "enabled": false,
+      "category": "Combate",
+      "description": "Qualquer bloqueio (melee ou projétil) vira Parry Perfeito em 360°, sem cooldown."
+    },
+    {
+      "id": "god_mode",
+      "name": "God Mode (Ignorar Dano)",
+      "hotkey": "F4",
+      "type": "toggle",
+      "enabled": false,
+      "category": "Jogador",
+      "description": "Desativa a flag bCanBeDamaged do personagem."
+    },
+    {
+      "id": "rest_anywhere",
+      "name": "Descanse em Qualquer Lugar (Rest Anywhere)",
+      "hotkey": "Ctrl+F4",
+      "type": "action",
+      "actionText": "Descansar",
+      "category": "Jogador",
+      "description": "Abre o menu da lanterna onde quer que você esteja e restaura você como se estivesse descansando na sua última lanterna."
+    },
+    {
+      "id": "inf_flasks",
+      "name": "Frascos de Cura Infinitos (Infinite Healing Flasks)",
+      "hotkey": "F5",
+      "type": "toggle",
+      "enabled": false,
+      "category": "Jogador",
+      "description": "Mantém seus frascos de cura (tecla F) sempre no máximo."
+    },
+    {
+      "id": "inf_blood",
+      "name": "Sangue Infinito (Infinite Blood Points)",
+      "hotkey": "F6",
+      "type": "toggle",
+      "enabled": false,
+      "category": "Combate",
+      "description": "Mantém seus pontos de sangue sempre no máximo."
+    },
+    {
+      "id": "inf_ammo",
+      "name": "Munição Infinita & Sem Recarga",
+      "hotkey": "F8",
+      "type": "toggle",
+      "enabled": false,
+      "category": "Armas",
+      "description": "Mantém carregador e reserva de Pistola, Bacamarte e Rifle sempre cheios e reduz o tempo de recarga."
+    },
+    {
+      "id": "dmg_mult",
+      "name": "Multiplicador de Dano (Damage Multiplier)",
+      "hotkey": "F9",
+      "type": "slider",
+      "value": 1,
+      "min": 1,
+      "max": 100,
+      "step": 1,
+      "category": "Combate",
+      "description": "Multiplica o dano melee, de armas de fogo e magias (use 100 para One-Hit Kill)."
+    },
+    {
+      "id": "add_gold",
+      "name": "Adicionar +100.000 Ouro (Gold)",
+      "hotkey": "Num 1",
+      "type": "action",
+      "actionText": "+100K Ouro",
+      "category": "Economia",
+      "description": "Adiciona 100.000 de Ouro ao personagem."
+    },
+    {
+      "id": "add_exp",
+      "name": "Adicionar +50.000 EXP",
+      "hotkey": "Num 2",
+      "type": "action",
+      "actionText": "+50K EXP",
+      "category": "Economia",
+      "description": "Adiciona 50.000 pontos de experiência ao personagem."
+    },
+    {
+      "id": "inf_jumps",
+      "name": "Pulos Infinitos / Double Jump",
+      "hotkey": "F7",
+      "type": "toggle",
+      "enabled": false,
+      "category": "Movimentação",
+      "description": "Permite pular infinitamente no ar (altera JumpMaxCount para 999 e restaura para 1 ao desativar)."
+    },
+    {
+      "id": "game_speed",
+      "name": "Velocidade do Jogo (Game Speed)",
+      "hotkey": "Num 3",
+      "type": "slider",
+      "value": 1,
+      "min": 0.5,
+      "max": 3,
+      "step": 0.1,
+      "category": "Movimentação",
+      "description": "Ajusta a velocidade global do jogo (WorldSettings TimeDilation)."
+    },
+    {
       "id": "save_pos",
       "name": "Salvar Posição (Save Location)",
-      "hotkey": "F5",
+      "hotkey": "Num 4",
       "type": "action",
       "actionText": "Salvar",
       "category": "Teleporte",
@@ -24,29 +147,11 @@
     {
       "id": "teleport",
       "name": "Teleporte para Ponto Salvo",
-      "hotkey": "F6",
+      "hotkey": "Num 5",
       "type": "action",
       "actionText": "Teleportar",
       "category": "Teleporte",
       "description": "Teleporta instantaneamente o jogador para as coordenadas previamente salvas na memória."
-    },
-    {
-      "id": "inf_jumps",
-      "name": "Pulos Infinitos (Infinite Jumps)",
-      "hotkey": "F7",
-      "type": "toggle",
-      "enabled": false,
-      "category": "Movimentação",
-      "description": "Permite pular infinitamente no ar sem limites (altera JumpMaxCount para 999 e restaura para 1 ao desativar)."
-    },
-    {
-      "id": "inf_ammo",
-      "name": "Munição Infinita (Infinite Ammo)",
-      "hotkey": "F8",
-      "type": "toggle",
-      "enabled": false,
-      "category": "Armas",
-      "description": "Mantém o pente (100) e a reserva (999) de munição da Pistola e do Rifle sempre cheios."
     }
   ],
   "ea_offer_id": null,
@@ -55,6 +160,6 @@
     "steam",
     "epic"
   ],
-  "metadata_version": 6,
-  "updated_at": "2026-12-01T15:38:00.000Z"
+  "metadata_version": 7,
+  "updated_at": "2026-12-15T21:35:00.000Z"
 }
