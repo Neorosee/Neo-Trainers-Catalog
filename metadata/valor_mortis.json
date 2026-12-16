@@ -14,12 +14,12 @@
   "cheats": [
     {
       "id": "inf_health",
-      "name": "Vida Infinita (Infinite Health)",
+      "name": "Vida Infinita",
       "hotkey": "F1",
       "type": "toggle",
       "enabled": false,
       "category": "Jogador",
-      "description": "Mantém a vida no máximo e zera dano recebido."
+      "description": ""
     },
     {
       "id": "inf_stamina",
@@ -68,7 +68,7 @@
     },
     {
       "id": "inf_nephtoglobin",
-      "name": "Nephtoglobina Ilimitada (Infinite Nephtoglobin)",
+      "name": "Nephtoglobina Ilimitada",
       "hotkey": "F6",
       "type": "toggle",
       "enabled": false,
