@@ -50,7 +50,7 @@
     },
     {
       "id": "rest_anywhere",
-      "name": "Descanse em Qualquer Lugar (Rest Anywhere)",
+      "name": "Descanse em Qualquer Lugar",
       "hotkey": "Ctrl+F4",
       "type": "action",
       "actionText": "Descansar",
@@ -72,7 +72,7 @@
       "hotkey": "F6",
       "type": "toggle",
       "enabled": false,
-      "category": "Combate",
+      "category": "Jogador",
       "description": "Mantém a Nephtoglobina sempre no máximo (BloodAttributes)."
     },
     {
