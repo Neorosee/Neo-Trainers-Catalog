@@ -19,25 +19,25 @@
       "type": "toggle",
       "enabled": false,
       "category": "Jogador",
-      "description": "Torna a Kay completamente invencível contra qualquer dano recebido."
+      "description": ""
     },
     {
       "id": "inf_health",
-      "name": "Vida Ilimitada (Infinite Health)",
+      "name": "Vida Ilimitada",
       "hotkey": "NUMPAD 2",
       "type": "toggle",
       "enabled": false,
       "category": "Jogador",
-      "description": "Mantém a vida da personagem sempre no máximo (999999.0)."
+      "description": ""
     },
     {
       "id": "inf_bacta",
-      "name": "Frascos de Bacta Ilimitados (Infinite Bacta Vials)",
+      "name": "Frascos de Bacta Ilimitados",
       "hotkey": "NUMPAD 3",
       "type": "toggle",
       "enabled": false,
       "category": "Jogador",
-      "description": "Impede o consumo de Bacta Vials ao se curar."
+      "description": ""
     },
     {
       "id": "inf_grenades",
@@ -46,20 +46,20 @@
       "type": "toggle",
       "enabled": false,
       "category": "Armas",
-      "description": "Impede o consumo de granadas e granadas de fumaça ao arremessar."
+      "description": ""
     },
     {
       "id": "inf_adrenaline",
-      "name": "Adrenalina Ilimitada (Infinite Adrenaline)",
+      "name": "Adrenalina Ilimitada",
       "hotkey": "NUMPAD 5",
       "type": "toggle",
       "enabled": false,
       "category": "Armas",
-      "description": "Mantém a barra de Adrenalina sempre cheia (100%)."
+      "description": ""
     },
     {
       "id": "no_overheat",
-      "name": "Sem Superaquecimento (Weapon No Overheat)",
+      "name": "Arma Sem Superaquecimento ",
       "hotkey": "NUMPAD 6",
       "type": "toggle",
       "enabled": false,
@@ -68,16 +68,16 @@
     },
     {
       "id": "stun_instant_cd",
-      "name": "Stun Shot Sem Recarga (Instant Cooldown)",
+      "name": "Stun Shot Sem Recarga",
       "hotkey": "NUMPAD 7",
       "type": "toggle",
       "enabled": false,
       "category": "Armas",
-      "description": "Zera o tempo de recarga do tiro de atordoamento (Stun Shot)."
+      "description": "Zera o tempo de recarga do tiro de atordoamento"
     },
     {
       "id": "stealth_mode",
-      "name": "Modo Furtivo (Stealth Mode)",
+      "name": "Modo Furtivo",
       "hotkey": "NUMPAD 8",
       "type": "toggle",
       "enabled": false,
@@ -91,11 +91,11 @@
       "type": "toggle",
       "enabled": false,
       "category": "Combate",
-      "description": "Elimina qualquer inimigo (a pé, speeder ou nave) com um único golpe ou tiro."
+      "description": ""
     },
     {
       "id": "damage_multiplier",
-      "name": "Multiplicador de Dano (Damage Multiplier)",
+      "name": "Multiplicador de Dano",
       "hotkeyUp": "Shift+F1",
       "hotkeyDown": "Ctrl+F1",
       "type": "slider",
@@ -105,11 +105,11 @@
       "max": 100,
       "step": 0.5,
       "category": "Combate",
-      "description": "Multiplica o dano causado aos inimigos pelo fator escolhido (1 = padrão)."
+      "description": ""
     },
     {
       "id": "defense_multiplier",
-      "name": "Multiplicador de Defesa (Defense Multiplier)",
+      "name": "Multiplicador de Defesa",
       "hotkeyUp": "Shift+F2",
       "hotkeyDown": "Ctrl+F2",
       "type": "slider",
@@ -119,7 +119,7 @@
       "max": 100,
       "step": 0.5,
       "category": "Combate",
-      "description": "Divide o dano recebido pelo jogador, speeder e nave pelo fator escolhido (1 = padrão)."
+      "description": ""
     },
     {
       "id": "speeder_inf_health",
@@ -132,21 +132,21 @@
     },
     {
       "id": "ship_inf_health",
-      "name": "Vida Ilimitada da Nave (Spaceship)",
+      "name": "Vida Ilimitada da Nave",
       "hotkey": "Alt+NUMPAD 2",
       "type": "toggle",
       "enabled": false,
       "category": "Veículos",
-      "description": "Mantém o casco da Trailblazer sempre no máximo."
+      "description": ""
     },
     {
       "id": "ship_inf_shield",
-      "name": "Escudo Ilimitado da Nave (Spaceship Shield)",
+      "name": "Escudo Ilimitado da Nave",
       "hotkey": "Alt+NUMPAD 3",
       "type": "toggle",
       "enabled": false,
       "category": "Veículos",
-      "description": "Mantém os escudos da Trailblazer sempre carregados."
+      "description": ""
     },
     {
       "id": "empty_ai_shield",
@@ -159,7 +159,7 @@
     },
     {
       "id": "move_speed",
-      "name": "Velocidade de Movimento (Movement Speed)",
+      "name": "Velocidade de Movimento",
       "hotkeyUp": "Shift+F3",
       "hotkeyDown": "Ctrl+F3",
       "type": "slider",
@@ -169,11 +169,11 @@
       "max": 10,
       "step": 0.5,
       "category": "Movimentação",
-      "description": "Ajusta o multiplicador de velocidade da personagem (1 = padrão)."
+      "description": ""
     },
     {
       "id": "jump_height",
-      "name": "Altura do Pulo (Jump Height)",
+      "name": "Altura do Pulo",
       "hotkeyUp": "Shift+F4",
       "hotkeyDown": "Ctrl+F4",
       "type": "slider",
@@ -183,18 +183,18 @@
       "max": 10,
       "step": 0.5,
       "category": "Movimentação",
-      "description": "Ajusta o multiplicador de altura do pulo da personagem (1 = padrão)."
+      "description": ""
     },
     {
       "id": "save_location",
-      "name": "Salvar Localização (Save Location)",
+      "name": "Salvar Localização",
       "hotkey": "Alt+NUMPAD 7",
       "type": "action",
       "isAction": true,
-      "actionText": "APPLY",
+      "actionText": "Aplicar",
       "enabled": false,
       "category": "Teleporte",
-      "description": "Salva as coordenadas atuais da personagem para teleporte."
+      "description": ""
     },
     {
       "id": "teleport_saved",
@@ -202,10 +202,10 @@
       "hotkey": "Alt+NUMPAD 8",
       "type": "action",
       "isAction": true,
-      "actionText": "APPLY",
+      "actionText": "Aplicar",
       "enabled": false,
       "category": "Teleporte",
-      "description": "Teleporta a personagem para a última localização salva."
+      "description": ""
     },
     {
       "id": "undo_teleport",
@@ -213,14 +213,14 @@
       "hotkey": "Alt+NUMPAD 9",
       "type": "action",
       "isAction": true,
-      "actionText": "APPLY",
+      "actionText": "Aplicar",
       "enabled": false,
       "category": "Teleporte",
       "description": "Retorna para a posição onde você estava antes do último teleporte."
     },
     {
       "id": "edit_money",
-      "name": "Definir Créditos (Credits)",
+      "name": "Definir Créditos",
       "hotkey": "Ctrl+NUMPAD 1",
       "type": "action_input",
       "actionText": "APPLY",
@@ -271,10 +271,10 @@
     },
     {
       "id": "rep_pyke",
-      "name": "Editar Reputação: Pyke Syndicate (0=Off | 1..5)",
+      "name": "Editar Reputação: Pyke Syndicate",
       "hotkey": "Ctrl+NUMPAD 5",
       "type": "action_input",
-      "actionText": "APPLY",
+      "actionText": "Aplicar",
       "value": 0,
       "defaultValue": 0,
       "min": 0,
@@ -285,10 +285,10 @@
     },
     {
       "id": "rep_crimson",
-      "name": "Editar Reputação: Crimson Dawn (0=Off | 1..5)",
+      "name": "Editar Reputação: Crimson Dawn",
       "hotkey": "Ctrl+NUMPAD 6",
       "type": "action_input",
-      "actionText": "APPLY",
+      "actionText": "Aplicar",
       "value": 0,
       "defaultValue": 0,
       "min": 0,
@@ -302,7 +302,7 @@
       "name": "Editar Reputação: Hutt Cartel (0=Off | 1..5)",
       "hotkey": "Ctrl+NUMPAD 7",
       "type": "action_input",
-      "actionText": "APPLY",
+      "actionText": "Aplicar",
       "value": 0,
       "defaultValue": 0,
       "min": 0,
