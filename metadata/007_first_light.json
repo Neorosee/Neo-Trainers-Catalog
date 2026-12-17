@@ -13,13 +13,122 @@
   "pipe_name": "\\\\.\\pipe\\007FirstLight_Trainer",
   "cheats": [
     {
-      "id": "no_reload",
-      "name": "Sem Recarga",
+      "id": "inf_health",
+      "name": "Vida Infinita (Infinite Health)",
       "hotkey": "NUMPAD 1",
       "type": "toggle",
       "enabled": false,
+      "category": "Jogador",
+      "description": "Mantém a vida do jogador sempre no máximo e reduz dano fatal para evitar morte instantânea."
+    },
+    {
+      "id": "inf_instinct",
+      "name": "Instinto Infinito (Infinite Instinct)",
+      "hotkey": "NUMPAD 2",
+      "type": "toggle",
+      "enabled": false,
+      "category": "Jogador",
+      "description": "Mantém a barra de Instinto sempre cheia."
+    },
+    {
+      "id": "stealth_mode",
+      "name": "Modo Furtivo (Stealth Mode)",
+      "hotkey": "NUMPAD 3",
+      "type": "toggle",
+      "enabled": false,
+      "category": "Jogador",
+      "description": "Impede o aumento do medidor de detecção/suspeita pelos inimigos."
+    },
+    {
+      "id": "inf_ammo",
+      "name": "Munição Infinita (Infinite Ammo)",
+      "hotkey": "NUMPAD 4",
+      "type": "toggle",
+      "enabled": false,
       "category": "Armas",
-      "description": "Mantém o pente da arma sempre carregado com 99 disparos sem precisar recarregar."
+      "description": "Mantém a munição reserva sempre cheia (999) ao recarregar ou usar armas."
+    },
+    {
+      "id": "no_reload",
+      "name": "Sem Recarga (No Reload)",
+      "hotkey": "NUMPAD 5",
+      "type": "toggle",
+      "enabled": false,
+      "category": "Armas",
+      "description": "Impede o consumo das balas no pente atual ao atirar."
+    },
+    {
+      "id": "no_recoil",
+      "name": "Sem Recuo (No Recoil)",
+      "hotkey": "NUMPAD 6",
+      "type": "toggle",
+      "enabled": false,
+      "category": "Armas",
+      "description": "Remove o coice/recuo da arma ao disparar."
+    },
+    {
+      "id": "super_accuracy",
+      "name": "Precisão Máxima (Super Accuracy)",
+      "hotkey": "NUMPAD 7",
+      "type": "toggle",
+      "enabled": false,
+      "category": "Armas",
+      "description": "Remove a dispersão dos tiros para precisão perfeita."
+    },
+    {
+      "id": "qlens_electricity",
+      "name": "Q-Lens: Eletricidade Infinita",
+      "hotkey": "NUMPAD 8",
+      "type": "toggle",
+      "enabled": false,
+      "category": "Equipamentos",
+      "description": "Mantém a carga elétrica do Q-Lens sempre no máximo."
+    },
+    {
+      "id": "qlens_chemical",
+      "name": "Q-Lens: Químico Infinito",
+      "hotkey": "NUMPAD 9",
+      "type": "toggle",
+      "enabled": false,
+      "category": "Equipamentos",
+      "description": "Mantém a carga química do Q-Lens sempre no máximo."
+    },
+    {
+      "id": "super_damage",
+      "name": "Super Dano (One Hit Kill)",
+      "hotkey": "F7",
+      "type": "toggle",
+      "enabled": false,
+      "category": "Combate",
+      "description": "Elimina qualquer inimigo com um único golpe ou tiro."
+    },
+    {
+      "id": "damage_multiplier",
+      "name": "Multiplicador de Dano (Damage Multiplier)",
+      "hotkeyUp": "Shift+F1",
+      "hotkeyDown": "Ctrl+F1",
+      "type": "slider",
+      "value": 1,
+      "defaultValue": 1,
+      "min": 1,
+      "max": 100,
+      "step": 0.5,
+      "category": "Combate",
+      "description": "Multiplica o dano causado aos inimigos pelo fator escolhido (1 = padrão)."
+    },
+    {
+      "id": "defense_multiplier",
+      "name": "Multiplicador de Defesa (Defense Multiplier)",
+      "hotkeyUp": "Shift+F2",
+      "hotkeyDown": "Ctrl+F2",
+      "type": "slider",
+      "value": 1,
+      "defaultValue": 1,
+      "min": 1,
+      "max": 100,
+      "step": 0.5,
+      "category": "Combate",
+      "description": "Divide o dano recebido pelo jogador pelo fator escolhido (1 = padrão)."
     }
   ],
   "ea_offer_id": null,
@@ -27,6 +136,6 @@
   "supported_platforms": [
     "steam"
   ],
-  "metadata_version": 1,
-  "updated_at": "2026-11-07T14:30:00.000Z"
+  "metadata_version": 2,
+  "updated_at": "2026-12-16T22:08:00.000Z"
 }
