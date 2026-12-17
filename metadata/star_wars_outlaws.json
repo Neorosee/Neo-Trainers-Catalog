@@ -23,7 +23,7 @@
     },
     {
       "id": "inf_health",
-      "name": "Vida Ilimitada",
+      "name": "Vida Ilimitada (Infinite Health)",
       "hotkey": "NUMPAD 2",
       "type": "toggle",
       "enabled": false,
@@ -31,9 +31,197 @@
       "description": "Mantém a vida da personagem sempre no máximo (999999.0)."
     },
     {
-      "id": "edit_money",
-      "name": "Definir Créditos",
+      "id": "inf_bacta",
+      "name": "Frascos de Bacta Ilimitados (Infinite Bacta Vials)",
       "hotkey": "NUMPAD 3",
+      "type": "toggle",
+      "enabled": false,
+      "category": "Jogador",
+      "description": "Impede o consumo de Bacta Vials ao se curar."
+    },
+    {
+      "id": "inf_grenades",
+      "name": "Granadas Ilimitadas (Infinite Grenades)",
+      "hotkey": "NUMPAD 4",
+      "type": "toggle",
+      "enabled": false,
+      "category": "Armas",
+      "description": "Impede o consumo de granadas e granadas de fumaça ao arremessar."
+    },
+    {
+      "id": "inf_adrenaline",
+      "name": "Adrenalina Ilimitada (Infinite Adrenaline)",
+      "hotkey": "NUMPAD 5",
+      "type": "toggle",
+      "enabled": false,
+      "category": "Armas",
+      "description": "Mantém a barra de Adrenalina sempre cheia (100%)."
+    },
+    {
+      "id": "no_overheat",
+      "name": "Sem Superaquecimento (Weapon No Overheat)",
+      "hotkey": "NUMPAD 6",
+      "type": "toggle",
+      "enabled": false,
+      "category": "Armas",
+      "description": "Impede que o blaster superaqueça durante disparos contínuos."
+    },
+    {
+      "id": "stun_instant_cd",
+      "name": "Stun Shot Sem Recarga (Instant Cooldown)",
+      "hotkey": "NUMPAD 7",
+      "type": "toggle",
+      "enabled": false,
+      "category": "Armas",
+      "description": "Zera o tempo de recarga do tiro de atordoamento (Stun Shot)."
+    },
+    {
+      "id": "stealth_mode",
+      "name": "Modo Furtivo (Stealth Mode)",
+      "hotkey": "NUMPAD 8",
+      "type": "toggle",
+      "enabled": false,
+      "category": "Jogador",
+      "description": "Impede que os inimigos detectem a personagem."
+    },
+    {
+      "id": "one_hit_kill",
+      "name": "Super Dano / One Hit Kill",
+      "hotkey": "NUMPAD 0",
+      "type": "toggle",
+      "enabled": false,
+      "category": "Combate",
+      "description": "Elimina qualquer inimigo (a pé, speeder ou nave) com um único golpe ou tiro."
+    },
+    {
+      "id": "damage_multiplier",
+      "name": "Multiplicador de Dano (Damage Multiplier)",
+      "hotkeyUp": "Shift+F1",
+      "hotkeyDown": "Ctrl+F1",
+      "type": "slider",
+      "value": 1,
+      "defaultValue": 1,
+      "min": 1,
+      "max": 100,
+      "step": 0.5,
+      "category": "Combate",
+      "description": "Multiplica o dano causado aos inimigos pelo fator escolhido (1 = padrão)."
+    },
+    {
+      "id": "defense_multiplier",
+      "name": "Multiplicador de Defesa (Defense Multiplier)",
+      "hotkeyUp": "Shift+F2",
+      "hotkeyDown": "Ctrl+F2",
+      "type": "slider",
+      "value": 1,
+      "defaultValue": 1,
+      "min": 1,
+      "max": 100,
+      "step": 0.5,
+      "category": "Combate",
+      "description": "Divide o dano recebido pelo jogador, speeder e nave pelo fator escolhido (1 = padrão)."
+    },
+    {
+      "id": "speeder_inf_health",
+      "name": "Vida Ilimitada do Speeder",
+      "hotkey": "Alt+NUMPAD 1",
+      "type": "toggle",
+      "enabled": false,
+      "category": "Veículos",
+      "description": "Mantém a integridade/vida do Speeder sempre no máximo."
+    },
+    {
+      "id": "ship_inf_health",
+      "name": "Vida Ilimitada da Nave (Spaceship)",
+      "hotkey": "Alt+NUMPAD 2",
+      "type": "toggle",
+      "enabled": false,
+      "category": "Veículos",
+      "description": "Mantém o casco da Trailblazer sempre no máximo."
+    },
+    {
+      "id": "ship_inf_shield",
+      "name": "Escudo Ilimitado da Nave (Spaceship Shield)",
+      "hotkey": "Alt+NUMPAD 3",
+      "type": "toggle",
+      "enabled": false,
+      "category": "Veículos",
+      "description": "Mantém os escudos da Trailblazer sempre carregados."
+    },
+    {
+      "id": "empty_ai_shield",
+      "name": "Zerar Escudo de Naves Inimigas",
+      "hotkey": "Alt+NUMPAD 4",
+      "type": "toggle",
+      "enabled": false,
+      "category": "Veículos",
+      "description": "Remove o escudo das naves inimigas no combate espacial."
+    },
+    {
+      "id": "move_speed",
+      "name": "Velocidade de Movimento (Movement Speed)",
+      "hotkeyUp": "Shift+F3",
+      "hotkeyDown": "Ctrl+F3",
+      "type": "slider",
+      "value": 1,
+      "defaultValue": 1,
+      "min": 1,
+      "max": 10,
+      "step": 0.5,
+      "category": "Movimentação",
+      "description": "Ajusta o multiplicador de velocidade da personagem (1 = padrão)."
+    },
+    {
+      "id": "jump_height",
+      "name": "Altura do Pulo (Jump Height)",
+      "hotkeyUp": "Shift+F4",
+      "hotkeyDown": "Ctrl+F4",
+      "type": "slider",
+      "value": 1,
+      "defaultValue": 1,
+      "min": 1,
+      "max": 10,
+      "step": 0.5,
+      "category": "Movimentação",
+      "description": "Ajusta o multiplicador de altura do pulo da personagem (1 = padrão)."
+    },
+    {
+      "id": "save_location",
+      "name": "Salvar Localização (Save Location)",
+      "hotkey": "Alt+NUMPAD 7",
+      "type": "action",
+      "isAction": true,
+      "actionText": "APPLY",
+      "enabled": false,
+      "category": "Teleporte",
+      "description": "Salva as coordenadas atuais da personagem para teleporte."
+    },
+    {
+      "id": "teleport_saved",
+      "name": "Teleportar para Local Salvo",
+      "hotkey": "Alt+NUMPAD 8",
+      "type": "action",
+      "isAction": true,
+      "actionText": "APPLY",
+      "enabled": false,
+      "category": "Teleporte",
+      "description": "Teleporta a personagem para a última localização salva."
+    },
+    {
+      "id": "undo_teleport",
+      "name": "Desfazer Teleporte (Undo Teleport)",
+      "hotkey": "Alt+NUMPAD 9",
+      "type": "action",
+      "isAction": true,
+      "actionText": "APPLY",
+      "enabled": false,
+      "category": "Teleporte",
+      "description": "Retorna para a posição onde você estava antes do último teleporte."
+    },
+    {
+      "id": "edit_money",
+      "name": "Definir Créditos (Credits)",
+      "hotkey": "Ctrl+NUMPAD 1",
       "type": "action_input",
       "actionText": "APPLY",
       "value": 100000,
@@ -42,12 +230,12 @@
       "max": 999999999,
       "step": 1,
       "category": "Economia",
-      "description": "Define a quantidade de Créditos desejada. Digite o valor e clique em APPLY ou pressione NUMPAD 3."
+      "description": "Define a quantidade de Créditos desejada. Digite o valor e clique em APPLY."
     },
     {
       "id": "edit_selected_item",
       "name": "Editar Quantidade do Item Selecionado",
-      "hotkey": "NUMPAD 4",
+      "hotkey": "Ctrl+NUMPAD 2",
       "type": "action_input",
       "actionText": "APPLY",
       "value": 100,
@@ -56,7 +244,72 @@
       "max": 99999,
       "step": 1,
       "category": "Inventário",
-      "description": "Passe o mouse sobre um item no inventário, digite a quantidade desejada e clique em APPLY ou pressione NUMPAD 4."
+      "description": "Passe o mouse sobre um item no inventário, digite a quantidade desejada e clique em APPLY."
+    },
+    {
+      "id": "max_faction_rep",
+      "name": "Reputação Máxima das Facções",
+      "hotkey": "Ctrl+NUMPAD 3",
+      "type": "toggle",
+      "enabled": false,
+      "category": "Facções",
+      "description": "Define o ganho de reputação para o máximo (99999) ao receber reputação."
+    },
+    {
+      "id": "faction_rep_mult",
+      "name": "Multiplicador de Reputação",
+      "hotkeyUp": "Shift+F5",
+      "hotkeyDown": "Ctrl+F5",
+      "type": "slider",
+      "value": 1,
+      "defaultValue": 1,
+      "min": 1,
+      "max": 50,
+      "step": 0.5,
+      "category": "Facções",
+      "description": "Multiplica a reputação ganha com as facções pelo fator escolhido (1 = padrão)."
+    },
+    {
+      "id": "rep_pyke",
+      "name": "Editar Reputação: Pyke Syndicate (0=Off | 1..5)",
+      "hotkey": "Ctrl+NUMPAD 5",
+      "type": "action_input",
+      "actionText": "APPLY",
+      "value": 0,
+      "defaultValue": 0,
+      "min": 0,
+      "max": 5,
+      "step": 1,
+      "category": "Facções",
+      "description": "Define o nível de reputação com o Pyke Syndicate (1 a 5, 0 = desativado)."
+    },
+    {
+      "id": "rep_crimson",
+      "name": "Editar Reputação: Crimson Dawn (0=Off | 1..5)",
+      "hotkey": "Ctrl+NUMPAD 6",
+      "type": "action_input",
+      "actionText": "APPLY",
+      "value": 0,
+      "defaultValue": 0,
+      "min": 0,
+      "max": 5,
+      "step": 1,
+      "category": "Facções",
+      "description": "Define o nível de reputação com o Crimson Dawn (1 a 5, 0 = desativado)."
+    },
+    {
+      "id": "rep_hutt",
+      "name": "Editar Reputação: Hutt Cartel (0=Off | 1..5)",
+      "hotkey": "Ctrl+NUMPAD 7",
+      "type": "action_input",
+      "actionText": "APPLY",
+      "value": 0,
+      "defaultValue": 0,
+      "min": 0,
+      "max": 5,
+      "step": 1,
+      "category": "Facções",
+      "description": "Define o nível de reputação com o Hutt Cartel (1 a 5, 0 = desativado)."
     }
   ],
   "ea_offer_id": null,
@@ -65,6 +318,6 @@
     "steam",
     "epic"
   ],
-  "metadata_version": 6,
-  "updated_at": "2026-12-17T08:55:00.000Z"
+  "metadata_version": 7,
+  "updated_at": "2026-12-17T22:35:00.000Z"
 }
