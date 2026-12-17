@@ -13,36 +13,50 @@
   "pipe_name": "\\\\.\\pipe\\StarWarsOutlaws_Trainer",
   "cheats": [
     {
-      "id": "jump_multiplier",
-      "name": "Multiplicador de Pulo (Jump Multiplier)",
-      "type": "stepper",
-      "value": 1,
-      "defaultValue": 1,
-      "min": 1,
-      "max": 10,
-      "step": 1,
-      "hotkeyUp": "NUMPAD 1",
-      "hotkeyDown": "Ctrl+NUMPAD 1",
-      "category": "Movimentação",
-      "description": "Multiplica a altura do pulo da personagem (1x padrão até 10x)."
+      "id": "godmode",
+      "name": "God Mode",
+      "hotkey": "NUMPAD 1",
+      "type": "toggle",
+      "enabled": false,
+      "category": "Jogador",
+      "description": "Torna a Kay completamente invencível contra qualquer dano recebido."
     },
     {
-      "id": "no_overheat",
-      "name": "Sem Superaquecimento de Arma (No Weapon Overheat)",
+      "id": "inf_health",
+      "name": "Vida Ilimitada",
       "hotkey": "NUMPAD 2",
       "type": "toggle",
       "enabled": false,
-      "category": "Armas",
-      "description": "Impede o superaquecimento do blaster ao disparar continuamente."
+      "category": "Jogador",
+      "description": "Mantém a vida da personagem sempre no máximo (999999.0)."
     },
     {
-      "id": "infinite_health",
-      "name": "Vida Infinita (Infinite Health)",
+      "id": "edit_money",
+      "name": "Definir Créditos",
       "hotkey": "NUMPAD 3",
-      "type": "toggle",
-      "enabled": false,
-      "category": "Combate",
-      "description": "Mantém a vida da personagem sempre no máximo e previne morte por dano."
+      "type": "action_input",
+      "actionText": "APPLY",
+      "value": 100000,
+      "defaultValue": 100000,
+      "min": 0,
+      "max": 999999999,
+      "step": 1,
+      "category": "Economia",
+      "description": "Define a quantidade de Créditos desejada. Digite o valor e clique em APPLY ou pressione NUMPAD 3."
+    },
+    {
+      "id": "edit_selected_item",
+      "name": "Editar Quantidade do Item Selecionado",
+      "hotkey": "NUMPAD 4",
+      "type": "action_input",
+      "actionText": "APPLY",
+      "value": 100,
+      "defaultValue": 100,
+      "min": 1,
+      "max": 99999,
+      "step": 1,
+      "category": "Inventário",
+      "description": "Passe o mouse sobre um item no inventário, digite a quantidade desejada e clique em APPLY ou pressione NUMPAD 4."
     }
   ],
   "ea_offer_id": null,
@@ -51,6 +65,6 @@
     "steam",
     "epic"
   ],
-  "metadata_version": 5,
-  "updated_at": "2026-11-12T22:45:00.000Z"
+  "metadata_version": 6,
+  "updated_at": "2026-12-17T08:55:00.000Z"
 }
