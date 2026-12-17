@@ -41,7 +41,7 @@
     },
     {
       "id": "inf_grenades",
-      "name": "Granadas Ilimitadas (Infinite Grenades)",
+      "name": "Granadas Ilimitadas",
       "hotkey": "NUMPAD 4",
       "type": "toggle",
       "enabled": false,
@@ -209,7 +209,7 @@
     },
     {
       "id": "undo_teleport",
-      "name": "Desfazer Teleporte (Undo Teleport)",
+      "name": "Desfazer Teleporte",
       "hotkey": "Alt+NUMPAD 9",
       "type": "action",
       "isAction": true,
