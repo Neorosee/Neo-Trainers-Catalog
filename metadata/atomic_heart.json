@@ -14,66 +14,66 @@
   "cheats": [
     {
       "id": "inf_health",
-      "name": "Vida Ilimitada (Infinite Health)",
+      "name": "Vida Ilimitada ",
       "hotkey": "NUMPAD 1",
       "type": "toggle",
       "enabled": false,
       "category": "Jogador",
-      "description": "Mantém a vida do jogador sempre no máximo."
+      "description": ""
     },
     {
       "id": "inf_energy",
-      "name": "Energia Ilimitada (Infinite Energy)",
+      "name": "Energia Ilimitada",
       "hotkey": "NUMPAD 3",
       "type": "toggle",
       "enabled": false,
       "category": "Jogador",
-      "description": "Mantém a energia da luva sempre no máximo (999999.0)."
+      "description": ""
     },
     {
       "id": "inf_ammo",
-      "name": "Munição Ilimitada (Infinite Ammo)",
+      "name": "Munição Ilimitada",
       "hotkey": "NUMPAD 4",
       "type": "toggle",
       "enabled": false,
       "category": "Armas",
-      "description": "Impede o consumo de munição no inventário."
+      "description": ""
     },
     {
       "id": "no_reload",
-      "name": "Sem Recarga (No Reload)",
+      "name": "Sem Recarga",
       "hotkey": "NUMPAD 5",
       "type": "toggle",
       "enabled": false,
       "category": "Armas",
-      "description": "Mantém o carregador da arma sempre cheio (99)."
+      "description": ""
     },
     {
       "id": "no_recoil",
-      "name": "Sem Recuo (No Recoil)",
+      "name": "Sem Recuo",
       "hotkey": "NUMPAD 6",
       "type": "toggle",
       "enabled": false,
       "category": "Armas",
-      "description": "Remove o recuo das armas ao disparar."
+      "description": ""
     },
     {
       "id": "inf_cartridge",
-      "name": "Energia de Cartucho Ilimitada (Infinite Cartridge Energy)",
+      "name": "Energia de Cartucho Ilimitada",
       "hotkey": "NUMPAD 7",
       "type": "toggle",
       "enabled": false,
       "category": "Armas",
-      "description": "Mantém a energia dos cartuchos elementais sempre cheia."
+      "description": ""
     },
     {
       "id": "instant_dodge_cd",
-      "name": "Esquiva Sem Recarga (Instant Dodge Cooldown)",
+      "name": "Esquiva Sem Recarga",
       "hotkey": "NUMPAD 8",
       "type": "toggle",
       "enabled": false,
       "category": "Jogador",
-      "description": "Remove o tempo de recarga da esquiva."
+      "description": ""
     },
     {
       "id": "instant_special_cd",
@@ -95,7 +95,7 @@
     },
     {
       "id": "damage_multiplier",
-      "name": "Multiplicador de Dano (Damage Multiplier)",
+      "name": "Multiplicador de Dano",
       "hotkeyUp": "Shift+F1",
       "hotkeyDown": "Ctrl+F1",
       "type": "slider",
@@ -105,11 +105,11 @@
       "max": 100,
       "step": 0.5,
       "category": "Combate",
-      "description": "Multiplica o dano causado aos inimigos pelo fator escolhido (1 = padrão)."
+      "description": ""
     },
     {
       "id": "defense_multiplier",
-      "name": "Multiplicador de Defesa (Defense Multiplier)",
+      "name": "Multiplicador de Defesa",
       "hotkeyUp": "Shift+F2",
       "hotkeyDown": "Ctrl+F2",
       "type": "slider",
@@ -119,7 +119,7 @@
       "max": 100,
       "step": 0.5,
       "category": "Combate",
-      "description": "Divide o dano recebido pelo jogador pelo fator escolhido (1 = padrão)."
+      "description": ""
     },
     {
       "id": "stealth_mode",
@@ -128,7 +128,7 @@
       "type": "toggle",
       "enabled": false,
       "category": "Jogador",
-      "description": "Impede que inimigos e câmeras detectem o jogador."
+      "description": ""
     },
     {
       "id": "unlock_recipes",
@@ -137,20 +137,20 @@
       "type": "toggle",
       "enabled": false,
       "category": "Criação",
-      "description": "Desbloqueia todas as receitas de armas e melhorias na NORA."
+      "description": ""
     },
     {
       "id": "no_craft_req",
-      "name": "Sem Requisitos de Criação (No Crafting Requirements)",
+      "name": "Sem Requisitos de Criação",
       "hotkey": "Ctrl+NUMPAD 3",
       "type": "toggle",
       "enabled": false,
       "category": "Criação",
-      "description": "Permite criar e melhorar armas mesmo sem materiais."
+      "description": ""
     },
     {
       "id": "player_speed",
-      "name": "Velocidade do Jogador (Set Player Speed)",
+      "name": "Velocidade do Jogador",
       "hotkeyUp": "Shift+F3",
       "hotkeyDown": "Ctrl+F3",
       "type": "slider",
@@ -160,11 +160,11 @@
       "max": 10,
       "step": 0.5,
       "category": "Movimentação",
-      "description": "Ajusta o multiplicador de velocidade geral do jogador (1 = padrão)."
+      "description": ""
     },
     {
       "id": "move_speed",
-      "name": "Velocidade de Movimento (Set Movement Speed)",
+      "name": "Velocidade de Movimento",
       "hotkeyUp": "Shift+F4",
       "hotkeyDown": "Ctrl+F4",
       "type": "slider",
@@ -174,7 +174,7 @@
       "max": 10,
       "step": 0.5,
       "category": "Movimentação",
-      "description": "Ajusta o multiplicador de movimento ao andar/correr (1 = padrão)."
+      "description": ""
     },
     {
       "id": "jump_height",
