@@ -82,7 +82,7 @@
       "type": "toggle",
       "enabled": false,
       "category": "Jogador",
-      "description": "Remove o tempo de recarga das habilidades especiais da luva."
+      "description": "."
     },
     {
       "id": "one_hit_kill",
@@ -91,7 +91,7 @@
       "type": "toggle",
       "enabled": false,
       "category": "Combate",
-      "description": "Elimina qualquer inimigo com um único golpe ou tiro."
+      "description": ""
     },
     {
       "id": "damage_multiplier",
@@ -123,7 +123,7 @@
     },
     {
       "id": "stealth_mode",
-      "name": "Modo Furtivo (Stealth Mode)",
+      "name": "Modo Furtivo",
       "hotkey": "Ctrl+NUMPAD 1",
       "type": "toggle",
       "enabled": false,
@@ -178,7 +178,7 @@
     },
     {
       "id": "jump_height",
-      "name": "Altura do Pulo (Set Jump Height)",
+      "name": "Altura do Pulo",
       "hotkeyUp": "Shift+F5",
       "hotkeyDown": "Ctrl+F5",
       "type": "slider",
@@ -188,7 +188,7 @@
       "max": 10,
       "step": 0.5,
       "category": "Movimentação",
-      "description": "Ajusta o multiplicador de altura do pulo (1 = padrão)."
+      "description": ""
     },
     {
       "id": "inf_consumables",
@@ -197,11 +197,11 @@
       "type": "toggle",
       "enabled": false,
       "category": "Inventário",
-      "description": "Impede o consumo de kits médicos e consumíveis no inventário."
+      "description": ""
     },
     {
       "id": "mat_metal",
-      "name": "Editar Metal Parts (0 = Off)",
+      "name": "Editar Metal Parts",
       "hotkey": "Alt+NUMPAD 2",
       "type": "action_input",
       "actionText": "APPLY",
@@ -211,11 +211,11 @@
       "max": 999999,
       "step": 1,
       "category": "Materiais",
-      "description": "Define a quantidade de Metal Parts (0 = desativado)."
+      "description": "Define a quantidade de Metal Parts"
     },
     {
       "id": "mat_synthetic",
-      "name": "Editar Synthetic Materials (0 = Off)",
+      "name": "Editar Synthetic Materials",
       "hotkey": "Alt+NUMPAD 3",
       "type": "action_input",
       "actionText": "APPLY",
@@ -225,11 +225,11 @@
       "max": 999999,
       "step": 1,
       "category": "Materiais",
-      "description": "Define a quantidade de Synthetic Materials (0 = desativado)."
+      "description": ""
     },
     {
       "id": "mat_biomaterials",
-      "name": "Editar Biomaterials (0 = Off)",
+      "name": "Editar Biomaterials ",
       "hotkey": "Alt+NUMPAD 4",
       "type": "action_input",
       "actionText": "APPLY",
@@ -239,11 +239,11 @@
       "max": 999999,
       "step": 1,
       "category": "Materiais",
-      "description": "Define a quantidade de Biomaterials (0 = desativado)."
+      "description": ""
     },
     {
       "id": "mat_supercond",
-      "name": "Editar Superconductors (0 = Off)",
+      "name": "Editar Superconductors",
       "hotkey": "Alt+NUMPAD 5",
       "type": "action_input",
       "actionText": "APPLY",
@@ -253,11 +253,11 @@
       "max": 999999,
       "step": 1,
       "category": "Materiais",
-      "description": "Define a quantidade de Superconductors (0 = desativado)."
+      "description": ""
     },
     {
       "id": "mat_chemistries",
-      "name": "Editar Chemistries (0 = Off)",
+      "name": "Editar Chemistries",
       "hotkey": "Alt+NUMPAD 6",
       "type": "action_input",
       "actionText": "APPLY",
@@ -267,11 +267,11 @@
       "max": 999999,
       "step": 1,
       "category": "Materiais",
-      "description": "Define a quantidade de Chemistries (0 = desativado)."
+      "description": ""
     },
     {
       "id": "mat_microelec",
-      "name": "Editar Microelectronics (0 = Off)",
+      "name": "Editar Microelectronics",
       "hotkey": "Alt+NUMPAD 7",
       "type": "action_input",
       "actionText": "APPLY",
@@ -281,11 +281,11 @@
       "max": 999999,
       "step": 1,
       "category": "Materiais",
-      "description": "Define a quantidade de Microelectronics (0 = desativado)."
+      "description": ""
     },
     {
       "id": "mat_energymod",
-      "name": "Editar Energy Modules (0 = Off)",
+      "name": "Editar Energy Modules,
       "hotkey": "Alt+NUMPAD 8",
       "type": "action_input",
       "actionText": "APPLY",
@@ -299,7 +299,7 @@
     },
     {
       "id": "mat_neuromod",
-      "name": "Editar Neuromodules (0 = Off)",
+      "name": "Editar Neuromodules",
       "hotkey": "Alt+NUMPAD 9",
       "type": "action_input",
       "actionText": "APPLY",
@@ -313,7 +313,7 @@
     },
     {
       "id": "mat_neuropolymers",
-      "name": "Editar Neuropolymers (0 = Off)",
+      "name": "Editar Neuropolymers",
       "hotkey": "Alt+NUMPAD 0",
       "type": "action_input",
       "actionText": "APPLY",
