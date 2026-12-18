@@ -1,329 +1,329 @@
 {
-  "id": "dying_light_enhanced",
-  "title": "Dying Light: Enhanced Edition",
-  "steam_appid": 239140,
-  "process_name": "DyingLightGame.exe",
-  "version": "1.0.0",
-  "cover_url": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/239140/library_600x900_2x.jpg",
-  "poster_url": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/239140/library_600x900_2x.jpg",
-  "banner_url": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/239140/header.jpg",
-  "dll_url": "https://api.github.com/repos/Neorosee/Neo-Trainers-DLLS/releases/tags/V1.0.0",
-  "dll_asset_name": "DyingLightEnhancedMod.dll",
-  "sha256": "bypass",
-  "pipe_name": "\\\\.\\pipe\\DyingLightEnhanced_Trainer",
-  "cheats": [
-    {
-      "id": "inf_health",
-      "name": "Vida Ilimitada (Infinite Health)",
-      "hotkey": "NUMPAD 1",
-      "type": "toggle",
-      "enabled": false,
-      "category": "Jogador",
-      "description": "Mantém a vida do jogador em 200.0 e impede redução ao sofrer dano."
-    },
-    {
-      "id": "inf_stamina",
-      "name": "Estamina Ilimitada (Infinite Stamina)",
-      "hotkey": "NUMPAD 2",
-      "type": "toggle",
-      "enabled": false,
-      "category": "Jogador",
-      "description": "Mantém a estamina sempre cheia ao correr, escalar ou atacar."
-    },
-    {
-      "id": "inf_weapon_dur",
-      "name": "Durabilidade de Arma Ilimitada (Infinite Weapon Durability)",
-      "hotkey": "NUMPAD 3",
-      "type": "toggle",
-      "enabled": false,
-      "category": "Armas",
-      "description": "Impede que as armas percam durabilidade ao golpear."
-    },
-    {
-      "id": "inf_medkit",
-      "name": "Medkit Ilimitado (Infinite Medkit)",
-      "hotkey": "NUMPAD 4",
-      "type": "toggle",
-      "enabled": false,
-      "category": "Inventário",
-      "description": "Mantém a quantidade de kits médicos em 100."
-    },
-    {
-      "id": "inf_cash",
-      "name": "Dinheiro Ilimitado (Infinite Cash)",
-      "hotkey": "NUMPAD 5",
-      "type": "toggle",
-      "enabled": false,
-      "category": "Inventário",
-      "description": "Define o dinheiro para 99.999.999 ao abrir/atualizar o inventário."
-    },
-    {
-      "id": "inf_item",
-      "name": "Itens Ilimitados (Infinite Item)",
-      "hotkey": "NUMPAD 6",
-      "type": "toggle",
-      "enabled": false,
-      "category": "Inventário",
-      "description": "Mantém itens e materiais do inventário em pelo menos 99."
-    },
-    {
-      "id": "inf_ammo",
-      "name": "Munição Ilimitada (Infinite Ammo)",
-      "hotkey": "NUMPAD 7",
-      "type": "toggle",
-      "enabled": false,
-      "category": "Armas",
-      "description": "Mantém a munição de reserva em 999."
-    },
-    {
-      "id": "no_reload",
-      "name": "Sem Recarga (No Reload)",
-      "hotkey": "NUMPAD 8",
-      "type": "toggle",
-      "enabled": false,
-      "category": "Armas",
-      "description": "Evita o consumo do carregador da arma ao atirar."
-    },
-    {
-      "id": "super_accuracy",
-      "name": "Super Precisão (Super Accuracy)",
-      "hotkey": "NUMPAD 9",
-      "type": "toggle",
-      "enabled": false,
-      "category": "Armas",
-      "description": "Zera a dispersão da mira das armas de fogo."
-    },
-    {
-      "id": "inf_battery",
-      "name": "Bateria da Lanterna Ilimitada (Infinite Battery)",
-      "hotkey": "NUMPAD 0",
-      "type": "toggle",
-      "enabled": false,
-      "category": "Jogador",
-      "description": "Mantém a carga da lanterna sempre em 100%."
-    },
-    {
-      "id": "grapple_no_cd",
-      "name": "Gancho Sem Recarga (Grappling Hook No Cooldown)",
-      "hotkey": "Ctrl+NUMPAD 1",
-      "type": "toggle",
-      "enabled": false,
-      "category": "Jogador",
-      "description": "Remove o tempo de recarga do arpéu (Grappling Hook)."
-    },
-    {
-      "id": "inf_lockpick",
-      "name": "Gazua Ilimitada (Infinite Lockpick)",
-      "hotkey": "Ctrl+NUMPAD 2",
-      "type": "toggle",
-      "enabled": false,
-      "category": "Inventário",
-      "description": "Mantém a quantidade de gazuas em 99."
-    },
-    {
-      "id": "inf_lockpick_dur",
-      "name": "Durabilidade da Gazua Ilimitada",
-      "hotkey": "Ctrl+NUMPAD 3",
-      "type": "toggle",
-      "enabled": false,
-      "category": "Inventário",
-      "description": "Impede que a gazua quebre ao arrombar fechaduras."
-    },
-    {
-      "id": "inf_throwable",
-      "name": "Arremessáveis Ilimitados (Infinite Throwable)",
-      "hotkey": "Ctrl+NUMPAD 4",
-      "type": "toggle",
-      "enabled": false,
-      "category": "Armas",
-      "description": "Mantém itens arremessáveis (facas, granadas, sinalizadores) em 99."
-    },
-    {
-      "id": "undetectable",
-      "name": "Indetectável por Zumbis Especiais",
-      "hotkey": "Ctrl+NUMPAD 5",
-      "type": "toggle",
-      "enabled": false,
-      "category": "Jogador",
-      "description": "Impede que zumbis especiais (Voláteis) detectem o jogador."
-    },
-    {
-      "id": "one_hit_kill",
-      "name": "Morte em Um Golpe (One Hit Kill)",
-      "hotkey": "Ctrl+NUMPAD 6",
-      "type": "toggle",
-      "enabled": false,
-      "category": "Combate",
-      "description": "Reduz a vida dos inimigos para 1.0 ao atacá-los."
-    },
-    {
-      "id": "freeze_timer",
-      "name": "Congelar Tempo de Desafio (Freeze Challenge Timer)",
-      "hotkey": "Ctrl+NUMPAD 7",
-      "type": "toggle",
-      "enabled": false,
-      "category": "Mundo",
-      "description": "Congela o cronômetro durante desafios e corridas."
-    },
-    {
-      "id": "freeze_enemies",
-      "name": "Congelar Inimigos (Enemies Cannot Move)",
-      "hotkey": "Ctrl+NUMPAD 8",
-      "type": "toggle",
-      "enabled": false,
-      "category": "Combate",
-      "description": "Impede que os inimigos se movimentem."
-    },
-    {
-      "id": "xp_survivor",
-      "name": "XP de Sobrevivente Infinito",
-      "hotkey": "Alt+NUMPAD 1",
-      "type": "toggle",
-      "enabled": false,
-      "category": "Progressão",
-      "description": "Define XP de Sobrevivente para 999.999.999."
-    },
-    {
-      "id": "xp_agility",
-      "name": "XP de Agilidade Infinito",
-      "hotkey": "Alt+NUMPAD 2",
-      "type": "toggle",
-      "enabled": false,
-      "category": "Progressão",
-      "description": "Define XP de Agilidade para 999.999.999."
-    },
-    {
-      "id": "xp_power",
-      "name": "XP de Poder Infinito",
-      "hotkey": "Alt+NUMPAD 3",
-      "type": "toggle",
-      "enabled": false,
-      "category": "Progressão",
-      "description": "Define XP de Poder para 999.999.999."
-    },
-    {
-      "id": "xp_legend",
-      "name": "XP de Lenda Infinito",
-      "hotkey": "Alt+NUMPAD 4",
-      "type": "toggle",
-      "enabled": false,
-      "category": "Progressão",
-      "description": "Define XP de Lenda para 999.999.999."
-    },
-    {
-      "id": "super_speed",
-      "name": "Super Velocidade (Super Speed)",
-      "hotkeyUp": "Shift+F1",
-      "hotkeyDown": "Ctrl+F1",
-      "type": "slider",
-      "value": 1,
-      "defaultValue": 1,
-      "min": 1,
-      "max": 10,
-      "step": 0.25,
-      "category": "Movimento",
-      "description": "Multiplica a velocidade de movimento do jogador (1 = padrão)."
-    },
-    {
-      "id": "super_jump",
-      "name": "Super Pulo (Super Jump)",
-      "hotkeyUp": "Shift+F2",
-      "hotkeyDown": "Ctrl+F2",
-      "type": "slider",
-      "value": 1,
-      "defaultValue": 1,
-      "min": 1,
-      "max": 15,
-      "step": 0.5,
-      "category": "Movimento",
-      "description": "Multiplica a altura do pulo do jogador (1 = padrão)."
-    },
-    {
-      "id": "slow_enemies",
-      "name": "Desacelerar Inimigos (Slowdown Enemies)",
-      "hotkeyUp": "Shift+F3",
-      "hotkeyDown": "Ctrl+F3",
-      "type": "slider",
-      "value": 1,
-      "defaultValue": 1,
-      "min": 0.1,
-      "max": 1,
-      "step": 0.05,
-      "category": "Combate",
-      "description": "Reduz a velocidade de movimento dos inimigos (1 = padrão)."
-    },
-    {
-      "id": "daytime_plus_1h",
-      "name": "Avançar Horário (+1 Hora)",
-      "hotkey": "F5",
-      "type": "action",
-      "isAction": true,
-      "actionText": "APPLY",
-      "enabled": false,
-      "category": "Mundo",
-      "description": "Avança o relógio do jogo em 1 hora."
-    },
-    {
-      "id": "daytime_minus_1h",
-      "name": "Voltar Horário (-1 Hora)",
-      "hotkey": "F6",
-      "type": "action",
-      "isAction": true,
-      "actionText": "APPLY",
-      "enabled": false,
-      "category": "Mundo",
-      "description": "Retrocede o relógio do jogo em 1 hora."
-    },
-    {
-      "id": "save_location",
-      "name": "Salvar Localização (Save Location)",
-      "hotkey": "Alt+NUMPAD 7",
-      "type": "action",
-      "isAction": true,
-      "actionText": "APPLY",
-      "enabled": false,
-      "category": "Teleporte",
-      "description": "Salva as coordenadas atuais do jogador."
-    },
-    {
-      "id": "teleport_saved",
-      "name": "Teleportar para Local Salvo (Teleport)",
-      "hotkey": "Alt+NUMPAD 8",
-      "type": "action",
-      "isAction": true,
-      "actionText": "APPLY",
-      "enabled": false,
-      "category": "Teleporte",
-      "description": "Teleporta o jogador para a localização salva."
-    },
-    {
-      "id": "undo_teleport",
-      "name": "Desfazer Teleporte (Undo Teleportation)",
-      "hotkey": "Alt+NUMPAD 9",
-      "type": "action",
-      "isAction": true,
-      "actionText": "APPLY",
-      "enabled": false,
-      "category": "Teleporte",
-      "description": "Retorna o jogador para a posição anterior ao teleporte."
-    },
-    {
-      "id": "teleport_waypoint",
-      "name": "Teleportar para Marcador (Waypoint)",
-      "hotkey": "Alt+NUMPAD 0",
-      "type": "action",
-      "isAction": true,
-      "actionText": "APPLY",
-      "enabled": false,
-      "category": "Teleporte",
-      "description": "Teleporta o jogador para o marcador definido no mapa."
-    }
-  ],
-  "ea_offer_id": null,
-  "epic_app_name": null,
-  "supported_platforms": [
-    "steam"
-  ],
-  "metadata_version": 1,
-  "updated_at": "2026-12-18T07:05:00.000Z"
+    "id":  "dying_light_enhanced",
+    "title":  "Dying Light: Enhanced Edition",
+    "steam_appid":  239140,
+    "process_name":  "DyingLightGame.exe",
+    "version":  "1.0.0",
+    "cover_url":  "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/239140/library_600x900_2x.jpg",
+    "poster_url":  "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/239140/library_600x900_2x.jpg",
+    "banner_url":  "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/239140/header.jpg",
+    "dll_url":  "https://api.github.com/repos/Neorosee/Neo-Trainers-DLLS/releases/tags/V1.0.0",
+    "dll_asset_name":  "DyingLightEnhancedMod.dll",
+    "sha256":  "bypass",
+    "pipe_name":  "\\\\.\\pipe\\DyingLightEnhanced_Trainer",
+    "cheats":  [
+                   {
+                       "id":  "inf_health",
+                       "name":  "Vida Ilimitada",
+                       "hotkey":  "NUMPAD 1",
+                       "type":  "toggle",
+                       "enabled":  false,
+                       "category":  "Jogador",
+                       "description":  ""
+                   },
+                   {
+                       "id":  "inf_stamina",
+                       "name":  "Estamina Ilimitada",
+                       "hotkey":  "NUMPAD 2",
+                       "type":  "toggle",
+                       "enabled":  false,
+                       "category":  "Jogador",
+                       "description":  ""
+                   },
+                   {
+                       "id":  "inf_weapon_dur",
+                       "name":  "Durabilidade de Arma Ilimitada",
+                       "hotkey":  "NUMPAD 3",
+                       "type":  "toggle",
+                       "enabled":  false,
+                       "category":  "Armas",
+                       "description":  ""
+                   },
+                   {
+                       "id":  "inf_medkit",
+                       "name":  "Medkit Ilimitado",
+                       "hotkey":  "NUMPAD 4",
+                       "type":  "toggle",
+                       "enabled":  false,
+                       "category":  "Inventário",
+                       "description":  ""
+                   },
+                   {
+                       "id":  "inf_cash",
+                       "name":  "Dinheiro Ilimitado",
+                       "hotkey":  "NUMPAD 5",
+                       "type":  "toggle",
+                       "enabled":  false,
+                       "category":  "Inventário",
+                       "description":  ""
+                   },
+                   {
+                       "id":  "inf_item",
+                       "name":  "Itens Ilimitados",
+                       "hotkey":  "NUMPAD 6",
+                       "type":  "toggle",
+                       "enabled":  false,
+                       "category":  "Inventário",
+                       "description":  ""
+                   },
+                   {
+                       "id":  "inf_ammo",
+                       "name":  "Munição Ilimitada",
+                       "hotkey":  "NUMPAD 7",
+                       "type":  "toggle",
+                       "enabled":  false,
+                       "category":  "Armas",
+                       "description":  ""
+                   },
+                   {
+                       "id":  "no_reload",
+                       "name":  "Sem Recarga",
+                       "hotkey":  "NUMPAD 8",
+                       "type":  "toggle",
+                       "enabled":  false,
+                       "category":  "Armas",
+                       "description":  ""
+                   },
+                   {
+                       "id":  "super_accuracy",
+                       "name":  "Super Precisão",
+                       "hotkey":  "NUMPAD 9",
+                       "type":  "toggle",
+                       "enabled":  false,
+                       "category":  "Armas",
+                       "description":  ""
+                   },
+                   {
+                       "id":  "inf_battery",
+                       "name":  "Bateria da Lanterna Ilimitada",
+                       "hotkey":  "NUMPAD 0",
+                       "type":  "toggle",
+                       "enabled":  false,
+                       "category":  "Jogador",
+                       "description":  ""
+                   },
+                   {
+                       "id":  "grapple_no_cd",
+                       "name":  "Gancho Sem Recarga",
+                       "hotkey":  "Ctrl+NUMPAD 1",
+                       "type":  "toggle",
+                       "enabled":  false,
+                       "category":  "Jogador",
+                       "description":  ""
+                   },
+                   {
+                       "id":  "inf_lockpick",
+                       "name":  "Gazua Ilimitada",
+                       "hotkey":  "Ctrl+NUMPAD 2",
+                       "type":  "toggle",
+                       "enabled":  false,
+                       "category":  "Inventário",
+                       "description":  ""
+                   },
+                   {
+                       "id":  "inf_lockpick_dur",
+                       "name":  "Durabilidade da Gazua Ilimitada",
+                       "hotkey":  "Ctrl+NUMPAD 3",
+                       "type":  "toggle",
+                       "enabled":  false,
+                       "category":  "Inventário",
+                       "description":  ""
+                   },
+                   {
+                       "id":  "inf_throwable",
+                       "name":  "Arremessáveis Ilimitados",
+                       "hotkey":  "Ctrl+NUMPAD 4",
+                       "type":  "toggle",
+                       "enabled":  false,
+                       "category":  "Armas",
+                       "description":  ""
+                   },
+                   {
+                       "id":  "undetectable",
+                       "name":  "Indetectável por Zumbis Especiais",
+                       "hotkey":  "Ctrl+NUMPAD 5",
+                       "type":  "toggle",
+                       "enabled":  false,
+                       "category":  "Jogador",
+                       "description":  ""
+                   },
+                   {
+                       "id":  "one_hit_kill",
+                       "name":  "Morte em Um Golpe",
+                       "hotkey":  "Ctrl+NUMPAD 6",
+                       "type":  "toggle",
+                       "enabled":  false,
+                       "category":  "Combate",
+                       "description":  ""
+                   },
+                   {
+                       "id":  "freeze_timer",
+                       "name":  "Congelar Tempo de Desafio",
+                       "hotkey":  "Ctrl+NUMPAD 7",
+                       "type":  "toggle",
+                       "enabled":  false,
+                       "category":  "Mundo",
+                       "description":  ""
+                   },
+                   {
+                       "id":  "freeze_enemies",
+                       "name":  "Congelar Inimigos",
+                       "hotkey":  "Ctrl+NUMPAD 8",
+                       "type":  "toggle",
+                       "enabled":  false,
+                       "category":  "Combate",
+                       "description":  ""
+                   },
+                   {
+                       "id":  "xp_survivor",
+                       "name":  "XP de Sobrevivente Infinito",
+                       "hotkey":  "Alt+NUMPAD 1",
+                       "type":  "toggle",
+                       "enabled":  false,
+                       "category":  "Progressão",
+                       "description":  ""
+                   },
+                   {
+                       "id":  "xp_agility",
+                       "name":  "XP de Agilidade Infinito",
+                       "hotkey":  "Alt+NUMPAD 2",
+                       "type":  "toggle",
+                       "enabled":  false,
+                       "category":  "Progressão",
+                       "description":  ""
+                   },
+                   {
+                       "id":  "xp_power",
+                       "name":  "XP de Poder Infinito",
+                       "hotkey":  "Alt+NUMPAD 3",
+                       "type":  "toggle",
+                       "enabled":  false,
+                       "category":  "Progressão",
+                       "description":  ""
+                   },
+                   {
+                       "id":  "xp_legend",
+                       "name":  "XP de Lenda Infinito",
+                       "hotkey":  "Alt+NUMPAD 4",
+                       "type":  "toggle",
+                       "enabled":  false,
+                       "category":  "Progressão",
+                       "description":  ""
+                   },
+                   {
+                       "id":  "super_speed",
+                       "name":  "Super Velocidade",
+                       "hotkeyUp":  "Shift+F1",
+                       "hotkeyDown":  "Ctrl+F1",
+                       "type":  "slider",
+                       "value":  1,
+                       "defaultValue":  1,
+                       "min":  1,
+                       "max":  10,
+                       "step":  0.25,
+                       "category":  "Movimento",
+                       "description":  ""
+                   },
+                   {
+                       "id":  "super_jump",
+                       "name":  "Super Pulo",
+                       "hotkeyUp":  "Shift+F2",
+                       "hotkeyDown":  "Ctrl+F2",
+                       "type":  "slider",
+                       "value":  1,
+                       "defaultValue":  1,
+                       "min":  1,
+                       "max":  15,
+                       "step":  0.5,
+                       "category":  "Movimento",
+                       "description":  ""
+                   },
+                   {
+                       "id":  "slow_enemies",
+                       "name":  "Desacelerar Inimigos",
+                       "hotkeyUp":  "Shift+F3",
+                       "hotkeyDown":  "Ctrl+F3",
+                       "type":  "slider",
+                       "value":  1,
+                       "defaultValue":  1,
+                       "min":  0.1,
+                       "max":  1,
+                       "step":  0.05,
+                       "category":  "Combate",
+                       "description":  ""
+                   },
+                   {
+                       "id":  "daytime_plus_1h",
+                       "name":  "Avançar Horário (+1 Hora)",
+                       "hotkey":  "F5",
+                       "type":  "action",
+                       "isAction":  true,
+                       "actionText":  "APPLY",
+                       "enabled":  false,
+                       "category":  "Mundo",
+                       "description":  ""
+                   },
+                   {
+                       "id":  "daytime_minus_1h",
+                       "name":  "Voltar Horário (-1 Hora)",
+                       "hotkey":  "F6",
+                       "type":  "action",
+                       "isAction":  true,
+                       "actionText":  "APPLY",
+                       "enabled":  false,
+                       "category":  "Mundo",
+                       "description":  ""
+                   },
+                   {
+                       "id":  "save_location",
+                       "name":  "Salvar Localização",
+                       "hotkey":  "Alt+NUMPAD 7",
+                       "type":  "action",
+                       "isAction":  true,
+                       "actionText":  "APPLY",
+                       "enabled":  false,
+                       "category":  "Teleporte",
+                       "description":  ""
+                   },
+                   {
+                       "id":  "teleport_saved",
+                       "name":  "Teleportar para Local Salvo",
+                       "hotkey":  "Alt+NUMPAD 8",
+                       "type":  "action",
+                       "isAction":  true,
+                       "actionText":  "APPLY",
+                       "enabled":  false,
+                       "category":  "Teleporte",
+                       "description":  ""
+                   },
+                   {
+                       "id":  "undo_teleport",
+                       "name":  "Desfazer Teleporte",
+                       "hotkey":  "Alt+NUMPAD 9",
+                       "type":  "action",
+                       "isAction":  true,
+                       "actionText":  "APPLY",
+                       "enabled":  false,
+                       "category":  "Teleporte",
+                       "description":  ""
+                   },
+                   {
+                       "id":  "teleport_waypoint",
+                       "name":  "Teleportar para Marcador",
+                       "hotkey":  "Alt+NUMPAD 0",
+                       "type":  "action",
+                       "isAction":  true,
+                       "actionText":  "APPLY",
+                       "enabled":  false,
+                       "category":  "Teleporte",
+                       "description":  ""
+                   }
+               ],
+    "ea_offer_id":  null,
+    "epic_app_name":  null,
+    "supported_platforms":  [
+                                "steam"
+                            ],
+    "metadata_version":  1,
+    "updated_at":  "2026-12-18T07:05:00.000Z"
 }
