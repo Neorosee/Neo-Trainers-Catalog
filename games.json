@@ -382,5 +382,12 @@
         "config_url":  "https://raw.githubusercontent.com/Neorosee/Neo-Trainers-Catalog/main/metadata/dying_light_enhanced.json",
         "metadata_version":  1,
         "updated_at":  "2026-12-18T07:05:00.000Z"
+    },
+    {
+        "id":  "dying_light_2_stay_human",
+        "title":  "Dying Light 2 Stay Human",
+        "config_url":  "https://raw.githubusercontent.com/Neorosee/Neo-Trainers-Catalog/main/metadata/dying_light_2_stay_human.json",
+        "metadata_version":  1,
+        "updated_at":  "2026-12-18T18:30:00.000Z"
     }
 ]
