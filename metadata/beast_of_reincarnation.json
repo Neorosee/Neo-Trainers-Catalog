@@ -24,6 +24,88 @@
       "description": "Impede que o jogador receba dano de golpes inimigos."
     },
     {
+      "id": "inf_health",
+      "name": "Vida Infinita",
+      "name_en": "Infinite Health",
+      "hotkey": "NUMPAD 2",
+      "type": "toggle",
+      "enabled": false,
+      "category": "Jogador",
+      "category_en": "Player",
+      "description": "Mantém a vida do jogador e do lobo sempre no máximo (AibouHealthSet)."
+    },
+    {
+      "id": "max_entanglement",
+      "name": "Barra de Entrelaçamento Máxima",
+      "name_en": "Max Entanglement Gauge",
+      "hotkey": "NUMPAD 3",
+      "type": "toggle",
+      "enabled": false,
+      "category": "Jogador",
+      "category_en": "Player",
+      "description": "Mantém a barra de ressonância/entrelaçamento sempre no máximo (AibouBuddyCommandSet)."
+    },
+    {
+      "id": "max_florescence",
+      "name": "Pontos de Florescência Máximos",
+      "name_en": "Max Florescence Points",
+      "hotkey": "NUMPAD 4",
+      "type": "toggle",
+      "enabled": false,
+      "category": "Jogador",
+      "category_en": "Player",
+      "description": "Mantém os pontos de florescência sempre no máximo (AibouFlowerPointSet)."
+    },
+    {
+      "id": "max_fullness",
+      "name": "Saciedade Máxima",
+      "name_en": "Max Fullness",
+      "hotkey": "NUMPAD 5",
+      "type": "toggle",
+      "enabled": false,
+      "category": "Jogador",
+      "category_en": "Player",
+      "description": "Mantém a saciedade/fome sempre no máximo (AibouHungerSet)."
+    },
+    {
+      "id": "max_poise",
+      "name": "Equilíbrio Máximo (Sem Knockback)",
+      "name_en": "Max Poise",
+      "hotkey": "NUMPAD 6",
+      "type": "toggle",
+      "enabled": false,
+      "category": "Jogador",
+      "category_en": "Player",
+      "description": "Impede que o jogador sofra knockback (AibouKnockbackSet)."
+    },
+    {
+      "id": "super_lethal_dmg",
+      "name": "Super Dano na Barra Letal",
+      "name_en": "Super Lethal Gauge Damage",
+      "hotkey": "NUMPAD .",
+      "type": "toggle",
+      "enabled": false,
+      "category": "Combate",
+      "category_en": "Combat",
+      "description": "Enche instantaneamente a barra de atordoamento/letal dos inimigos (AibouStaggerSet)."
+    },
+    {
+      "id": "lethal_dmg_mult",
+      "name": "Multiplicador de Dano Letal",
+      "name_en": "Lethal Gauge Damage Multiplier",
+      "hotkeyUp": "NUMPAD +",
+      "hotkeyDown": "Ctrl+NUMPAD +",
+      "type": "slider",
+      "value": 1,
+      "defaultValue": 1,
+      "min": 1,
+      "max": 50,
+      "step": 0.5,
+      "category": "Combate",
+      "category_en": "Combat",
+      "description": "Multiplica o dano causado na barra letal dos inimigos (AibouStaggerSet)."
+    },
+    {
       "id": "crit_100",
       "name": "100% Chance de Crítico",
       "name_en": "100% Critical Chance",
