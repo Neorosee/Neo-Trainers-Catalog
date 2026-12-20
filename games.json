@@ -52,8 +52,8 @@
         "id":  "pragmata",
         "title":  "PRAGMATA",
         "config_url":  "https://raw.githubusercontent.com/Neorosee/Neo-Trainers-Catalog/main/metadata/pragmata.json",
-        "metadata_version":  4,
-        "updated_at":  "2026-11-07T08:30:00.000Z"
+        "metadata_version":  5,
+        "updated_at":  "2026-12-19T12:15:00.000Z"
     },
     {
         "id":  "star_wars_outlaws",
@@ -366,8 +366,8 @@
         "id":  "phantom_blade_zero",
         "title":  "Phantom Blade Zero",
         "config_url":  "https://raw.githubusercontent.com/Neorosee/Neo-Trainers-Catalog/main/metadata/phantom_blade_zero.json",
-        "metadata_version":  1,
-        "updated_at":  "2026-12-07T16:10:00.000Z"
+        "metadata_version":  2,
+        "updated_at":  "2026-12-20T15:30:00.000Z"
     },
     {
         "id":  "atomic_heart",
@@ -389,5 +389,12 @@
         "config_url":  "https://raw.githubusercontent.com/Neorosee/Neo-Trainers-Catalog/main/metadata/dying_light_2_stay_human.json",
         "metadata_version":  1,
         "updated_at":  "2026-12-18T18:30:00.000Z"
+    },
+    {
+        "id":  "beast_of_reincarnation",
+        "title":  "Beast of Reincarnation",
+        "config_url":  "https://raw.githubusercontent.com/Neorosee/Neo-Trainers-Catalog/main/metadata/beast_of_reincarnation.json",
+        "metadata_version":  1,
+        "updated_at":  "2026-12-20T22:15:00.000Z"
     }
 ]
