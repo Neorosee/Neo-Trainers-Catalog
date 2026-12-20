@@ -19,8 +19,8 @@
       "hotkey": "NUMPAD 1",
       "type": "toggle",
       "enabled": false,
-      "category": "Combate",
-      "category_en": "Combat",
+      "category": "Jogador",
+      "category_en": "Player",
       "description": "Impede que o jogador receba dano de golpes inimigos."
     },
     {
