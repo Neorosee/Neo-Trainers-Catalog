@@ -1,0 +1,161 @@
+{
+  "id": "cronos_the_new_dawn",
+  "title": "Cronos: The New Dawn",
+  "steam_appid": 2101960,
+  "process_name": "Cronos-Win64-Shipping.exe",
+  "version": "1.0.0",
+  "cover_url": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/2101960/library_600x900_2x.jpg",
+  "poster_url": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/2101960/library_600x900_2x.jpg",
+  "banner_url": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/2101960/header.jpg",
+  "dll_url": "https://api.github.com/repos/Neorosee/Neo-Trainers-DLLS/releases/tags/V1.0.0",
+  "dll_asset_name": "CronosTheNewDawnMod.dll",
+  "sha256": "bypass",
+  "pipe_name": "\\\\.\\pipe\\CronosTheNewDawn_Trainer",
+  "cheats": [
+    {
+      "id": "inf_health",
+      "name": "Vida Infinita (Infinite Health)",
+      "hotkey": "NUMPAD 1",
+      "type": "toggle",
+      "enabled": false,
+      "category": "Jogador",
+      "description": "Mantém a vida sempre em 9999.0 durante as verificações de dano e combate."
+    },
+    {
+      "id": "god_mode",
+      "name": "Modo Deus (God Mode / Ignore Hits)",
+      "hotkey": "NUMPAD 7",
+      "type": "toggle",
+      "enabled": false,
+      "category": "Jogador",
+      "description": "Ignora golpes e dano recebido (ativa o bypass de dano/morte)."
+    },
+    {
+      "id": "no_recoil",
+      "name": "Sem Recuo (No Recoil)",
+      "hotkey": "NUMPAD 2",
+      "type": "toggle",
+      "enabled": false,
+      "category": "Armas",
+      "description": "Elimina o recuo das armas ao disparar, mantendo a mira totalmente estável."
+    },
+    {
+      "id": "super_accuracy",
+      "name": "Precisão Máxima (Super Accuracy)",
+      "hotkey": "NUMPAD 8",
+      "type": "toggle",
+      "enabled": false,
+      "category": "Armas",
+      "description": "Zera a dispersão dos disparos para máxima precisão ao atirar."
+    },
+    {
+      "id": "no_sway",
+      "name": "Sem Balanço na Mira (No Aim Sway)",
+      "hotkey": "NUMPAD 9",
+      "type": "toggle",
+      "enabled": false,
+      "category": "Armas",
+      "description": "Remove o balanço/oscilação da câmera e da mira ao apontar a arma."
+    },
+    {
+      "id": "rapid_fire",
+      "name": "Tiro Rápido (Rapid Fire)",
+      "hotkey": "NUMPAD 3",
+      "type": "toggle",
+      "enabled": false,
+      "category": "Armas",
+      "description": "Zera o tempo de recarga entre disparos para atirar com cadência máxima."
+    },
+    {
+      "id": "instant_charge",
+      "name": "Tiro Carregado Instantâneo (Instant Recharge Shot)",
+      "hotkey": "NUMPAD 4",
+      "type": "toggle",
+      "enabled": false,
+      "category": "Armas",
+      "description": "Reduz drasticamente o tempo de carregamento dos tiros carregados (0.01x)."
+    },
+    {
+      "id": "no_crafting",
+      "name": "Criação Gratuita (No Crafting Requirement)",
+      "hotkey": "NUMPAD 5",
+      "type": "toggle",
+      "enabled": false,
+      "category": "Inventário",
+      "description": "Zera a quantidade exigida de recursos na criação de itens."
+    },
+    {
+      "id": "upgrade_no_core",
+      "name": "Upgrade Sem Núcleo (Can Upgrade Without Core)",
+      "hotkey": "NUMPAD 6",
+      "type": "toggle",
+      "enabled": false,
+      "category": "Melhorias",
+      "description": "Permite realizar melhorias mesmo sem núcleos exigidos (zera o requisito de Core)."
+    },
+    {
+      "id": "edit_energy",
+      "name": "Editar Energia (Edit Energy)",
+      "hotkey": "Ctrl+NUMPAD 1",
+      "type": "action_input",
+      "actionText": "APPLY",
+      "value": 999999,
+      "defaultValue": 999999,
+      "min": 1,
+      "max": 9999999,
+      "step": 1,
+      "category": "Inventário",
+      "description": "Define a quantidade exata de Energia (Energy) no inventário. Digite o valor desejado e clique em APPLY ou pressione Ctrl+NUMPAD 1."
+    },
+    {
+      "id": "defense_multiplier",
+      "name": "Multiplicador de Defesa (Defense Multiplier)",
+      "type": "slider",
+      "value": 1.0,
+      "defaultValue": 1.0,
+      "min": 1.0,
+      "max": 100.0,
+      "step": 1.0,
+      "hotkeyUp": "Shift+F1",
+      "hotkeyDown": "Ctrl+F1",
+      "category": "Jogador",
+      "description": "Divide o dano recebido pelo fator escolhido (1.0 mantém o padrão; acima de 1.0 aumenta a defesa)."
+    },
+    {
+      "id": "change_fov",
+      "name": "Campo de Visão (Change FOV)",
+      "type": "slider",
+      "value": 0.0,
+      "defaultValue": 0.0,
+      "min": 0.0,
+      "max": 140.0,
+      "step": 1.0,
+      "hotkeyUp": "Shift+F2",
+      "hotkeyDown": "Ctrl+F2",
+      "category": "Câmera",
+      "description": "Define o campo de visão (FOV) da câmera. Use 0 para manter o padrão do jogo ou ajuste entre 1 e 140 (ex.: 100)."
+    },
+    {
+      "id": "damage_multiplier",
+      "name": "Multiplicador de Dano (Damage Multiplier)",
+      "type": "slider",
+      "value": 1.0,
+      "defaultValue": 1.0,
+      "min": 1.0,
+      "max": 100.0,
+      "step": 1.0,
+      "hotkeyUp": "Shift+F3",
+      "hotkeyDown": "Ctrl+F3",
+      "category": "Combate",
+      "description": "Multiplica o dano causado aos inimigos pelo fator configurado (1.0 = padrão até 100.0x)."
+    }
+  ],
+  "ea_offer_id": null,
+  "epic_app_name": null,
+  "supported_platforms": [
+    "steam",
+    "epic"
+  ],
+  "metadata_version": 2,
+  "updated_at": "2026-12-05T23:52:00.000Z"
+}
