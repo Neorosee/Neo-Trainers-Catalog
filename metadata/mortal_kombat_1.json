@@ -1,0 +1,133 @@
+{
+  "id": "mortal_kombat_1",
+  "title": "Mortal Kombat 1",
+  "steam_appid": 1971870,
+  "process_name": "MK12.exe",
+  "version": "1.0.0",
+  "cover_url": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1971870/library_600x900_2x.jpg",
+  "poster_url": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1971870/library_600x900_2x.jpg",
+  "banner_url": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1971870/header.jpg",
+  "dll_url": "https://api.github.com/repos/Neorosee/Neo-Trainers-DLLS/releases/tags/V1.0.0",
+  "dll_asset_name": "MortalKombat1Mod.dll",
+  "sha256": "bypass",
+  "pipe_name": "\\\\.\\pipe\\MortalKombat1_Trainer",
+  "cheats": [
+    {
+      "id": "god_mode",
+      "name": "Modo Deus (God Mode)",
+      "hotkey": "NUMPAD 1",
+      "type": "toggle",
+      "enabled": false,
+      "category": "Jogador",
+      "description": "Imunidade a golpes e ataques recebidos durante a luta."
+    },
+    {
+      "id": "inf_health",
+      "name": "Vida Infinita (Infinite Health)",
+      "hotkey": "NUMPAD 2",
+      "type": "toggle",
+      "enabled": false,
+      "category": "Jogador",
+      "description": "Mantém a barra de vida do Player 1 sempre no máximo."
+    },
+    {
+      "id": "max_special",
+      "name": "Barra de Especial Máxima (Max Special Gauge)",
+      "hotkey": "NUMPAD 3",
+      "type": "toggle",
+      "enabled": false,
+      "category": "Barras",
+      "description": "Mantém a barra de Super/Especial do Player 1 sempre cheia."
+    },
+    {
+      "id": "max_kameo",
+      "name": "Barra de Kameo Máxima (Max Kameo Gauge)",
+      "hotkey": "NUMPAD 4",
+      "type": "toggle",
+      "enabled": false,
+      "category": "Barras",
+      "description": "Mantém a barra de Kameo do Player 1 sempre cheia."
+    },
+    {
+      "id": "fatal_blow_anytime",
+      "name": "Fatal Blow a Qualquer Momento",
+      "hotkey": "NUMPAD 5",
+      "type": "toggle",
+      "enabled": false,
+      "category": "Combate",
+      "description": "Permite usar o Fatal Blow com qualquer quantidade de vida."
+    },
+    {
+      "id": "inf_fatal_blows",
+      "name": "Fatal Blows Infinitos por Luta",
+      "hotkey": "NUMPAD 6",
+      "type": "toggle",
+      "enabled": false,
+      "category": "Combate",
+      "description": "Permite ativar o Fatal Blow várias vezes na mesma partida."
+    },
+    {
+      "id": "empty_opp_kameo",
+      "name": "Zerar Barra de Kameo do Oponente",
+      "hotkey": "NUMPAD 9",
+      "type": "toggle",
+      "enabled": false,
+      "category": "Oponente",
+      "description": "Mantém a barra de Kameo do oponente sempre zerada."
+    },
+    {
+      "id": "empty_opp_special",
+      "name": "Zerar Barra de Especial do Oponente",
+      "hotkey": "NUMPAD 0",
+      "type": "toggle",
+      "enabled": false,
+      "category": "Oponente",
+      "description": "Mantém a barra de Especial do oponente sempre zerada."
+    },
+    {
+      "id": "one_hit_kill",
+      "name": "Morte com 1 Golpe (One Hit Kills)",
+      "hotkey": "NUMPAD .",
+      "type": "toggle",
+      "enabled": false,
+      "category": "Combate",
+      "description": "Causa dano massivo para derrotar o oponente com um único golpe."
+    },
+    {
+      "id": "damage_multiplier",
+      "name": "Multiplicador de Dano (Damage Multiplier)",
+      "type": "slider",
+      "value": 1.0,
+      "defaultValue": 1.0,
+      "min": 1.0,
+      "max": 100.0,
+      "step": 1.0,
+      "hotkeyUp": "Shift+F1",
+      "hotkeyDown": "Ctrl+F1",
+      "category": "Combate",
+      "description": "Multiplica o dano causado pelo Player 1 (1.0x até 100.0x)."
+    },
+    {
+      "id": "defense_multiplier",
+      "name": "Multiplicador de Defesa (Defense Multiplier)",
+      "type": "slider",
+      "value": 1.0,
+      "defaultValue": 1.0,
+      "min": 1.0,
+      "max": 100.0,
+      "step": 1.0,
+      "hotkeyUp": "Shift+F2",
+      "hotkeyDown": "Ctrl+F2",
+      "category": "Jogador",
+      "description": "Divide o dano recebido pelo Player 1 (1.0x até 100.0x)."
+    }
+  ],
+  "ea_offer_id": null,
+  "epic_app_name": null,
+  "supported_platforms": [
+    "steam",
+    "epic"
+  ],
+  "metadata_version": 1,
+  "updated_at": "2026-12-22T22:00:00.000Z"
+}
