@@ -15,42 +15,54 @@
       "name": "Vida Infinita",
       "hotkey": "NUMPAD 1",
       "enabled": false,
-      "category": "Jogador"
+      "category": "Jogador",
+      "name_en": "Infinite Health",
+      "category_en": "Player"
     },
     {
       "id": "inf_stamina",
       "name": "Estamina Infinita",
       "hotkey": "NUMPAD 2",
       "enabled": false,
-      "category": "Jogador"
+      "category": "Jogador",
+      "name_en": "Infinite Stamina",
+      "category_en": "Player"
     },
     {
       "id": "zero_radiation",
       "name": "Radiação Zero",
       "hotkey": "NUMPAD 3",
       "enabled": false,
-      "category": "Sobrevivência"
+      "category": "Sobrevivência",
+      "name_en": "Zero Radiation",
+      "category_en": "Survival"
     },
     {
       "id": "inf_ammo",
       "name": "Munição Infinita",
       "hotkey": "NUMPAD 4",
       "enabled": false,
-      "category": "Armas"
+      "category": "Armas",
+      "name_en": "Infinite Ammo",
+      "category_en": "Weapons"
     },
     {
       "id": "no_recoil",
       "name": "Sem Recuo de Arma",
       "hotkey": "NUMPAD 5",
       "enabled": false,
-      "category": "Armas"
+      "category": "Armas",
+      "name_en": "No Weapon Recoil",
+      "category_en": "Weapons"
     },
     {
       "id": "inf_weight",
       "name": "Peso de Inventário Infinito",
       "hotkey": "NUMPAD 6",
       "enabled": false,
-      "category": "Inventário"
+      "category": "Inventário",
+      "name_en": "Infinite Carry Weight",
+      "category_en": "Inventory"
     }
   ],
   "ea_offer_id": null,
@@ -58,5 +70,7 @@
   "supported_platforms": [
     "steam",
     "epic"
-  ]
+  ],
+  "metadata_version": 3,
+  "updated_at": "2026-12-25T19:25:00.000Z"
 }
