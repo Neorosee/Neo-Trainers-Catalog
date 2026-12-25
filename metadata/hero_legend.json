@@ -4,7 +4,7 @@
   "steam_appid": 389170,
   "process_name": "DumaLegend.exe",
   "version": "2.0.1",
-  "cover_url": "https://i.ibb.co/Jwhn7C5Y/Captura-de-tela-2026-09-23-075650.png",
+  "cover_url": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/389170/library_600x900_2x.jpg",
   "dll_url": "https://api.github.com/repos/Neorosee/Neo-Trainers-DLLS/releases/tags/V1.0.0",
   "dll_asset_name": "HeroLegendMod.dll",
   "sha256": "bypass",
@@ -82,6 +82,8 @@
   "supported_platforms": [
     "steam"
   ],
-  "metadata_version": 3,
-  "updated_at": "2026-12-25T19:25:00.000Z"
+  "metadata_version": 4,
+  "updated_at": "2026-12-25T20:20:00.000Z",
+  "poster_url": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/389170/library_600x900_2x.jpg",
+  "banner_url": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/389170/library_hero.jpg"
 }
