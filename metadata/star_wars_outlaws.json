@@ -6,7 +6,7 @@
   "version": "1.0.0",
   "cover_url": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/2842040/library_600x900_2x.jpg",
   "poster_url": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/2842040/library_600x900_2x.jpg",
-  "banner_url": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/2842040/header.jpg",
+  "banner_url": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/2842040/library_hero_2x.jpg",
   "dll_url": "https://api.github.com/repos/Neorosee/Neo-Trainers-DLLS/releases/tags/V1.0.0",
   "dll_asset_name": "StarWarsOutlawsMod.dll",
   "sha256": "bypass",
@@ -399,6 +399,6 @@
     "steam",
     "epic"
   ],
-  "metadata_version": 8,
-  "updated_at": "2026-12-25T19:25:00.000Z"
+  "metadata_version": 9,
+  "updated_at": "2026-12-25T20:30:00.000Z"
 }
