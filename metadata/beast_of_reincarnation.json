@@ -6,7 +6,7 @@
   "version": "1.0.0",
   "cover_url": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/2001760/library_600x900_2x.jpg",
   "poster_url": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/2001760/library_600x900_2x.jpg",
-  "banner_url": "https://4kwallpapers.com/images/walls/thumbs_3t/26406.jpg",
+  "banner_url": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/2001760/header.jpg",
   "dll_url": "https://api.github.com/repos/Neorosee/Neo-Trainers-DLLS/releases/tags/V1.0.0",
   "dll_asset_name": "BeastOfReincarnationMod.dll",
   "sha256": "bypass",
@@ -19,9 +19,10 @@
       "hotkey": "NUMPAD 1",
       "type": "toggle",
       "enabled": false,
-      "category": "Jogador",
-      "category_en": "Player",
-      "description": "Impede que o jogador receba dano de golpes inimigos."
+      "category": "Combate",
+      "category_en": "Combat",
+      "description": "Impede que o jogador receba dano de golpes inimigos.",
+      "description_en": "Prevents the player from taking damage from enemy hits."
     },
     {
       "id": "inf_health",
@@ -32,7 +33,8 @@
       "enabled": false,
       "category": "Jogador",
       "category_en": "Player",
-      "description": "Mantém a vida do jogador e do lobo sempre no máximo (AibouHealthSet)."
+      "description": "Mantém a vida do jogador e do lobo sempre no máximo (AibouHealthSet).",
+      "description_en": "Keeps both player and wolf health locked at maximum."
     },
     {
       "id": "max_entanglement",
@@ -43,7 +45,8 @@
       "enabled": false,
       "category": "Jogador",
       "category_en": "Player",
-      "description": "Mantém a barra de ressonância/entrelaçamento sempre no máximo (AibouBuddyCommandSet)."
+      "description": "Mantém a barra de ressonância/entrelaçamento sempre no máximo (AibouBuddyCommandSet).",
+      "description_en": "Keeps the resonance/buddy command gauge always full."
     },
     {
       "id": "max_florescence",
@@ -54,7 +57,8 @@
       "enabled": false,
       "category": "Jogador",
       "category_en": "Player",
-      "description": "Mantém os pontos de florescência sempre no máximo (AibouFlowerPointSet)."
+      "description": "Mantém os pontos de florescência sempre no máximo (AibouFlowerPointSet).",
+      "description_en": "Keeps flower points always at maximum."
     },
     {
       "id": "max_fullness",
@@ -65,7 +69,8 @@
       "enabled": false,
       "category": "Jogador",
       "category_en": "Player",
-      "description": "Mantém a saciedade/fome sempre no máximo (AibouHungerSet)."
+      "description": "Mantém a saciedade/fome sempre no máximo (AibouHungerSet).",
+      "description_en": "Keeps fullness/hunger locked at maximum."
     },
     {
       "id": "max_poise",
@@ -76,7 +81,8 @@
       "enabled": false,
       "category": "Jogador",
       "category_en": "Player",
-      "description": "Impede que o jogador sofra knockback (AibouKnockbackSet)."
+      "description": "Impede que o jogador sofra knockback (AibouKnockbackSet).",
+      "description_en": "Prevents the player from suffering knockback."
     },
     {
       "id": "super_lethal_dmg",
@@ -87,7 +93,8 @@
       "enabled": false,
       "category": "Combate",
       "category_en": "Combat",
-      "description": "Enche instantaneamente a barra de atordoamento/letal dos inimigos (AibouStaggerSet)."
+      "description": "Enche instantaneamente a barra de atordoamento/letal dos inimigos (AibouStaggerSet).",
+      "description_en": "Instantly fills enemies' stagger/lethal gauge."
     },
     {
       "id": "lethal_dmg_mult",
@@ -103,7 +110,8 @@
       "step": 0.5,
       "category": "Combate",
       "category_en": "Combat",
-      "description": "Multiplica o dano causado na barra letal dos inimigos (AibouStaggerSet)."
+      "description": "Multiplica o dano causado na barra letal dos inimigos (AibouStaggerSet).",
+      "description_en": "Multiplies stagger/lethal damage dealt to enemies."
     },
     {
       "id": "crit_100",
@@ -114,7 +122,8 @@
       "enabled": false,
       "category": "Combate",
       "category_en": "Combat",
-      "description": "Todos os ataques do jogador causam acerto crítico."
+      "description": "Todos os ataques do jogador causam acerto crítico.",
+      "description_en": "All player attacks deal critical hits."
     },
     {
       "id": "stealth_mode",
@@ -125,7 +134,8 @@
       "enabled": false,
       "category": "Combate",
       "category_en": "Combat",
-      "description": "Inimigos não detectam o jogador."
+      "description": "Inimigos não detectam o jogador.",
+      "description_en": "Enemies cannot detect the player."
     },
     {
       "id": "one_hit_kill",
@@ -136,7 +146,8 @@
       "enabled": false,
       "category": "Combate",
       "category_en": "Combat",
-      "description": "Elimina inimigos com um único golpe (protege jogador e lobo)."
+      "description": "Elimina inimigos com um único golpe (protege jogador e lobo).",
+      "description_en": "Eliminates enemies in a single hit (protects player and wolf)."
     },
     {
       "id": "damage_mult",
@@ -152,7 +163,8 @@
       "step": 0.5,
       "category": "Combate",
       "category_en": "Combat",
-      "description": "Multiplica o dano causado aos inimigos."
+      "description": "Multiplica o dano causado aos inimigos.",
+      "description_en": "Multiplies damage dealt to enemies."
     },
     {
       "id": "defense_mult",
@@ -168,7 +180,8 @@
       "step": 0.5,
       "category": "Combate",
       "category_en": "Combat",
-      "description": "Reduz o dano recebido dividindo pelo multiplicador."
+      "description": "Reduz o dano recebido dividindo pelo multiplicador.",
+      "description_en": "Reduces incoming damage by dividing by the multiplier."
     },
     {
       "id": "edit_amber",
@@ -185,7 +198,8 @@
       "step": 1000,
       "category": "Inventário & Recursos",
       "category_en": "Inventory & Resources",
-      "description": "Define a quantidade de Amber."
+      "description": "Define a quantidade de Amber.",
+      "description_en": "Sets the Amber amount."
     },
     {
       "id": "amber_mult",
@@ -201,7 +215,8 @@
       "step": 0.5,
       "category": "Inventário & Recursos",
       "category_en": "Inventory & Resources",
-      "description": "Multiplica o Amber ganho."
+      "description": "Multiplica o Amber ganho.",
+      "description_en": "Multiplies Amber gained."
     },
     {
       "id": "edit_selected_item_amount",
@@ -218,7 +233,8 @@
       "step": 10,
       "category": "Inventário & Recursos",
       "category_en": "Inventory & Resources",
-      "description": "Altera a quantidade do item selecionado no inventário."
+      "description": "Altera a quantidade do item selecionado no inventário.",
+      "description_en": "Edits the quantity of the selected inventory item."
     },
     {
       "id": "edit_storage_item_amount",
@@ -235,7 +251,8 @@
       "step": 50,
       "category": "Inventário & Recursos",
       "category_en": "Inventory & Resources",
-      "description": "Mantém a quantidade dos itens no armazenamento (0 desativa)."
+      "description": "Mantém a quantidade dos itens no armazenamento (0 desativa).",
+      "description_en": "Locks storage item quantities (0 = disabled)."
     },
     {
       "id": "inf_exp",
@@ -246,7 +263,8 @@
       "enabled": false,
       "category": "Progressão",
       "category_en": "Progression",
-      "description": "Concede experiência máxima ao ganhar EXP."
+      "description": "Concede experiência máxima ao ganhar EXP.",
+      "description_en": "Grants maximum experience upon gaining EXP."
     },
     {
       "id": "exp_mult",
@@ -262,7 +280,8 @@
       "step": 0.5,
       "category": "Progressão",
       "category_en": "Progression",
-      "description": "Multiplica a EXP obtida."
+      "description": "Multiplica a EXP obtida.",
+      "description_en": "Multiplies EXP earned."
     },
     {
       "id": "skill_point_mult",
@@ -278,7 +297,8 @@
       "step": 0.5,
       "category": "Progressão",
       "category_en": "Progression",
-      "description": "Multiplica os pontos de habilidade ganhos."
+      "description": "Multiplica os pontos de habilidade ganhos.",
+      "description_en": "Multiplies skill points earned."
     },
     {
       "id": "freeze_time",
@@ -289,7 +309,8 @@
       "enabled": false,
       "category": "Mundo",
       "category_en": "World",
-      "description": "Congela a passagem de tempo do dia."
+      "description": "Congela a passagem de tempo do dia.",
+      "description_en": "Freezes the time of day."
     },
     {
       "id": "time_pass_speed",
@@ -305,11 +326,12 @@
       "step": 0.1,
       "category": "Mundo",
       "category_en": "World",
-      "description": "Controla a velocidade de passagem do dia."
+      "description": "Controla a velocidade de passagem do dia.",
+      "description_en": "Controls day/night cycle speed."
     },
     {
       "id": "move_speed",
-      "name": "Multiplicador de Velocidade de Movimento",
+      "name": "Velocidade de Movimento",
       "name_en": "Set Move Speed",
       "hotkeyUp": "Alt+NUMPAD 7",
       "hotkeyDown": "Ctrl+Alt+NUMPAD 7",
@@ -319,14 +341,15 @@
       "min": 1,
       "max": 10,
       "step": 0.25,
-      "category": "Física",
-      "category_en": "Physical",
-      "description": "Ajusta a velocidade de movimento do jogador."
+      "category": "Movimento & Câmera",
+      "category_en": "Movement & Camera",
+      "description": "Ajusta a velocidade de movimento do jogador.",
+      "description_en": "Adjusts player movement speed."
     },
     {
       "id": "player_speed",
-      "name": "Multiplicador de Velocidade do Jogador",
-      "name_en": "Player Speed ​​Multiplier",
+      "name": "Velocidade do Jogador",
+      "name_en": "Set Player Speed",
       "hotkeyUp": "Alt+NUMPAD 8",
       "hotkeyDown": "Ctrl+Alt+NUMPAD 8",
       "type": "slider",
@@ -335,14 +358,15 @@
       "min": 0.25,
       "max": 10,
       "step": 0.25,
-      "category": "Física",
-      "category_en": "Physical",
-      "description": "Ajusta a velocidade de animação/ação do jogador e lobo."
+      "category": "Movimento & Câmera",
+      "category_en": "Movement & Camera",
+      "description": "Ajusta a velocidade de animação/ação do jogador e lobo.",
+      "description_en": "Adjusts player and wolf action speed."
     },
     {
       "id": "ai_speed",
-      "name": "Multiplicador de Velocidade da IA",
-      "name_en": "AI Speed ​​Multiplier",
+      "name": "Velocidade da IA",
+      "name_en": "Set AI Speed",
       "hotkeyUp": "Alt+NUMPAD 9",
       "hotkeyDown": "Ctrl+Alt+NUMPAD 9",
       "type": "slider",
@@ -351,14 +375,15 @@
       "min": 0.1,
       "max": 5,
       "step": 0.1,
-      "category": "Física",
-      "category_en": "Physical",
-      "description": "Ajusta a velocidade dos inimigos."
+      "category": "Movimento & Câmera",
+      "category_en": "Movement & Camera",
+      "description": "Ajusta a velocidade dos inimigos.",
+      "description_en": "Adjusts enemy movement and action speed."
     },
     {
       "id": "jump_height",
-      "name": "Multiplicador de Altura de Salto,
-      "name_en": "Jump Height Multiplier",
+      "name": "Altura do Pulo",
+      "name_en": "Set Jump Height",
       "hotkeyUp": "Alt+NUMPAD 0",
       "hotkeyDown": "Ctrl+Alt+NUMPAD 0",
       "type": "slider",
@@ -367,14 +392,15 @@
       "min": 1,
       "max": 10,
       "step": 0.25,
-      "category": "Física",
-      "category_en": "Physical",
-      "description": "Multiplica a altura do pulo."
+      "category": "Movimento & Câmera",
+      "category_en": "Movement & Camera",
+      "description": "Multiplica a altura do pulo.",
+      "description_en": "Multiplies jump height."
     },
     {
       "id": "gravity",
-      "name": "Força da Gravidade",
-      "name_en": "Force of Gravity",
+      "name": "Gravidade",
+      "name_en": "Set Gravity",
       "hotkeyUp": "Alt+NUMPAD .",
       "hotkeyDown": "Ctrl+Alt+NUMPAD .",
       "type": "slider",
@@ -383,13 +409,14 @@
       "min": 0.1,
       "max": 5,
       "step": 0.1,
-     "category": "Física",
-      "category_en": "Physical",
-      "description": "Ajusta a gravidade aplicada ao jogador."
+      "category": "Movimento & Câmera",
+      "category_en": "Movement & Camera",
+      "description": "Ajusta a gravidade aplicada ao jogador.",
+      "description_en": "Adjusts gravity applied to the player."
     },
     {
       "id": "fov",
-      "name": "Campo de Visão",
+      "name": "Campo de Visão (FOV)",
       "name_en": "Set FOV",
       "hotkey": "Alt+NUMPAD +",
       "type": "action_input",
@@ -402,7 +429,8 @@
       "step": 5,
       "category": "Movimento & Câmera",
       "category_en": "Movement & Camera",
-      "description": "Define o FOV da câmera (0 restaura o padrão)."
+      "description": "Define o FOV da câmera (0 restaura o padrão).",
+      "description_en": "Sets camera FOV (0 restores default)."
     },
     {
       "id": "fly_mode",
@@ -413,7 +441,8 @@
       "enabled": false,
       "category": "Movimento & Câmera",
       "category_en": "Movement & Camera",
-      "description": "Permite voar livremente pelo mapa."
+      "description": "Permite voar livremente pelo mapa.",
+      "description_en": "Allows flying freely around the map."
     }
   ],
   "ea_offer_id": null,
@@ -422,6 +451,6 @@
     "steam",
     "epic"
   ],
-  "metadata_version": 1,
-  "updated_at": "2026-12-20T22:15:00.000Z"
+  "metadata_version": 2,
+  "updated_at": "2026-12-25T19:25:00.000Z"
 }
