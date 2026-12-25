@@ -4,9 +4,9 @@
   "steam_appid": 2001760,
   "process_name": "BeastOfReincarnation-Win64-Shipping.exe",
   "version": "1.0.0",
-  "cover_url": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/2001760/library_600x900_2x.jpg",
-  "poster_url": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/2001760/library_600x900_2x.jpg",
-  "banner_url": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/2001760/header.jpg",
+  "cover_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2001760/d068139fe039e26a6a9d9f57ac5d89785b984d33/header.jpg?t=1796856889",
+  "poster_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2001760/d068139fe039e26a6a9d9f57ac5d89785b984d33/header.jpg?t=1796856889",
+  "banner_url": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/2001760/library_hero_2x.jpg",
   "dll_url": "https://api.github.com/repos/Neorosee/Neo-Trainers-DLLS/releases/tags/V1.0.0",
   "dll_asset_name": "BeastOfReincarnationMod.dll",
   "sha256": "bypass",
@@ -451,6 +451,6 @@
     "steam",
     "epic"
   ],
-  "metadata_version": 2,
-  "updated_at": "2026-12-25T19:25:00.000Z"
+  "metadata_version": 3,
+  "updated_at": "2026-12-25T20:30:00.000Z"
 }
