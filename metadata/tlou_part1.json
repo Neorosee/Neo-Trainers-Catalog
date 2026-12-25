@@ -19,7 +19,10 @@
       "type": "toggle",
       "enabled": false,
       "category": "Combate",
-      "description": "Mantém a munição em reserva infinita (9999) impedindo que acabe ao disparar."
+      "description": "Mantém a munição em reserva infinita (9999) impedindo que acabe ao disparar ou criar itens.",
+      "name_en": "Infinite Ammo",
+      "category_en": "Combat",
+      "description_en": "Keeps reserve ammo infinite (9999), preventing depletion."
     },
     {
       "id": "no_reload",
@@ -28,7 +31,10 @@
       "type": "toggle",
       "enabled": false,
       "category": "Combate",
-      "description": "Mantém o pente da arma sempre cheio (99 munições no pente) sem necessidade de recarregar."
+      "description": "Mantém o pente da arma sempre cheio (99 munições no pente) sem necessidade de recarregar.",
+      "name_en": "No Reload",
+      "category_en": "Combat",
+      "description_en": "Keeps weapon magazine always full (99 rounds) without reloading."
     }
   ],
   "ea_offer_id": null,
@@ -37,6 +43,6 @@
     "steam",
     "epic"
   ],
-  "metadata_version": 1,
-  "updated_at": "2026-11-06T17:40:00.000Z"
+  "metadata_version": 2,
+  "updated_at": "2026-12-25T19:25:00.000Z"
 }
