@@ -3,29 +3,29 @@
     "id": "gta_vcdefinitive",
     "title": "Grand Theft Auto: Vice City Definitive Edition",
     "config_url": "https://raw.githubusercontent.com/Neorosee/Neo-Trainers-Catalog/main/metadata/gta_vcdefinitive.json",
-    "metadata_version": 17,
-    "updated_at": "2026-12-25T19:25:00.000Z"
+    "metadata_version": 18,
+    "updated_at": "2026-12-25T20:20:00.000Z"
   },
   {
     "id": "gta_sadefinitive",
     "title": "Grand Theft Auto: San Andreas Definitive Edition",
     "config_url": "https://raw.githubusercontent.com/Neorosee/Neo-Trainers-Catalog/main/metadata/gta_sadefinitive.json",
-    "metadata_version": 9,
-    "updated_at": "2026-12-25T19:25:00.000Z"
+    "metadata_version": 10,
+    "updated_at": "2026-12-25T20:20:00.000Z"
   },
   {
     "id": "dying_light_beast",
     "title": "Dying Light: The Beast",
     "config_url": "https://raw.githubusercontent.com/Neorosee/Neo-Trainers-Catalog/main/metadata/dying_light_beast.json",
-    "metadata_version": 3,
-    "updated_at": "2026-12-25T19:25:00.000Z"
+    "metadata_version": 4,
+    "updated_at": "2026-12-25T20:20:00.000Z"
   },
   {
     "id": "jedi_survivor",
     "title": "Star Wars Jedi: Survivor",
     "config_url": "https://raw.githubusercontent.com/Neorosee/Neo-Trainers-Catalog/main/metadata/jedi_survivor.json",
-    "metadata_version": 3,
-    "updated_at": "2026-12-25T19:25:00.000Z"
+    "metadata_version": 4,
+    "updated_at": "2026-12-25T20:20:00.000Z"
   },
   {
     "id": "days_gone",
@@ -45,15 +45,15 @@
     "id": "hero_legend",
     "title": "A Lenda do HerÃ³i",
     "config_url": "https://raw.githubusercontent.com/Neorosee/Neo-Trainers-Catalog/main/metadata/hero_legend.json",
-    "metadata_version": 3,
-    "updated_at": "2026-12-25T19:25:00.000Z"
+    "metadata_version": 4,
+    "updated_at": "2026-12-25T20:20:00.000Z"
   },
   {
     "id": "pragmata",
     "title": "PRAGMATA",
     "config_url": "https://raw.githubusercontent.com/Neorosee/Neo-Trainers-Catalog/main/metadata/pragmata.json",
-    "metadata_version": 5,
-    "updated_at": "2026-12-19T12:15:00.000Z"
+    "metadata_version": 6,
+    "updated_at": "2026-12-25T20:20:00.000Z"
   },
   {
     "id": "star_wars_outlaws",
@@ -66,15 +66,15 @@
     "id": "stalker_2",
     "title": "S.T.A.L.K.E.R. 2: Heart of Chornobyl",
     "config_url": "https://raw.githubusercontent.com/Neorosee/Neo-Trainers-Catalog/main/metadata/stalker_2.json",
-    "metadata_version": 3,
-    "updated_at": "2026-12-25T19:25:00.000Z"
+    "metadata_version": 4,
+    "updated_at": "2026-12-25T20:20:00.000Z"
   },
   {
     "id": "jedi_fallen_order",
     "title": "Star Wars Jedi: Fallen Order",
     "config_url": "https://raw.githubusercontent.com/Neorosee/Neo-Trainers-Catalog/main/metadata/jedi_fallen_order.json",
-    "metadata_version": 3,
-    "updated_at": "2026-12-25T19:25:00.000Z"
+    "metadata_version": 4,
+    "updated_at": "2026-12-25T20:20:00.000Z"
   },
   {
     "id": "re4_remake",
@@ -94,8 +94,8 @@
     "id": "atomfall",
     "title": "Atomfall",
     "config_url": "https://raw.githubusercontent.com/Neorosee/Neo-Trainers-Catalog/main/metadata/atomfall.json",
-    "metadata_version": 3,
-    "updated_at": "2026-12-25T19:25:00.000Z"
+    "metadata_version": 4,
+    "updated_at": "2026-12-25T20:20:00.000Z"
   },
   {
     "id": "destroy_all_humans_2",
@@ -115,8 +115,8 @@
     "id": "valor_mortis",
     "title": "Valor Mortis",
     "config_url": "https://raw.githubusercontent.com/Neorosee/Neo-Trainers-Catalog/main/metadata/valor_mortis.json",
-    "metadata_version": 13,
-    "updated_at": "2026-12-25T19:25:00.000Z"
+    "metadata_version": 14,
+    "updated_at": "2026-12-25T20:20:00.000Z"
   },
   {
     "id": "avatar_pandora",
