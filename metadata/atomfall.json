@@ -1,10 +1,10 @@
 {
   "id": "atomfall",
   "title": "Atomfall",
-  "steam_appid": null,
+  "steam_appid": 801800,
   "process_name": "Atomfall_dx12.exe",
   "version": "1.0.0",
-  "cover_url": "https://cdn2.steamgriddb.com/thumb/bf3f18f0fe935b342183d8d201816ae5.jpg",
+  "cover_url": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/801800/library_600x900_2x.jpg",
   "dll_url": "https://api.github.com/repos/Neorosee/Neo-Trainers-DLLS/releases/tags/V1.0.0",
   "dll_asset_name": "AtomfallMod.dll",
   "sha256": "bypass",
@@ -40,6 +40,8 @@
   "supported_platforms": [
     "steam"
   ],
-  "metadata_version": 3,
-  "updated_at": "2026-12-25T19:25:00.000Z"
+  "metadata_version": 4,
+  "updated_at": "2026-12-25T20:20:00.000Z",
+  "poster_url": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/801800/library_600x900_2x.jpg",
+  "banner_url": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/801800/library_hero.jpg"
 }
