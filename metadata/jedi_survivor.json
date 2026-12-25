@@ -15,42 +15,54 @@
       "name": "Vida Infinita",
       "hotkey": "NUMPAD 1",
       "enabled": false,
-      "category": "Jogador"
+      "category": "Jogador",
+      "name_en": "Infinite Health",
+      "category_en": "Player"
     },
     {
       "id": "inf_force",
       "name": "Força Infinita",
       "hotkey": "NUMPAD 2",
       "enabled": false,
-      "category": "Jogador"
+      "category": "Jogador",
+      "name_en": "Infinite Force",
+      "category_en": "Player"
     },
     {
       "id": "inf_block",
       "name": "Bloqueio Infinito",
       "hotkey": "NUMPAD 3",
       "enabled": false,
-      "category": "Jogador"
+      "category": "Jogador",
+      "name_en": "Infinite Block",
+      "category_en": "Player"
     },
     {
       "id": "one_hit_kill",
       "name": "Morte com 1 Golpe",
       "hotkey": "NUMPAD 4",
       "enabled": false,
-      "category": "Combate"
+      "category": "Combate",
+      "name_en": "One Hit Kill",
+      "category_en": "Combat"
     },
     {
       "id": "inf_stim",
       "name": "Stims / Curas Infinitas",
       "hotkey": "NUMPAD 5",
       "enabled": false,
-      "category": "Inventário"
+      "category": "Inventário",
+      "name_en": "Infinite Stims / Heals",
+      "category_en": "Inventory"
     },
     {
       "id": "stealth_mode",
       "name": "Modo Invisível / Inimigos Não Atacam",
       "hotkey": "NUMPAD 6",
       "enabled": false,
-      "category": "Mundo"
+      "category": "Mundo",
+      "name_en": "Invisible Mode / Enemies Ignore",
+      "category_en": "World"
     }
   ],
   "ea_offer_id": "JediSurvivor_Offer",
@@ -59,5 +71,7 @@
     "steam",
     "ea",
     "epic"
-  ]
+  ],
+  "metadata_version": 3,
+  "updated_at": "2026-12-25T19:25:00.000Z"
 }
