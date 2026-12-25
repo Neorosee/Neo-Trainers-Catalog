@@ -19,7 +19,9 @@
                        "type":  "toggle",
                        "enabled":  false,
                        "category":  "Jogador",
-                       "description":  ""
+                       "description":  "",
+                       "name_en":  "Infinite Health",
+                       "category_en":  "Player"
                    },
                    {
                        "id":  "inf_stamina",
@@ -28,7 +30,9 @@
                        "type":  "toggle",
                        "enabled":  false,
                        "category":  "Jogador",
-                       "description":  ""
+                       "description":  "",
+                       "name_en":  "Infinite Stamina",
+                       "category_en":  "Player"
                    },
                    {
                        "id":  "inf_weapon_dur",
@@ -37,7 +41,9 @@
                        "type":  "toggle",
                        "enabled":  false,
                        "category":  "Armas",
-                       "description":  ""
+                       "description":  "",
+                       "name_en":  "Infinite Weapon Durability",
+                       "category_en":  "Weapons"
                    },
                    {
                        "id":  "inf_medkit",
@@ -46,7 +52,9 @@
                        "type":  "toggle",
                        "enabled":  false,
                        "category":  "Inventário",
-                       "description":  ""
+                       "description":  "",
+                       "name_en":  "Infinite Medkit",
+                       "category_en":  "Inventory"
                    },
                    {
                        "id":  "inf_cash",
@@ -55,7 +63,9 @@
                        "type":  "toggle",
                        "enabled":  false,
                        "category":  "Inventário",
-                       "description":  ""
+                       "description":  "",
+                       "name_en":  "Infinite Cash",
+                       "category_en":  "Inventory"
                    },
                    {
                        "id":  "inf_item",
@@ -64,7 +74,9 @@
                        "type":  "toggle",
                        "enabled":  false,
                        "category":  "Inventário",
-                       "description":  ""
+                       "description":  "",
+                       "name_en":  "Infinite Items",
+                       "category_en":  "Inventory"
                    },
                    {
                        "id":  "inf_ammo",
@@ -73,7 +85,9 @@
                        "type":  "toggle",
                        "enabled":  false,
                        "category":  "Armas",
-                       "description":  ""
+                       "description":  "",
+                       "name_en":  "Infinite Ammo",
+                       "category_en":  "Weapons"
                    },
                    {
                        "id":  "no_reload",
@@ -82,7 +96,9 @@
                        "type":  "toggle",
                        "enabled":  false,
                        "category":  "Armas",
-                       "description":  ""
+                       "description":  "",
+                       "name_en":  "No Reload",
+                       "category_en":  "Weapons"
                    },
                    {
                        "id":  "super_accuracy",
@@ -91,7 +107,9 @@
                        "type":  "toggle",
                        "enabled":  false,
                        "category":  "Armas",
-                       "description":  ""
+                       "description":  "",
+                       "name_en":  "Super Accuracy",
+                       "category_en":  "Weapons"
                    },
                    {
                        "id":  "inf_battery",
@@ -100,7 +118,9 @@
                        "type":  "toggle",
                        "enabled":  false,
                        "category":  "Jogador",
-                       "description":  ""
+                       "description":  "",
+                       "name_en":  "Infinite Battery",
+                       "category_en":  "Player"
                    },
                    {
                        "id":  "grapple_no_cd",
@@ -109,7 +129,9 @@
                        "type":  "toggle",
                        "enabled":  false,
                        "category":  "Jogador",
-                       "description":  ""
+                       "description":  "",
+                       "name_en":  "Grappling Hook No Cooldown",
+                       "category_en":  "Player"
                    },
                    {
                        "id":  "inf_lockpick",
@@ -118,7 +140,9 @@
                        "type":  "toggle",
                        "enabled":  false,
                        "category":  "Inventário",
-                       "description":  ""
+                       "description":  "",
+                       "name_en":  "Infinite Lockpick",
+                       "category_en":  "Inventory"
                    },
                    {
                        "id":  "inf_lockpick_dur",
@@ -127,7 +151,9 @@
                        "type":  "toggle",
                        "enabled":  false,
                        "category":  "Inventário",
-                       "description":  ""
+                       "description":  "",
+                       "name_en":  "Infinite Lockpick Durability",
+                       "category_en":  "Inventory"
                    },
                    {
                        "id":  "inf_throwable",
@@ -136,7 +162,9 @@
                        "type":  "toggle",
                        "enabled":  false,
                        "category":  "Armas",
-                       "description":  ""
+                       "description":  "",
+                       "name_en":  "Infinite Throwable",
+                       "category_en":  "Weapons"
                    },
                    {
                        "id":  "undetectable",
@@ -145,7 +173,9 @@
                        "type":  "toggle",
                        "enabled":  false,
                        "category":  "Jogador",
-                       "description":  ""
+                       "description":  "",
+                       "name_en":  "Undetectable by Special Zombies",
+                       "category_en":  "Player"
                    },
                    {
                        "id":  "one_hit_kill",
@@ -154,7 +184,9 @@
                        "type":  "toggle",
                        "enabled":  false,
                        "category":  "Combate",
-                       "description":  ""
+                       "description":  "",
+                       "name_en":  "One Hit Kill",
+                       "category_en":  "Combat"
                    },
                    {
                        "id":  "freeze_timer",
@@ -163,7 +195,9 @@
                        "type":  "toggle",
                        "enabled":  false,
                        "category":  "Mundo",
-                       "description":  ""
+                       "description":  "",
+                       "name_en":  "Freeze Challenge Timer",
+                       "category_en":  "World"
                    },
                    {
                        "id":  "freeze_enemies",
@@ -172,7 +206,9 @@
                        "type":  "toggle",
                        "enabled":  false,
                        "category":  "Combate",
-                       "description":  ""
+                       "description":  "",
+                       "name_en":  "Enemies Cannot Move",
+                       "category_en":  "Combat"
                    },
                    {
                        "id":  "xp_survivor",
@@ -181,7 +217,9 @@
                        "type":  "toggle",
                        "enabled":  false,
                        "category":  "Progressão",
-                       "description":  ""
+                       "description":  "",
+                       "name_en":  "Infinite Survivor XP",
+                       "category_en":  "Progression"
                    },
                    {
                        "id":  "xp_agility",
@@ -190,7 +228,9 @@
                        "type":  "toggle",
                        "enabled":  false,
                        "category":  "Progressão",
-                       "description":  ""
+                       "description":  "",
+                       "name_en":  "Infinite Agility XP",
+                       "category_en":  "Progression"
                    },
                    {
                        "id":  "xp_power",
@@ -199,7 +239,9 @@
                        "type":  "toggle",
                        "enabled":  false,
                        "category":  "Progressão",
-                       "description":  ""
+                       "description":  "",
+                       "name_en":  "Infinite Power XP",
+                       "category_en":  "Progression"
                    },
                    {
                        "id":  "xp_legend",
@@ -208,7 +250,9 @@
                        "type":  "toggle",
                        "enabled":  false,
                        "category":  "Progressão",
-                       "description":  ""
+                       "description":  "",
+                       "name_en":  "Infinite Legend XP",
+                       "category_en":  "Progression"
                    },
                    {
                        "id":  "super_speed",
@@ -222,7 +266,9 @@
                        "max":  10,
                        "step":  0.25,
                        "category":  "Movimento",
-                       "description":  ""
+                       "description":  "",
+                       "name_en":  "Super Speed",
+                       "category_en":  "Movement"
                    },
                    {
                        "id":  "super_jump",
@@ -236,7 +282,9 @@
                        "max":  15,
                        "step":  0.5,
                        "category":  "Movimento",
-                       "description":  ""
+                       "description":  "",
+                       "name_en":  "Super Jump",
+                       "category_en":  "Movement"
                    },
                    {
                        "id":  "slow_enemies",
@@ -250,7 +298,9 @@
                        "max":  1,
                        "step":  0.05,
                        "category":  "Combate",
-                       "description":  ""
+                       "description":  "",
+                       "name_en":  "Slowdown Enemies",
+                       "category_en":  "Combat"
                    },
                    {
                        "id":  "daytime_plus_1h",
@@ -261,7 +311,9 @@
                        "actionText":  "APPLY",
                        "enabled":  false,
                        "category":  "Mundo",
-                       "description":  ""
+                       "description":  "",
+                       "name_en":  "Daytime +1 Hour",
+                       "category_en":  "World"
                    },
                    {
                        "id":  "daytime_minus_1h",
@@ -272,7 +324,9 @@
                        "actionText":  "APPLY",
                        "enabled":  false,
                        "category":  "Mundo",
-                       "description":  ""
+                       "description":  "",
+                       "name_en":  "Daytime -1 Hour",
+                       "category_en":  "World"
                    },
                    {
                        "id":  "save_location",
@@ -283,7 +337,9 @@
                        "actionText":  "APPLY",
                        "enabled":  false,
                        "category":  "Teleporte",
-                       "description":  ""
+                       "description":  "",
+                       "name_en":  "Save Location",
+                       "category_en":  "Teleport"
                    },
                    {
                        "id":  "teleport_saved",
@@ -294,7 +350,9 @@
                        "actionText":  "APPLY",
                        "enabled":  false,
                        "category":  "Teleporte",
-                       "description":  ""
+                       "description":  "",
+                       "name_en":  "Teleport",
+                       "category_en":  "Teleport"
                    },
                    {
                        "id":  "undo_teleport",
@@ -305,7 +363,9 @@
                        "actionText":  "APPLY",
                        "enabled":  false,
                        "category":  "Teleporte",
-                       "description":  ""
+                       "description":  "",
+                       "name_en":  "Undo Teleportation",
+                       "category_en":  "Teleport"
                    },
                    {
                        "id":  "teleport_waypoint",
@@ -316,7 +376,9 @@
                        "actionText":  "APPLY",
                        "enabled":  false,
                        "category":  "Teleporte",
-                       "description":  ""
+                       "description":  "",
+                       "name_en":  "Teleport to Waypoint",
+                       "category_en":  "Teleport"
                    }
                ],
     "ea_offer_id":  null,
