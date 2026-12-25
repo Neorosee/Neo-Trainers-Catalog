@@ -3,71 +3,71 @@
     "id": "gta_vcdefinitive",
     "title": "Grand Theft Auto: Vice City Definitive Edition",
     "config_url": "https://raw.githubusercontent.com/Neorosee/Neo-Trainers-Catalog/main/metadata/gta_vcdefinitive.json",
-    "metadata_version": 19,
-    "updated_at": "2026-12-25T20:25:00.000Z"
+    "metadata_version": 20,
+    "updated_at": "2026-12-25T20:30:00.000Z"
   },
   {
     "id": "gta_sadefinitive",
     "title": "Grand Theft Auto: San Andreas Definitive Edition",
     "config_url": "https://raw.githubusercontent.com/Neorosee/Neo-Trainers-Catalog/main/metadata/gta_sadefinitive.json",
-    "metadata_version": 11,
-    "updated_at": "2026-12-25T20:25:00.000Z"
+    "metadata_version": 12,
+    "updated_at": "2026-12-25T20:30:00.000Z"
   },
   {
     "id": "dying_light_beast",
     "title": "Dying Light: The Beast",
     "config_url": "https://raw.githubusercontent.com/Neorosee/Neo-Trainers-Catalog/main/metadata/dying_light_beast.json",
-    "metadata_version": 4,
-    "updated_at": "2026-12-25T20:20:00.000Z"
+    "metadata_version": 5,
+    "updated_at": "2026-12-25T20:30:00.000Z"
   },
   {
     "id": "jedi_survivor",
     "title": "Star Wars Jedi: Survivor",
     "config_url": "https://raw.githubusercontent.com/Neorosee/Neo-Trainers-Catalog/main/metadata/jedi_survivor.json",
-    "metadata_version": 4,
-    "updated_at": "2026-12-25T20:20:00.000Z"
+    "metadata_version": 5,
+    "updated_at": "2026-12-25T20:30:00.000Z"
   },
   {
     "id": "days_gone",
     "title": "Days Gone",
     "config_url": "https://raw.githubusercontent.com/Neorosee/Neo-Trainers-Catalog/main/metadata/days_gone.json",
-    "metadata_version": 9,
-    "updated_at": "2026-12-25T20:15:00.000Z"
+    "metadata_version": 10,
+    "updated_at": "2026-12-25T20:30:00.000Z"
   },
   {
     "id": "control_resonant",
     "title": "Control Resonant",
     "config_url": "https://raw.githubusercontent.com/Neorosee/Neo-Trainers-Catalog/main/metadata/control_resonant.json",
-    "metadata_version": 3,
-    "updated_at": "2026-12-25T19:25:00.000Z"
+    "metadata_version": 4,
+    "updated_at": "2026-12-25T20:30:00.000Z"
   },
   {
     "id": "hero_legend",
     "title": "A Lenda do HerÃ³i",
     "config_url": "https://raw.githubusercontent.com/Neorosee/Neo-Trainers-Catalog/main/metadata/hero_legend.json",
-    "metadata_version": 4,
-    "updated_at": "2026-12-25T20:20:00.000Z"
+    "metadata_version": 5,
+    "updated_at": "2026-12-25T20:30:00.000Z"
   },
   {
     "id": "pragmata",
     "title": "PRAGMATA",
     "config_url": "https://raw.githubusercontent.com/Neorosee/Neo-Trainers-Catalog/main/metadata/pragmata.json",
-    "metadata_version": 6,
-    "updated_at": "2026-12-25T20:20:00.000Z"
+    "metadata_version": 7,
+    "updated_at": "2026-12-25T20:30:00.000Z"
   },
   {
     "id": "star_wars_outlaws",
     "title": "Star Wars Outlaws",
     "config_url": "https://raw.githubusercontent.com/Neorosee/Neo-Trainers-Catalog/main/metadata/star_wars_outlaws.json",
-    "metadata_version": 8,
-    "updated_at": "2026-12-25T19:25:00.000Z"
+    "metadata_version": 9,
+    "updated_at": "2026-12-25T20:30:00.000Z"
   },
   {
     "id": "stalker_2",
     "title": "S.T.A.L.K.E.R. 2: Heart of Chornobyl",
     "config_url": "https://raw.githubusercontent.com/Neorosee/Neo-Trainers-Catalog/main/metadata/stalker_2.json",
-    "metadata_version": 4,
-    "updated_at": "2026-12-25T20:20:00.000Z"
+    "metadata_version": 5,
+    "updated_at": "2026-12-25T20:30:00.000Z"
   },
   {
     "id": "jedi_fallen_order",
@@ -80,168 +80,168 @@
     "id": "re4_remake",
     "title": "Resident Evil 4 Remake",
     "config_url": "https://raw.githubusercontent.com/Neorosee/Neo-Trainers-Catalog/main/metadata/re4_remake.json",
-    "metadata_version": 3,
-    "updated_at": "2026-12-25T19:25:00.000Z"
+    "metadata_version": 4,
+    "updated_at": "2026-12-25T20:30:00.000Z"
   },
   {
     "id": "sand_land",
     "title": "SAND LAND",
     "config_url": "https://raw.githubusercontent.com/Neorosee/Neo-Trainers-Catalog/main/metadata/sand_land.json",
-    "metadata_version": 3,
-    "updated_at": "2026-12-25T19:25:00.000Z"
+    "metadata_version": 4,
+    "updated_at": "2026-12-25T20:30:00.000Z"
   },
   {
     "id": "atomfall",
     "title": "Atomfall",
     "config_url": "https://raw.githubusercontent.com/Neorosee/Neo-Trainers-Catalog/main/metadata/atomfall.json",
-    "metadata_version": 4,
-    "updated_at": "2026-12-25T20:20:00.000Z"
+    "metadata_version": 5,
+    "updated_at": "2026-12-25T20:30:00.000Z"
   },
   {
     "id": "destroy_all_humans_2",
     "title": "Destroy All Humans! 2 - Reprobed",
     "config_url": "https://raw.githubusercontent.com/Neorosee/Neo-Trainers-Catalog/main/metadata/destroy_all_humans_2.json",
-    "metadata_version": 3,
-    "updated_at": "2026-12-25T19:25:00.000Z"
+    "metadata_version": 4,
+    "updated_at": "2026-12-25T20:30:00.000Z"
   },
   {
     "id": "destroy_all_humans",
     "title": "Destroy All Humans!",
     "config_url": "https://raw.githubusercontent.com/Neorosee/Neo-Trainers-Catalog/main/metadata/destroy_all_humans.json",
-    "metadata_version": 3,
-    "updated_at": "2026-12-25T19:25:00.000Z"
+    "metadata_version": 4,
+    "updated_at": "2026-12-25T20:30:00.000Z"
   },
   {
     "id": "valor_mortis",
     "title": "Valor Mortis",
     "config_url": "https://raw.githubusercontent.com/Neorosee/Neo-Trainers-Catalog/main/metadata/valor_mortis.json",
-    "metadata_version": 14,
-    "updated_at": "2026-12-25T20:20:00.000Z"
+    "metadata_version": 15,
+    "updated_at": "2026-12-25T20:30:00.000Z"
   },
   {
     "id": "avatar_pandora",
     "title": "Avatar: Frontiers of Pandora",
     "config_url": "https://raw.githubusercontent.com/Neorosee/Neo-Trainers-Catalog/main/metadata/avatar_pandora.json",
-    "metadata_version": 3,
-    "updated_at": "2026-12-25T19:25:00.000Z"
+    "metadata_version": 4,
+    "updated_at": "2026-12-25T20:30:00.000Z"
   },
   {
     "id": "onimusha_wots",
     "title": "Onimusha: Warlords",
     "config_url": "https://raw.githubusercontent.com/Neorosee/Neo-Trainers-Catalog/main/metadata/onimusha_wots.json",
-    "metadata_version": 6,
-    "updated_at": "2026-12-25T19:25:00.000Z"
+    "metadata_version": 7,
+    "updated_at": "2026-12-25T20:30:00.000Z"
   },
   {
     "id": "grounded",
     "title": "Grounded",
     "config_url": "https://raw.githubusercontent.com/Neorosee/Neo-Trainers-Catalog/main/metadata/grounded.json",
-    "metadata_version": 4,
-    "updated_at": "2026-12-25T19:25:00.000Z"
+    "metadata_version": 5,
+    "updated_at": "2026-12-25T20:30:00.000Z"
   },
   {
     "id": "tlou_part1",
     "title": "The Last of Us Part I",
     "config_url": "https://raw.githubusercontent.com/Neorosee/Neo-Trainers-Catalog/main/metadata/tlou_part1.json",
-    "metadata_version": 2,
-    "updated_at": "2026-12-25T19:25:00.000Z"
+    "metadata_version": 3,
+    "updated_at": "2026-12-25T20:30:00.000Z"
   },
   {
     "id": "007_first_light",
     "title": "007 First Light",
     "config_url": "https://raw.githubusercontent.com/Neorosee/Neo-Trainers-Catalog/main/metadata/007_first_light.json",
-    "metadata_version": 3,
-    "updated_at": "2026-12-25T19:25:00.000Z"
+    "metadata_version": 4,
+    "updated_at": "2026-12-25T20:30:00.000Z"
   },
   {
     "id": "gears_of_war_eday",
     "title": "Gears of War: E-Day",
     "config_url": "https://raw.githubusercontent.com/Neorosee/Neo-Trainers-Catalog/main/metadata/gears_of_war_eday.json",
-    "metadata_version": 8,
-    "updated_at": "2026-12-25T19:25:00.000Z"
+    "metadata_version": 9,
+    "updated_at": "2026-12-25T20:30:00.000Z"
   },
   {
     "id": "star_wars_galactic_racer",
     "title": "STAR WARS: Galactic Racer",
     "config_url": "https://raw.githubusercontent.com/Neorosee/Neo-Trainers-Catalog/main/metadata/star_wars_galactic_racer.json",
-    "metadata_version": 2,
-    "updated_at": "2026-12-25T19:25:00.000Z"
+    "metadata_version": 3,
+    "updated_at": "2026-12-25T20:30:00.000Z"
   },
   {
     "id": "doom_the_dark_ages",
     "title": "DOOM: The Dark Ages",
     "config_url": "https://raw.githubusercontent.com/Neorosee/Neo-Trainers-Catalog/main/metadata/doom_the_dark_ages.json",
-    "metadata_version": 5,
-    "updated_at": "2026-12-25T19:15:00.000Z"
+    "metadata_version": 6,
+    "updated_at": "2026-12-25T20:30:00.000Z"
   },
   {
     "id": "hot_wheels_unleashed",
     "title": "HOT WHEELS UNLEASHEDâ„¢",
     "config_url": "https://raw.githubusercontent.com/Neorosee/Neo-Trainers-Catalog/main/metadata/hot_wheels_unleashed.json",
-    "metadata_version": 4,
-    "updated_at": "2026-12-25T19:25:00.000Z"
+    "metadata_version": 5,
+    "updated_at": "2026-12-25T20:30:00.000Z"
   },
   {
     "id": "hela_of_mice_and_magic",
     "title": "Hela: of Mice & Magic",
     "config_url": "https://raw.githubusercontent.com/Neorosee/Neo-Trainers-Catalog/main/metadata/hela_of_mice_and_magic.json",
-    "metadata_version": 2,
-    "updated_at": "2026-12-25T19:25:00.000Z"
+    "metadata_version": 3,
+    "updated_at": "2026-12-25T20:30:00.000Z"
   },
   {
     "id": "cronos_the_new_dawn",
     "title": "Cronos: The New Dawn",
     "config_url": "https://raw.githubusercontent.com/Neorosee/Neo-Trainers-Catalog/main/metadata/cronos_the_new_dawn.json",
-    "metadata_version": 3,
-    "updated_at": "2026-12-25T19:25:00.000Z"
+    "metadata_version": 4,
+    "updated_at": "2026-12-25T20:30:00.000Z"
   },
   {
     "id": "phantom_blade_zero",
     "title": "Phantom Blade Zero",
     "config_url": "https://raw.githubusercontent.com/Neorosee/Neo-Trainers-Catalog/main/metadata/phantom_blade_zero.json",
-    "metadata_version": 2,
-    "updated_at": "2026-12-20T15:30:00.000Z"
+    "metadata_version": 3,
+    "updated_at": "2026-12-25T20:30:00.000Z"
   },
   {
     "id": "atomic_heart",
     "title": "Atomic Heart",
     "config_url": "https://raw.githubusercontent.com/Neorosee/Neo-Trainers-Catalog/main/metadata/atomic_heart.json",
-    "metadata_version": 2,
-    "updated_at": "2026-12-25T19:25:00.000Z"
+    "metadata_version": 3,
+    "updated_at": "2026-12-25T20:30:00.000Z"
   },
   {
     "id": "dying_light_enhanced",
     "title": "Dying Light: Enhanced Edition",
     "config_url": "https://raw.githubusercontent.com/Neorosee/Neo-Trainers-Catalog/main/metadata/dying_light_enhanced.json",
-    "metadata_version": 1,
-    "updated_at": "2026-12-18T07:05:00.000Z"
+    "metadata_version": 2,
+    "updated_at": "2026-12-25T20:30:00.000Z"
   },
   {
     "id": "dying_light_2_stay_human",
     "title": "Dying Light 2 Stay Human",
     "config_url": "https://raw.githubusercontent.com/Neorosee/Neo-Trainers-Catalog/main/metadata/dying_light_2_stay_human.json",
-    "metadata_version": 2,
-    "updated_at": "2026-12-18T18:30:00.000Z"
+    "metadata_version": 3,
+    "updated_at": "2026-12-25T20:30:00.000Z"
   },
   {
     "id": "beast_of_reincarnation",
     "title": "Beast of Reincarnation",
     "config_url": "https://raw.githubusercontent.com/Neorosee/Neo-Trainers-Catalog/main/metadata/beast_of_reincarnation.json",
-    "metadata_version": 2,
-    "updated_at": "2026-12-25T19:25:00.000Z"
+    "metadata_version": 3,
+    "updated_at": "2026-12-25T20:30:00.000Z"
   },
   {
     "id": "mortal_kombat_1",
     "title": "Mortal Kombat 1",
     "config_url": "https://raw.githubusercontent.com/Neorosee/Neo-Trainers-Catalog/main/metadata/mortal_kombat_1.json",
-    "metadata_version": 2,
-    "updated_at": "2026-12-25T19:25:00.000Z"
+    "metadata_version": 3,
+    "updated_at": "2026-12-25T20:30:00.000Z"
   },
   {
     "id": "mafia_the_old_country",
     "title": "Mafia: The Old Country",
     "config_url": "https://raw.githubusercontent.com/Neorosee/Neo-Trainers-Catalog/main/metadata/mafia_the_old_country.json",
-    "metadata_version": 2,
-    "updated_at": "2026-12-25T19:25:00.000Z"
+    "metadata_version": 3,
+    "updated_at": "2026-12-25T20:30:00.000Z"
   }
 ]
