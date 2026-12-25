@@ -14,62 +14,56 @@
   "cheats": [
     {
       "id": "inf_weapon_durability",
-      "name": "Durabilidade da Arma Ilimitada",
+      "name": "Durabilidade da Arma Ilimitada (Infinite Weapon Durability)",
       "hotkey": "NUMPAD 1",
       "type": "toggle",
       "enabled": false,
       "category": "Armas",
-      "description": ""
+      "description": "Mantém a durabilidade das armas corpo a corpo sempre em 100% (30.0), impedindo o desgaste ou quebra.",
+      "name_en": "Infinite Weapon Durability",
+      "category_en": "Weapons",
+      "description_en": "Keeps melee weapon durability at 100%, preventing wear or breakage."
     },
     {
       "id": "inf_weapon_mod_durability",
-      "name": "Durabilidade Ilimitada de Mods de Armas",
+      "name": "Durabilidade Ilimitada de Mods de Armas (Infinite Weapon Mod Durability)",
       "hotkey": "NUMPAD 2",
       "type": "toggle",
       "enabled": false,
       "category": "Armas",
-      "description": ""
+      "description": "Impede o desgaste da durabilidade dos mods acoplados às armas (como silenciadores), mantendo sempre no valor máximo.",
+      "name_en": "Infinite Weapon Mod Durability",
+      "category_en": "Weapons",
+      "description_en": "Prevents weapon mod durability (such as suppressors) from degrading."
     },
     {
       "id": "inf_stamina",
-      "name": "Estamina Ilimitada",
+      "name": "Estamina Ilimitada (Infinite Stamina)",
       "hotkey": "NUMPAD 3",
       "type": "toggle",
       "enabled": false,
       "category": "Jogador",
-      "description": ""
-    },
-    {
-      "id": "inf_health",
-      "name": "Vida Infinita",
-      "hotkey": "NUMPAD 4",
-      "type": "toggle",
-      "enabled": false,
-      "category": "Jogador",
-      "description": ""
-    },
-    {
-      "id": "godmode",
-      "name": "Modo Deus/Ignorar Golpes",
-      "hotkey": "NUMPAD 5",
-      "type": "toggle",
-      "enabled": false,
-      "category": "Jogador",
-      "description": ""
+      "description": "Mantém a estamina do jogador sempre cheia ao correr, esquivar ou atacar corpo a corpo.",
+      "name_en": "Infinite Stamina",
+      "category_en": "Player",
+      "description_en": "Keeps stamina always full while sprinting, dodging, or melee attacking."
     },
     {
       "id": "exp_multiplier",
-      "name": "Multiplicador de Experiência",
+      "name": "Multiplicador de Experiência (XP Multiplier)",
       "type": "slider",
-      "value": 2.0,
-      "defaultValue": 1.0,
-      "min": 1.0,
+      "value": 2,
+      "defaultValue": 1,
+      "min": 1,
       "max": 9999.9,
       "step": 0.1,
       "hotkeyUp": "Shift+F2",
       "hotkeyDown": "Ctrl+F2",
       "category": "Jogador",
-      "description": ""
+      "description": "Multiplica a experiência (XP) recebida pelo jogador (1.0 padrão, 2.0x padrão do mod, até 9999.9x).",
+      "name_en": "XP Multiplier",
+      "category_en": "Player",
+      "description_en": "Multiplies XP earned by the player (1.0x up to 9999.9x)."
     }
   ],
   "ea_offer_id": null,
@@ -79,5 +73,5 @@
     "epic"
   ],
   "metadata_version": 7,
-  "updated_at": "2026-12-11T08:55:00.000Z"
+  "updated_at": "2026-12-25T19:25:00.000Z"
 }
