@@ -19,7 +19,10 @@
       "type": "toggle",
       "enabled": false,
       "category": "Jogador",
-      "description": "Mantém o HP em 100% e anula qualquer dano recebido pelo jogador"
+      "description": "Mantém o HP em 100% e anula qualquer dano recebido pelo jogador",
+      "name_en": "Infinite Health (God Mode)",
+      "category_en": "Player",
+      "description_en": "Keeps HP at 100% and nullifies any incoming damage."
     },
     {
       "id": "one_hit_kill",
@@ -28,7 +31,10 @@
       "type": "toggle",
       "enabled": false,
       "category": "Combate",
-      "description": "Elimina qualquer inimigo ou chefe instantaneamente"
+      "description": "Elimina qualquer inimigo ou chefe instantaneamente",
+      "name_en": "One Hit Kill",
+      "category_en": "Combat",
+      "description_en": "Eliminates any enemy or boss instantly."
     },
     {
       "id": "dmg_multiplier",
@@ -42,7 +48,10 @@
       "hotkeyUp": "ALT+NUMPAD 8",
       "hotkeyDown": "CTRL+ALT+NUMPAD 8",
       "category": "Combate",
-      "description": "Multiplica o dano causado contra os inimigos"
+      "description": "Multiplica o dano causado contra os inimigos",
+      "name_en": "Damage Multiplier",
+      "category_en": "Combat",
+      "description_en": "Multiplies damage dealt against enemies."
     },
     {
       "id": "def_multiplier",
@@ -56,7 +65,10 @@
       "hotkeyUp": "ALT+NUMPAD 9",
       "hotkeyDown": "CTRL+ALT+NUMPAD 9",
       "category": "Combate",
-      "description": "Reduz o dano recebido pelo jogador"
+      "description": "Reduz o dano recebido pelo jogador",
+      "name_en": "Defense Multiplier",
+      "category_en": "Combat",
+      "description_en": "Reduces damage taken by the player."
     }
   ],
   "ea_offer_id": null,
@@ -64,5 +76,7 @@
   "supported_platforms": [
     "steam",
     "epic"
-  ]
+  ],
+  "metadata_version": 3,
+  "updated_at": "2026-12-25T19:25:00.000Z"
 }
