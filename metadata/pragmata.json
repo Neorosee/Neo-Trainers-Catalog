@@ -6,7 +6,7 @@
   "version": "1.0.0",
   "cover_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3357650/e32e168b25ed68a0cf6264c220c07e96c2abfb56/header.jpg?t=1797909207",
   "poster_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3357650/e32e168b25ed68a0cf6264c220c07e96c2abfb56/header.jpg?t=1797909207",
-  "banner_url": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/3357650/library_hero.jpg",
+  "banner_url": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/3357650/library_hero_2x.jpg",
   "dll_url": "https://api.github.com/repos/Neorosee/Neo-Trainers-DLLS/releases/tags/V1.0.0",
   "dll_asset_name": "PragmataMod.dll",
   "sha256": "bypass",
@@ -353,6 +353,6 @@
   "supported_platforms": [
     "steam"
   ],
-  "metadata_version": 6,
-  "updated_at": "2026-12-25T20:20:00.000Z"
+  "metadata_version": 7,
+  "updated_at": "2026-12-25T20:30:00.000Z"
 }
