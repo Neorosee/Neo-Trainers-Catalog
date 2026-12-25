@@ -19,7 +19,10 @@
       "type": "toggle",
       "enabled": false,
       "category": "Jogador",
-      "description": "Imunidade a golpes e ataques recebidos durante a luta."
+      "description": "Imunidade a golpes e ataques recebidos durante a luta.",
+      "name_en": "God Mode",
+      "category_en": "Player",
+      "description_en": "Immunity to incoming hits and attacks during fights."
     },
     {
       "id": "inf_health",
@@ -28,7 +31,10 @@
       "type": "toggle",
       "enabled": false,
       "category": "Jogador",
-      "description": "Mantém a barra de vida do Player 1 sempre no máximo."
+      "description": "Mantém a barra de vida do Player 1 sempre no máximo.",
+      "name_en": "Infinite Health",
+      "category_en": "Player",
+      "description_en": "Keeps Player 1's health bar always full."
     },
     {
       "id": "max_special",
@@ -37,7 +43,10 @@
       "type": "toggle",
       "enabled": false,
       "category": "Barras",
-      "description": "Mantém a barra de Super/Especial do Player 1 sempre cheia."
+      "description": "Mantém a barra de Super/Especial do Player 1 sempre cheia.",
+      "name_en": "Max Special Gauge",
+      "category_en": "Gauges",
+      "description_en": "Keeps Player 1's Super/Special gauge always full."
     },
     {
       "id": "max_kameo",
@@ -46,7 +55,10 @@
       "type": "toggle",
       "enabled": false,
       "category": "Barras",
-      "description": "Mantém a barra de Kameo do Player 1 sempre cheia."
+      "description": "Mantém a barra de Kameo do Player 1 sempre cheia.",
+      "name_en": "Max Kameo Gauge",
+      "category_en": "Gauges",
+      "description_en": "Keeps Player 1's Kameo gauge always full."
     },
     {
       "id": "fatal_blow_anytime",
@@ -55,7 +67,10 @@
       "type": "toggle",
       "enabled": false,
       "category": "Combate",
-      "description": "Permite usar o Fatal Blow com qualquer quantidade de vida."
+      "description": "Permite usar o Fatal Blow com qualquer quantidade de vida.",
+      "name_en": "Fatal Blow Anytime",
+      "category_en": "Combat",
+      "description_en": "Allows using Fatal Blow at any health level."
     },
     {
       "id": "inf_fatal_blows",
@@ -64,7 +79,22 @@
       "type": "toggle",
       "enabled": false,
       "category": "Combate",
-      "description": "Permite ativar o Fatal Blow várias vezes na mesma partida."
+      "description": "Permite ativar o Fatal Blow várias vezes na mesma partida.",
+      "name_en": "Infinite Fatal Blows per Match",
+      "category_en": "Combat",
+      "description_en": "Allows triggering Fatal Blow multiple times per match."
+    },
+    {
+      "id": "block_opp_fatal_blow",
+      "name": "Bloquear Fatal Blow do Oponente",
+      "hotkey": "F3",
+      "type": "toggle",
+      "enabled": false,
+      "category": "Oponente",
+      "description": "Impede que o oponente/NPC ative o Fatal Blow durante a luta.",
+      "name_en": "Block Opponent Fatal Blow",
+      "category_en": "Opponent",
+      "description_en": "Prevents the opponent/AI from activating Fatal Blow."
     },
     {
       "id": "empty_opp_kameo",
@@ -73,7 +103,10 @@
       "type": "toggle",
       "enabled": false,
       "category": "Oponente",
-      "description": "Mantém a barra de Kameo do oponente sempre zerada."
+      "description": "Mantém a barra de Kameo do oponente sempre zerada.",
+      "name_en": "Empty Opponent Kameo Gauge",
+      "category_en": "Opponent",
+      "description_en": "Keeps the opponent's Kameo gauge always empty."
     },
     {
       "id": "empty_opp_special",
@@ -82,7 +115,10 @@
       "type": "toggle",
       "enabled": false,
       "category": "Oponente",
-      "description": "Mantém a barra de Especial do oponente sempre zerada."
+      "description": "Mantém a barra de Especial do oponente sempre zerada.",
+      "name_en": "Empty Opponent Special Gauge",
+      "category_en": "Opponent",
+      "description_en": "Keeps the opponent's Special gauge always empty."
     },
     {
       "id": "one_hit_kill",
@@ -91,35 +127,44 @@
       "type": "toggle",
       "enabled": false,
       "category": "Combate",
-      "description": "Causa dano massivo para derrotar o oponente com um único golpe."
+      "description": "Causa dano massivo para derrotar o oponente com um único golpe.",
+      "name_en": "One Hit Kills",
+      "category_en": "Combat",
+      "description_en": "Deals massive damage to defeat the opponent in a single hit."
     },
     {
       "id": "damage_multiplier",
       "name": "Multiplicador de Dano (Damage Multiplier)",
       "type": "slider",
-      "value": 1.0,
-      "defaultValue": 1.0,
-      "min": 1.0,
-      "max": 100.0,
-      "step": 1.0,
+      "value": 1,
+      "defaultValue": 1,
+      "min": 1,
+      "max": 100,
+      "step": 1,
       "hotkeyUp": "Shift+F1",
       "hotkeyDown": "Ctrl+F1",
       "category": "Combate",
-      "description": "Multiplica o dano causado pelo Player 1 (1.0x até 100.0x)."
+      "description": "Multiplica o dano causado pelo Player 1 (1.0x até 100.0x).",
+      "name_en": "Damage Multiplier",
+      "category_en": "Combat",
+      "description_en": "Multiplies damage dealt by Player 1 (1.0x up to 100.0x)."
     },
     {
       "id": "defense_multiplier",
       "name": "Multiplicador de Defesa (Defense Multiplier)",
       "type": "slider",
-      "value": 1.0,
-      "defaultValue": 1.0,
-      "min": 1.0,
-      "max": 100.0,
-      "step": 1.0,
+      "value": 1,
+      "defaultValue": 1,
+      "min": 1,
+      "max": 100,
+      "step": 1,
       "hotkeyUp": "Shift+F2",
       "hotkeyDown": "Ctrl+F2",
       "category": "Jogador",
-      "description": "Divide o dano recebido pelo Player 1 (1.0x até 100.0x)."
+      "description": "Divide o dano recebido pelo Player 1 (1.0x até 100.0x).",
+      "name_en": "Defense Multiplier",
+      "category_en": "Player",
+      "description_en": "Divides damage taken by Player 1 (1.0x up to 100.0x)."
     }
   ],
   "ea_offer_id": null,
@@ -128,6 +173,6 @@
     "steam",
     "epic"
   ],
-  "metadata_version": 1,
-  "updated_at": "2026-12-22T22:00:00.000Z"
+  "metadata_version": 2,
+  "updated_at": "2026-12-25T19:25:00.000Z"
 }
