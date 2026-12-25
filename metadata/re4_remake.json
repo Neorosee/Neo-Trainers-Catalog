@@ -19,7 +19,10 @@
       "type": "toggle",
       "enabled": false,
       "category": "Jogador",
-      "description": "Leon e Ashley nunca sofrem dano e permanecem com vida cheia"
+      "description": "Leon e Ashley nunca sofrem dano e permanecem com vida cheia",
+      "name_en": "Infinite Health (God Mode)",
+      "category_en": "Player",
+      "description_en": "Leon and Ashley never take damage and stay at full health."
     },
     {
       "id": "inf_ammo",
@@ -28,7 +31,10 @@
       "type": "toggle",
       "enabled": false,
       "category": "Armas",
-      "description": "Atire indefinidamente sem consumir pentes e sem necessidade de recarregar"
+      "description": "Atire indefinidamente sem consumir pentes e sem necessidade de recarregar",
+      "name_en": "Infinite Ammo / No Reload",
+      "category_en": "Weapons",
+      "description_en": "Fire endlessly without consuming magazines or reloading."
     },
     {
       "id": "no_spread",
@@ -37,7 +43,10 @@
       "type": "toggle",
       "enabled": false,
       "category": "Armas",
-      "description": "A mira da arma permanece cravada no centro sem se abrir ao atirar ou andar"
+      "description": "A mira da arma permanece cravada no centro sem se abrir ao atirar ou andar",
+      "name_en": "Perfect Accuracy (No Spread)",
+      "category_en": "Weapons",
+      "description_en": "Weapon crosshair stays locked at center with zero spread."
     },
     {
       "id": "no_recoil",
@@ -46,7 +55,10 @@
       "type": "toggle",
       "enabled": false,
       "category": "Armas",
-      "description": "Elimina o coice vertical e horizontal de todas as armas de fogo ao disparar"
+      "description": "Elimina o coice vertical e horizontal de todas as armas de fogo ao disparar",
+      "name_en": "No Recoil",
+      "category_en": "Weapons",
+      "description_en": "Eliminates vertical and horizontal recoil on all firearms."
     },
     {
       "id": "pesetas",
@@ -55,7 +67,10 @@
       "type": "action",
       "actionText": "Definir Máximo",
       "category": "Economia",
-      "description": "Define o saldo para 9.999.999 Pesetas ao abrir o inventário ou interagir com o Mercador"
+      "description": "Define o saldo para 9.999.999 Pesetas ao abrir o inventário ou interagir com o Mercador",
+      "name_en": "Pesetas (Money)",
+      "category_en": "Economy",
+      "description_en": "Sets balance to 9,999,999 Pesetas when opening inventory or talking to the Merchant."
     },
     {
       "id": "save_pos",
@@ -64,7 +79,10 @@
       "type": "action",
       "actionText": "Solicitar",
       "category": "Teletransportar",
-      "description": "Grava as coordenadas X, Y e Z atuais do Leon na memória"
+      "description": "Grava as coordenadas X, Y e Z atuais do Leon na memória",
+      "name_en": "Save Location",
+      "category_en": "Teleport",
+      "description_en": "Saves Leon's current X, Y, Z coordinates in memory."
     },
     {
       "id": "teleport",
@@ -73,12 +91,17 @@
       "type": "action",
       "actionText": "Solicitar",
       "category": "Teletransportar",
-      "description": "Move o Leon instantaneamente de volta para a localização previamente guardada"
+      "description": "Move o Leon instantaneamente de volta para a localização previamente guardada",
+      "name_en": "Teleport to Saved Location",
+      "category_en": "Teleport",
+      "description_en": "Instantly moves Leon back to the saved location."
     }
   ],
   "ea_offer_id": null,
   "epic_app_name": null,
   "supported_platforms": [
     "steam"
-  ]
+  ],
+  "metadata_version": 3,
+  "updated_at": "2026-12-25T19:25:00.000Z"
 }
