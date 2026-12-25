@@ -15,42 +15,54 @@
       "name": "Vida Infinita",
       "hotkey": "NUMPAD 1",
       "enabled": false,
-      "category": "Jogador"
+      "category": "Jogador",
+      "name_en": "Infinite Health",
+      "category_en": "Player"
     },
     {
       "id": "inf_stamina",
       "name": "Estamina Infinita",
       "hotkey": "NUMPAD 2",
       "enabled": false,
-      "category": "Jogador"
+      "category": "Jogador",
+      "name_en": "Infinite Stamina",
+      "category_en": "Player"
     },
     {
       "id": "inf_immunity",
       "name": "Imunidade Infinita",
       "hotkey": "NUMPAD 3",
       "enabled": false,
-      "category": "Sobrevivência"
+      "category": "Sobrevivência",
+      "name_en": "Infinite Immunity",
+      "category_en": "Survival"
     },
     {
       "id": "inf_weapon_dur",
       "name": "Durabilidade de Arma Infinita",
       "hotkey": "NUMPAD 4",
       "enabled": false,
-      "category": "Armas"
+      "category": "Armas",
+      "name_en": "Infinite Weapon Durability",
+      "category_en": "Weapons"
     },
     {
       "id": "one_hit_kill",
       "name": "Morte com 1 Golpe",
       "hotkey": "NUMPAD 5",
       "enabled": false,
-      "category": "Combate"
+      "category": "Combate",
+      "name_en": "One Hit Kill",
+      "category_en": "Combat"
     },
     {
       "id": "inf_items",
       "name": "Itens e Recursos Infinitos",
       "hotkey": "NUMPAD 6",
       "enabled": false,
-      "category": "Inventário"
+      "category": "Inventário",
+      "name_en": "Infinite Items & Resources",
+      "category_en": "Inventory"
     }
   ],
   "ea_offer_id": null,
@@ -58,5 +70,7 @@
   "supported_platforms": [
     "steam",
     "epic"
-  ]
+  ],
+  "metadata_version": 3,
+  "updated_at": "2026-12-25T19:25:00.000Z"
 }
