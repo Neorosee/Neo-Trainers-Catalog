@@ -4,9 +4,9 @@
   "steam_appid": 870780,
   "process_name": "CONTROLResonant.exe",
   "version": "1.0.0",
-  "cover_url": "https://cdn2.steamgriddb.com/icon/4ef35efb96b3ff1cf2ca152432e92c20/32/256x256.png",
-  "poster_url": "https://cdn2.steamgriddb.com/thumb/8d8cb57ff2ea428612140bbd097951f2.jpg",
-  "banner_url": "https://cdn2.steamgriddb.com/hero/0dc937cf52db71a932b10e3032b8555e.jpg",
+  "cover_url": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/870780/library_600x900_2x.jpg",
+  "poster_url": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/870780/library_600x900_2x.jpg",
+  "banner_url": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/870780/library_hero_2x.jpg",
   "dll_url": "https://api.github.com/repos/Neorosee/Neo-Trainers-DLLS/releases/tags/V1.0.0",
   "dll_asset_name": "ControlResonantMod.dll",
   "sha256": "bypass",
@@ -77,6 +77,6 @@
     "steam",
     "epic"
   ],
-  "metadata_version": 3,
-  "updated_at": "2026-12-25T19:25:00.000Z"
+  "metadata_version": 4,
+  "updated_at": "2026-12-25T20:30:00.000Z"
 }
