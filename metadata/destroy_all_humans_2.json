@@ -1,73 +1,82 @@
 {
-    "id":  "destroy_all_humans_2",
-    "title":  "Destroy All Humans! 2 - Reprobed",
-    "steam_appid":  1266700,
-    "process_name":  "DH2-Win64-Shipping.exe",
-    "version":  "1.0.0",
-    "cover_url":  "https://raw.githubusercontent.com/Neorosee/Neo-Trainers-Catalog/main/assets/posters/destroy_all_humans_2_d6fbdc61.jpg",
-    "poster_url":  "https://raw.githubusercontent.com/Neorosee/Neo-Trainers-Catalog/main/assets/posters/destroy_all_humans_2_d6fbdc61.jpg",
-    "banner_url":  null,
-    "dll_url":  "https://api.github.com/repos/Neorosee/Neo-Trainers-DLLS/releases/tags/V1.0.0",
-    "dll_asset_name":  "DestroyAllHumans2Mod.dll",
-    "sha256":  "bypass",
-    "pipe_name":  "\\\\.\\pipe\\DestroyAllHumans2_Trainer",
-    "cheats":  [
-                   {
-                       "id":  "inf_health",
-                       "name":  "Vida Infinita",
-                       "hotkey":  "NUMPAD 1",
-                       "type":  "toggle",
-                       "enabled":  false,
-                       "category":  "Jogador",
-                       "description":  ""
-                   },
-                   {
-                       "id":  "one_hit_kill",
-                       "name":  "Morte com Um Golpe",
-                       "hotkey":  "NUMPAD 2",
-                       "type":  "toggle",
-                       "enabled":  false,
-                       "category":  "Combate",
-                       "description":  ""
-                   },
-                   {
-                       "id":  "jump_height",
-                       "name":  "Multiplicador de Altura do Pulo",
-                       "hotkey":  "Ctrl+F9",
-                       "hotkeyUp":  "Ctrl+F9",
-                       "hotkeyDown":  "Ctrl+Shift+F9",
-                       "type":  "stepper",
-                       "value":  1,
-                       "defaultValue":  1,
-                       "min":  1,
-                       "max":  9,
-                       "step":  1,
-                       "category":  "Movimento",
-                       "description":  "Multiplica a altura do pulo do Crypto de 1 (700 normal) até 9 (6.300 máx seguro). Cada nível adiciona 700 de altura (1 = 700, 2 = 1400, ..., 9 = 6300)."
-                   },
-                   {
-                       "id":  "jetpack",
-                       "name":  "Jetpack Infinito",
-                       "hotkey":  "Ctrl+F10",
-                       "type":  "toggle",
-                       "enabled":  false,
-                       "category":  "Movimento",
-                       "description":  "Impede que o combustível do jetpack seja consumido durante o voo."
-                   },
-                   {
-                       "id":  "inf_disguise",
-                       "name":  "Disfarce Infinito (Sempre no Máximo)",
-                       "hotkey":  "Ctrl+F11",
-                       "type":  "toggle",
-                       "enabled":  false,
-                       "category":  "Jogador",
-                       "description":  "Mantém o medidor de disfarce (Body Snatch) sempre no valor máximo, impedindo que o disfarce se esgote."
-                   }
-               ],
-    "ea_offer_id":  null,
-    "epic_app_name":  null,
-    "supported_platforms":  [
-                                "steam",
-                                "epic"
-                            ]
+  "id": "destroy_all_humans_2",
+  "title": "Destroy All Humans! 2 - Reprobed",
+  "steam_appid": 1266700,
+  "process_name": "DH2-Win64-Shipping.exe",
+  "version": "1.0.0",
+  "cover_url": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1266700/header.jpg",
+  "poster_url": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1266700/header.jpg",
+  "banner_url": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1266700/header.jpg",
+  "dll_url": "https://api.github.com/repos/Neorosee/Neo-Trainers-DLLS/releases/tags/V1.0.0",
+  "dll_asset_name": "DestroyAllHumans2Mod.dll",
+  "sha256": "bypass",
+  "pipe_name": "\\\\.\\pipe\\DestroyAllHumans2_Trainer",
+  "cheats": [
+    {
+      "id": "inf_health",
+      "name": "Vida Infinita (Crypto)",
+      "hotkey": "NUMPAD 1",
+      "type": "toggle",
+      "enabled": false,
+      "category": "Jogador",
+      "description": "Mantém a saúde do Crypto no valor máximo durante as verificações de dano.",
+      "name_en": "Infinite Health (Crypto)",
+      "category_en": "Player",
+      "description_en": "Keeps Crypto's health at maximum during damage checks."
+    },
+    {
+      "id": "one_hit_kill",
+      "name": "Morte com 1 Golpe (One Hit Kill)",
+      "hotkey": "NUMPAD 2",
+      "type": "toggle",
+      "enabled": false,
+      "category": "Combate",
+      "description": "Elimina os inimigos instantaneamente ao causar dano.",
+      "name_en": "One Hit Kill",
+      "category_en": "Combat",
+      "description_en": "Eliminates enemies instantly upon dealing damage."
+    },
+    {
+      "id": "speed_multiplier",
+      "name": "Multiplicador de Velocidade (Super Speed)",
+      "type": "slider",
+      "value": 1,
+      "defaultValue": 1,
+      "min": 1,
+      "max": 10,
+      "step": 0.5,
+      "hotkeyUp": "Shift+F1",
+      "hotkeyDown": "Ctrl+F1",
+      "category": "Movimento",
+      "description": "Multiplica a velocidade de movimento apenas do Crypto (de 1.0x até 10.0x).",
+      "name_en": "Speed Multiplier (Super Speed)",
+      "category_en": "Movement",
+      "description_en": "Multiplies Crypto's movement speed (1.0x up to 10.0x)."
+    },
+    {
+      "id": "jump_multiplier",
+      "name": "Multiplicador de Altura do Pulo (Super Jump)",
+      "type": "slider",
+      "value": 1,
+      "defaultValue": 1,
+      "min": 1,
+      "max": 10,
+      "step": 0.5,
+      "hotkeyUp": "Shift+F2",
+      "hotkeyDown": "Ctrl+F2",
+      "category": "Movimento",
+      "description": "Multiplica a altura do pulo apenas do Crypto (de 1.0x até 10.0x).",
+      "name_en": "Jump Height Multiplier (Super Jump)",
+      "category_en": "Movement",
+      "description_en": "Multiplies Crypto's jump height (1.0x up to 10.0x)."
+    }
+  ],
+  "ea_offer_id": null,
+  "epic_app_name": null,
+  "supported_platforms": [
+    "steam",
+    "epic"
+  ],
+  "metadata_version": 3,
+  "updated_at": "2026-12-25T19:25:00.000Z"
 }
