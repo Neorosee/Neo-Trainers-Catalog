@@ -19,7 +19,10 @@
       "type": "toggle",
       "enabled": false,
       "category": "Veículo",
-      "description": "Mantém a integridade/vida do repulsorcraft no valor máximo (4) e impede destruição por colisão ou dano."
+      "description": "Mantém a integridade/vida do repulsorcraft no valor máximo (4) e impede destruição por colisão ou dano.",
+      "name_en": "Infinite Vehicle Health",
+      "category_en": "Vehicle",
+      "description_en": "Keeps repulsorcraft health at maximum (4) and prevents destruction."
     }
   ],
   "ea_offer_id": null,
@@ -28,6 +31,6 @@
     "steam",
     "epic"
   ],
-  "metadata_version": 1,
-  "updated_at": "2026-11-17T09:30:00.000Z"
+  "metadata_version": 2,
+  "updated_at": "2026-12-25T19:25:00.000Z"
 }
