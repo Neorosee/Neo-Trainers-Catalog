@@ -19,7 +19,10 @@
       "type": "toggle",
       "enabled": false,
       "category": "Veículo",
-      "description": "Mantém a barra de impulso (turbo/boost) do jogador sempre no valor máximo, permitindo aceleração contínua sem esgotar."
+      "description": "Mantém a barra de impulso (turbo/boost) do jogador sempre no valor máximo, permitindo aceleração contínua sem esgotar.",
+      "name_en": "Infinite Boost",
+      "category_en": "Vehicle",
+      "description_en": "Keeps player boost gauge always full for continuous acceleration."
     },
     {
       "id": "freeze_timer",
@@ -28,7 +31,10 @@
       "type": "toggle",
       "enabled": false,
       "category": "Corrida",
-      "description": "Congela e redefine o cronômetro da corrida em 0.001s, garantindo tempo perfeito em eventos de contra o relógio e corridas."
+      "description": "Congela e redefine o cronômetro da corrida em 0.001s, garantindo tempo perfeito em eventos de contra o relógio e corridas.",
+      "name_en": "Freeze Race Timer",
+      "category_en": "Race",
+      "description_en": "Freezes and resets the race timer to 0.001s for time trials and races."
     },
     {
       "id": "empty_opponents_boost",
@@ -37,7 +43,10 @@
       "type": "toggle",
       "enabled": false,
       "category": "Oponentes",
-      "description": "Zera instantaneamente e impede que os carros oponentes (IA) acumulem ou usem qualquer impulso/turbo."
+      "description": "Zera instantaneamente e impede que os carros oponentes (IA) acumulem ou usem qualquer impulso/turbo.",
+      "name_en": "Empty Opponents Boost",
+      "category_en": "Opponents",
+      "description_en": "Empties and prevents AI opponents from building or using boost."
     },
     {
       "id": "slow_opponents",
@@ -46,7 +55,10 @@
       "type": "toggle",
       "enabled": false,
       "category": "Oponentes",
-      "description": "Reduz a velocidade e aceleração de todos os carros oponentes (IA) a zero, facilitando ultrapassagens e vitórias garantidas."
+      "description": "Reduz a velocidade e aceleração de todos os carros oponentes (IA) a zero, facilitando ultrapassagens e vitórias garantidas.",
+      "name_en": "Slow Down Opponents",
+      "category_en": "Opponents",
+      "description_en": "Reduces all AI opponents' speed and acceleration to zero."
     }
   ],
   "ea_offer_id": null,
@@ -56,6 +68,6 @@
     "epic",
     "xbox"
   ],
-  "metadata_version": 3,
-  "updated_at": "2026-11-25T23:45:00.000Z"
+  "metadata_version": 4,
+  "updated_at": "2026-12-25T19:25:00.000Z"
 }
