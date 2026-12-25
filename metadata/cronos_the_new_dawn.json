@@ -19,7 +19,10 @@
       "type": "toggle",
       "enabled": false,
       "category": "Jogador",
-      "description": "Mantém a vida sempre em 9999.0 durante as verificações de dano e combate."
+      "description": "Mantém a vida sempre em 9999.0 durante as verificações de dano e combate.",
+      "name_en": "Infinite Health",
+      "category_en": "Player",
+      "description_en": "Keeps health locked at 9999.0 during combat checks."
     },
     {
       "id": "god_mode",
@@ -28,7 +31,10 @@
       "type": "toggle",
       "enabled": false,
       "category": "Jogador",
-      "description": "Ignora golpes e dano recebido (ativa o bypass de dano/morte)."
+      "description": "Ignora golpes e dano recebido (ativa o bypass de dano/morte).",
+      "name_en": "God Mode / Ignore Hits",
+      "category_en": "Player",
+      "description_en": "Ignores hits and incoming damage."
     },
     {
       "id": "no_recoil",
@@ -37,7 +43,10 @@
       "type": "toggle",
       "enabled": false,
       "category": "Armas",
-      "description": "Elimina o recuo das armas ao disparar, mantendo a mira totalmente estável."
+      "description": "Elimina o recuo das armas ao disparar, mantendo a mira totalmente estável.",
+      "name_en": "No Recoil",
+      "category_en": "Weapons",
+      "description_en": "Eliminates weapon recoil when firing, keeping aim steady."
     },
     {
       "id": "super_accuracy",
@@ -46,7 +55,10 @@
       "type": "toggle",
       "enabled": false,
       "category": "Armas",
-      "description": "Zera a dispersão dos disparos para máxima precisão ao atirar."
+      "description": "Zera a dispersão dos disparos para máxima precisão ao atirar.",
+      "name_en": "Super Accuracy",
+      "category_en": "Weapons",
+      "description_en": "Zeroes bullet spread for maximum shooting accuracy."
     },
     {
       "id": "no_sway",
@@ -55,7 +67,10 @@
       "type": "toggle",
       "enabled": false,
       "category": "Armas",
-      "description": "Remove o balanço/oscilação da câmera e da mira ao apontar a arma."
+      "description": "Remove o balanço/oscilação da câmera e da mira ao apontar a arma.",
+      "name_en": "No Aim Sway",
+      "category_en": "Weapons",
+      "description_en": "Removes camera and aim sway while aiming."
     },
     {
       "id": "rapid_fire",
@@ -64,7 +79,10 @@
       "type": "toggle",
       "enabled": false,
       "category": "Armas",
-      "description": "Zera o tempo de recarga entre disparos para atirar com cadência máxima."
+      "description": "Zera o tempo de recarga entre disparos para atirar com cadência máxima.",
+      "name_en": "Rapid Fire",
+      "category_en": "Weapons",
+      "description_en": "Removes firing delay for maximum fire rate."
     },
     {
       "id": "instant_charge",
@@ -73,7 +91,10 @@
       "type": "toggle",
       "enabled": false,
       "category": "Armas",
-      "description": "Reduz drasticamente o tempo de carregamento dos tiros carregados (0.01x)."
+      "description": "Reduz drasticamente o tempo de carregamento dos tiros carregados (0.01x).",
+      "name_en": "Instant Charged Shot",
+      "category_en": "Weapons",
+      "description_en": "Drastically reduces charge time for charged shots (0.01x)."
     },
     {
       "id": "no_crafting",
@@ -82,7 +103,10 @@
       "type": "toggle",
       "enabled": false,
       "category": "Inventário",
-      "description": "Zera a quantidade exigida de recursos na criação de itens."
+      "description": "Zera a quantidade exigida de recursos na criação de itens.",
+      "name_en": "Free Crafting (No Requirements)",
+      "category_en": "Inventory",
+      "description_en": "Zeroes resource requirements for crafting items."
     },
     {
       "id": "upgrade_no_core",
@@ -91,7 +115,10 @@
       "type": "toggle",
       "enabled": false,
       "category": "Melhorias",
-      "description": "Permite realizar melhorias mesmo sem núcleos exigidos (zera o requisito de Core)."
+      "description": "Permite realizar melhorias mesmo sem núcleos exigidos (zera o requisito de Core).",
+      "name_en": "Upgrade Without Core",
+      "category_en": "Upgrades",
+      "description_en": "Allows upgrading without required Cores."
     },
     {
       "id": "edit_energy",
@@ -105,49 +132,61 @@
       "max": 9999999,
       "step": 1,
       "category": "Inventário",
-      "description": "Define a quantidade exata de Energia (Energy) no inventário. Digite o valor desejado e clique em APPLY ou pressione Ctrl+NUMPAD 1."
+      "description": "Define a quantidade exata de Energia (Energy) no inventário. Digite o valor desejado e clique em APPLY ou pressione Ctrl+NUMPAD 1.",
+      "name_en": "Edit Energy",
+      "category_en": "Inventory",
+      "description_en": "Sets the exact Energy amount in inventory. Enter value and click APPLY or press Ctrl+NUMPAD 1."
     },
     {
       "id": "defense_multiplier",
       "name": "Multiplicador de Defesa (Defense Multiplier)",
       "type": "slider",
-      "value": 1.0,
-      "defaultValue": 1.0,
-      "min": 1.0,
-      "max": 100.0,
-      "step": 1.0,
+      "value": 1,
+      "defaultValue": 1,
+      "min": 1,
+      "max": 100,
+      "step": 1,
       "hotkeyUp": "Shift+F1",
       "hotkeyDown": "Ctrl+F1",
       "category": "Jogador",
-      "description": "Divide o dano recebido pelo fator escolhido (1.0 mantém o padrão; acima de 1.0 aumenta a defesa)."
+      "description": "Divide o dano recebido pelo fator escolhido (1.0 mantém o padrão; acima de 1.0 aumenta a defesa).",
+      "name_en": "Defense Multiplier",
+      "category_en": "Player",
+      "description_en": "Divides incoming damage by the chosen factor (1.0 = default)."
     },
     {
       "id": "change_fov",
       "name": "Campo de Visão (Change FOV)",
       "type": "slider",
-      "value": 0.0,
-      "defaultValue": 0.0,
-      "min": 0.0,
-      "max": 140.0,
-      "step": 1.0,
+      "value": 0,
+      "defaultValue": 0,
+      "min": 0,
+      "max": 140,
+      "step": 1,
       "hotkeyUp": "Shift+F2",
       "hotkeyDown": "Ctrl+F2",
       "category": "Câmera",
-      "description": "Define o campo de visão (FOV) da câmera. Use 0 para manter o padrão do jogo ou ajuste entre 1 e 140 (ex.: 100)."
+      "description": "Define o campo de visão (FOV) da câmera. Use 0 para manter o padrão do jogo ou ajuste entre 1 e 140 (ex.: 100).",
+      "name_en": "Change FOV",
+      "category_en": "Camera",
+      "description_en": "Sets camera FOV (0 = game default, or 1–140)."
     },
     {
       "id": "damage_multiplier",
       "name": "Multiplicador de Dano (Damage Multiplier)",
       "type": "slider",
-      "value": 1.0,
-      "defaultValue": 1.0,
-      "min": 1.0,
-      "max": 100.0,
-      "step": 1.0,
+      "value": 1,
+      "defaultValue": 1,
+      "min": 1,
+      "max": 100,
+      "step": 1,
       "hotkeyUp": "Shift+F3",
       "hotkeyDown": "Ctrl+F3",
       "category": "Combate",
-      "description": "Multiplica o dano causado aos inimigos pelo fator configurado (1.0 = padrão até 100.0x)."
+      "description": "Multiplica o dano causado aos inimigos pelo fator configurado (1.0 = padrão até 100.0x).",
+      "name_en": "Damage Multiplier",
+      "category_en": "Combat",
+      "description_en": "Multiplies damage dealt to enemies (1.0x up to 100.0x)."
     }
   ],
   "ea_offer_id": null,
@@ -156,6 +195,6 @@
     "steam",
     "epic"
   ],
-  "metadata_version": 2,
-  "updated_at": "2026-12-05T23:52:00.000Z"
+  "metadata_version": 3,
+  "updated_at": "2026-12-25T19:25:00.000Z"
 }
