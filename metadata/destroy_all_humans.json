@@ -4,9 +4,9 @@
   "steam_appid": 803330,
   "process_name": "DH-Win64-Shipping.exe",
   "version": "1.0.0",
-  "cover_url": "https://raw.githubusercontent.com/Neorosee/Neo-Trainers-Catalog/main/assets/posters/destroy_all_humans.jpg",
-  "poster_url": "https://raw.githubusercontent.com/Neorosee/Neo-Trainers-Catalog/main/assets/posters/destroy_all_humans.jpg",
-  "banner_url": "https://raw.githubusercontent.com/Neorosee/Neo-Trainers-Catalog/main/assets/banners/destroy_all_humans.jpg",
+  "cover_url": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/803330/header.jpg",
+  "poster_url": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/803330/header.jpg",
+  "banner_url": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/803330/header.jpg",
   "dll_url": "https://api.github.com/repos/Neorosee/Neo-Trainers-DLLS/releases/tags/V1.0.0",
   "dll_asset_name": "DestroyAllHumansMod.dll",
   "sha256": "bypass",
@@ -19,7 +19,10 @@
       "type": "toggle",
       "enabled": false,
       "category": "Jogador",
-      "description": "Mantém a saúde do protagonista no valor máximo impedindo o dano."
+      "description": "Mantém a saúde do protagonista no valor máximo impedindo o dano.",
+      "name_en": "Infinite Health (Crypto)",
+      "category_en": "Player",
+      "description_en": "Keeps the protagonist's health at maximum, preventing damage."
     },
     {
       "id": "one_hit_kill",
@@ -28,7 +31,10 @@
       "type": "toggle",
       "enabled": false,
       "category": "Combate",
-      "description": "Elimina os inimigos instantaneamente."
+      "description": "Elimina os inimigos instantaneamente.",
+      "name_en": "One Hit Kill (Enemies)",
+      "category_en": "Combat",
+      "description_en": "Eliminates enemies instantly."
     },
     {
       "id": "infiniteray",
@@ -37,7 +43,10 @@
       "type": "toggle",
       "enabled": false,
       "category": "Armas",
-      "description": "Impede o superaquecimento e esgotamento da Arma de Raio (Zap-O-Matic), permitindo disparos contínuos."
+      "description": "Impede o superaquecimento e esgotamento da Arma de Raio (Zap-O-Matic), permitindo disparos contínuos.",
+      "name_en": "Infinite Zap-O-Matic (No Overheat)",
+      "category_en": "Weapons",
+      "description_en": "Prevents the Zap-O-Matic from overheating or draining, allowing continuous fire."
     },
     {
       "id": "jump_height",
@@ -52,7 +61,10 @@
       "max": 15,
       "step": 1,
       "category": "Movimento",
-      "description": "Multiplica a altura do pulo do Crypto de 1 (700 normal) até 15 (10.500 máx). Cada nível adiciona 700 de altura (1 = 700, 2 = 1400, ..., 15 = 10500)."
+      "description": "Multiplica a altura do pulo do Crypto de 1 (700 normal) até 15 (10.500 máx). Cada nível adiciona 700 de altura (1 = 700, 2 = 1400, ..., 15 = 10500).",
+      "name_en": "Jump Height Multiplier",
+      "category_en": "Movement",
+      "description_en": "Multiplies Crypto's jump height from 1 (normal) up to 15 (max)."
     }
   ],
   "ea_offer_id": null,
@@ -61,6 +73,6 @@
     "steam",
     "epic"
   ],
-  "metadata_version": 2,
-  "updated_at": "2026-10-20T00:46:24.479Z"
+  "metadata_version": 3,
+  "updated_at": "2026-12-25T19:25:00.000Z"
 }
