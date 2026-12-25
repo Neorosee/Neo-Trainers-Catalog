@@ -19,7 +19,10 @@
       "type": "toggle",
       "enabled": false,
       "category": "Jogador",
-      "description": "Mantém a vida do jogador sempre no máximo e reduz dano fatal para evitar morte instantânea."
+      "description": "Mantém a vida do jogador sempre no máximo e reduz dano fatal para evitar morte instantânea.",
+      "name_en": "Infinite Health",
+      "category_en": "Player",
+      "description_en": "Keeps player health locked at maximum and prevents fatal damage."
     },
     {
       "id": "inf_instinct",
@@ -28,7 +31,10 @@
       "type": "toggle",
       "enabled": false,
       "category": "Jogador",
-      "description": "Mantém a barra de Instinto sempre cheia."
+      "description": "Mantém a barra de Instinto sempre cheia.",
+      "name_en": "Infinite Instinct",
+      "category_en": "Player",
+      "description_en": "Keeps the Instinct gauge always full."
     },
     {
       "id": "stealth_mode",
@@ -37,7 +43,10 @@
       "type": "toggle",
       "enabled": false,
       "category": "Jogador",
-      "description": "Impede o aumento do medidor de detecção/suspeita pelos inimigos."
+      "description": "Impede o aumento do medidor de detecção/suspeita pelos inimigos.",
+      "name_en": "Stealth Mode",
+      "category_en": "Player",
+      "description_en": "Prevents enemy detection and suspicion meters from rising."
     },
     {
       "id": "inf_ammo",
@@ -46,7 +55,10 @@
       "type": "toggle",
       "enabled": false,
       "category": "Armas",
-      "description": "Mantém a munição reserva sempre cheia (999) ao recarregar ou usar armas."
+      "description": "Mantém a munição reserva sempre cheia (999) ao recarregar ou usar armas.",
+      "name_en": "Infinite Ammo",
+      "category_en": "Weapons",
+      "description_en": "Keeps reserve ammo locked at 999 when reloading or firing."
     },
     {
       "id": "no_reload",
@@ -55,7 +67,10 @@
       "type": "toggle",
       "enabled": false,
       "category": "Armas",
-      "description": "Impede o consumo das balas no pente atual ao atirar."
+      "description": "Impede o consumo das balas no pente atual ao atirar.",
+      "name_en": "No Reload",
+      "category_en": "Weapons",
+      "description_en": "Prevents current magazine ammo from decreasing when firing."
     },
     {
       "id": "no_recoil",
@@ -64,7 +79,10 @@
       "type": "toggle",
       "enabled": false,
       "category": "Armas",
-      "description": "Remove o coice/recuo da arma ao disparar."
+      "description": "Remove o coice/recuo da arma ao disparar.",
+      "name_en": "No Recoil",
+      "category_en": "Weapons",
+      "description_en": "Removes weapon recoil when firing."
     },
     {
       "id": "super_accuracy",
@@ -73,7 +91,10 @@
       "type": "toggle",
       "enabled": false,
       "category": "Armas",
-      "description": "Remove a dispersão dos tiros para precisão perfeita."
+      "description": "Remove a dispersão dos tiros para precisão perfeita.",
+      "name_en": "Super Accuracy",
+      "category_en": "Weapons",
+      "description_en": "Removes bullet spread for pinpoint accuracy."
     },
     {
       "id": "qlens_electricity",
@@ -82,7 +103,10 @@
       "type": "toggle",
       "enabled": false,
       "category": "Equipamentos",
-      "description": "Mantém a carga elétrica do Q-Lens sempre no máximo."
+      "description": "Mantém a carga elétrica do Q-Lens sempre no máximo.",
+      "name_en": "Q-Lens: Infinite Electricity",
+      "category_en": "Equipment",
+      "description_en": "Keeps Q-Lens electrical charge locked at maximum."
     },
     {
       "id": "qlens_chemical",
@@ -91,7 +115,10 @@
       "type": "toggle",
       "enabled": false,
       "category": "Equipamentos",
-      "description": "Mantém a carga química do Q-Lens sempre no máximo."
+      "description": "Mantém a carga química do Q-Lens sempre no máximo.",
+      "name_en": "Q-Lens: Infinite Chemical",
+      "category_en": "Equipment",
+      "description_en": "Keeps Q-Lens chemical charge locked at maximum."
     },
     {
       "id": "super_damage",
@@ -100,7 +127,10 @@
       "type": "toggle",
       "enabled": false,
       "category": "Combate",
-      "description": "Elimina qualquer inimigo com um único golpe ou tiro."
+      "description": "Elimina qualquer inimigo com um único golpe ou tiro.",
+      "name_en": "Super Damage (One Hit Kill)",
+      "category_en": "Combat",
+      "description_en": "Eliminates any enemy with a single hit or shot."
     },
     {
       "id": "damage_multiplier",
@@ -114,7 +144,10 @@
       "max": 100,
       "step": 0.5,
       "category": "Combate",
-      "description": "Multiplica o dano causado aos inimigos pelo fator escolhido (1 = padrão)."
+      "description": "Multiplica o dano causado aos inimigos pelo fator escolhido (1 = padrão).",
+      "name_en": "Damage Multiplier",
+      "category_en": "Combat",
+      "description_en": "Multiplies damage dealt to enemies by the chosen factor (1 = default)."
     },
     {
       "id": "defense_multiplier",
@@ -128,7 +161,10 @@
       "max": 100,
       "step": 0.5,
       "category": "Combate",
-      "description": "Divide o dano recebido pelo jogador pelo fator escolhido (1 = padrão)."
+      "description": "Divide o dano recebido pelo jogador pelo fator escolhido (1 = padrão).",
+      "name_en": "Defense Multiplier",
+      "category_en": "Combat",
+      "description_en": "Divides damage taken by the player by the chosen factor (1 = default)."
     }
   ],
   "ea_offer_id": null,
@@ -136,6 +172,6 @@
   "supported_platforms": [
     "steam"
   ],
-  "metadata_version": 2,
-  "updated_at": "2026-12-16T22:08:00.000Z"
+  "metadata_version": 3,
+  "updated_at": "2026-12-25T19:25:00.000Z"
 }
