@@ -19,7 +19,10 @@
       "type": "toggle",
       "enabled": false,
       "category": "Jogador",
-      "description": "Bloqueia todo dano recebido pelo jogador impedindo que morra em combate."
+      "description": "Bloqueia todo dano recebido pelo jogador impedindo que morra em combate.",
+      "name_en": "Infinite Health",
+      "category_en": "Player",
+      "description_en": "Blocks all incoming damage to the player."
     },
     {
       "id": "inf_companions_health",
@@ -28,7 +31,10 @@
       "type": "toggle",
       "enabled": false,
       "category": "Aliados",
-      "description": "Mantém seus companheiros de esquadrão invencíveis bloqueando todo dano recebido por eles."
+      "description": "Mantém seus companheiros de esquadrão invencíveis bloqueando todo dano recebido por eles.",
+      "name_en": "Infinite Companions Health",
+      "category_en": "Companions",
+      "description_en": "Keeps your squad companions invincible by blocking all damage to them."
     },
     {
       "id": "inf_ammo",
@@ -37,7 +43,10 @@
       "type": "toggle",
       "enabled": false,
       "category": "Armas",
-      "description": "Mantém a munição reserva das armas do jogador sempre cheia (900)."
+      "description": "Mantém a munição reserva das armas do jogador sempre cheia (900).",
+      "name_en": "Infinite Ammo",
+      "category_en": "Weapons",
+      "description_en": "Keeps player reserve ammo always full (900)."
     },
     {
       "id": "no_reload",
@@ -46,7 +55,10 @@
       "type": "toggle",
       "enabled": false,
       "category": "Armas",
-      "description": "Mantém o pente da arma do jogador sempre cheio (99) para atirar sem precisar recarregar."
+      "description": "Mantém o pente da arma do jogador sempre cheio (99) para atirar sem precisar recarregar.",
+      "name_en": "No Reload",
+      "category_en": "Weapons",
+      "description_en": "Keeps player weapon magazine always full (99) without reloading."
     },
     {
       "id": "inf_grenades",
@@ -55,7 +67,10 @@
       "type": "toggle",
       "enabled": false,
       "category": "Armas",
-      "description": "Mantém suas granadas sempre cheias (9) sem gastar ao arremessar."
+      "description": "Mantém suas granadas sempre cheias (9) sem gastar ao arremessar.",
+      "name_en": "Infinite Grenades",
+      "category_en": "Weapons",
+      "description_en": "Keeps grenades always full (9) without consuming them."
     },
     {
       "id": "instant_reload",
@@ -64,7 +79,10 @@
       "type": "toggle",
       "enabled": false,
       "category": "Armas",
-      "description": "Acelera a animação de recarga da arma para acontecer quase instantaneamente (0.05s)."
+      "description": "Acelera a animação de recarga da arma para acontecer quase instantaneamente (0.05s).",
+      "name_en": "Instant Reload",
+      "category_en": "Weapons",
+      "description_en": "Speeds up weapon reload animation to be nearly instant (0.05s)."
     },
     {
       "id": "rapid_fire",
@@ -73,7 +91,10 @@
       "type": "toggle",
       "enabled": false,
       "category": "Armas",
-      "description": "Aumenta drasticamente a cadência de tiro apenas das armas do jogador."
+      "description": "Aumenta drasticamente a cadência de tiro apenas das armas do jogador.",
+      "name_en": "Rapid Fire",
+      "category_en": "Weapons",
+      "description_en": "Drastically increases fire rate for player weapons only."
     },
     {
       "id": "super_accuracy",
@@ -82,7 +103,10 @@
       "type": "toggle",
       "enabled": false,
       "category": "Armas",
-      "description": "Elimina a dispersão dos disparos (bloom/spread), deixando a mira sempre fechada e precisa."
+      "description": "Elimina a dispersão dos disparos (bloom/spread), deixando a mira sempre fechada e precisa.",
+      "name_en": "Super Accuracy / No Spread",
+      "category_en": "Weapons",
+      "description_en": "Eliminates weapon bloom/spread for pinpoint accuracy."
     },
     {
       "id": "no_recoil",
@@ -91,7 +115,10 @@
       "type": "toggle",
       "enabled": false,
       "category": "Armas",
-      "description": "Remove completamente o recuo vertical e horizontal das armas ao atirar."
+      "description": "Remove completamente o recuo vertical e horizontal das armas ao atirar.",
+      "name_en": "No Recoil",
+      "category_en": "Weapons",
+      "description_en": "Completely removes vertical and horizontal weapon recoil."
     },
     {
       "id": "no_overheat",
@@ -100,7 +127,10 @@
       "type": "toggle",
       "enabled": false,
       "category": "Armas",
-      "description": "Impede que armas térmicas e torretas superaqueçam durante disparos contínuos."
+      "description": "Impede que armas térmicas e torretas superaqueçam durante disparos contínuos.",
+      "name_en": "No Weapon Overheat",
+      "category_en": "Weapons",
+      "description_en": "Prevents thermal weapons and turrets from overheating."
     },
     {
       "id": "scan_weapons",
@@ -109,7 +139,10 @@
       "type": "action",
       "actionText": "ESCANEAR",
       "category": "Armas",
-      "description": "Procura na memória da fase atual todas as armas carregadas e preenche a lista do Weapon Spawner."
+      "description": "Procura na memória da fase atual todas as armas carregadas e preenche a lista do Weapon Spawner.",
+      "name_en": "Scan Stage Weapons",
+      "category_en": "Weapons",
+      "description_en": "Scans current stage memory for all loaded weapons and populates the Weapon Spawner list."
     },
     {
       "id": "replace_weapon",
@@ -118,7 +151,10 @@
       "type": "toggle",
       "enabled": false,
       "category": "Armas",
-      "description": "Quando ativado, remove a arma equipada nas suas mãos se necessário para equipar a nova arma."
+      "description": "Quando ativado, remove a arma equipada nas suas mãos se necessário para equipar a nova arma.",
+      "name_en": "Replace Current Weapon on Spawn",
+      "category_en": "Weapons",
+      "description_en": "When enabled, replaces your currently equipped weapon when spawning a new one."
     },
     {
       "id": "spawn_weapon",
@@ -135,7 +171,10 @@
         "(Entre na fase e clique Escanear)"
       ],
       "category": "Armas",
-      "description": "Escolhe uma arma carregada na fase atual e equipa no personagem via AddInventoryItem."
+      "description": "Escolhe uma arma carregada na fase atual e equipa no personagem via AddInventoryItem.",
+      "name_en": "Weapon Spawner",
+      "category_en": "Weapons",
+      "description_en": "Selects a loaded stage weapon and equips it on your character."
     },
     {
       "id": "instant_cooldown",
@@ -144,7 +183,10 @@
       "type": "toggle",
       "enabled": false,
       "category": "Combate",
-      "description": "Zera instantaneamente o tempo de recarga das habilidades e equipamentos."
+      "description": "Zera instantaneamente o tempo de recarga das habilidades e equipamentos.",
+      "name_en": "Instant Gear Cooldown",
+      "category_en": "Combat",
+      "description_en": "Instantly resets cooldowns for skills and gear."
     },
     {
       "id": "super_damage",
@@ -153,7 +195,10 @@
       "type": "toggle",
       "enabled": false,
       "category": "Combate",
-      "description": "Elimina inimigos com 1 hit (força o dano contra inimigos para 9999999 sem afetar você ou seus aliados)."
+      "description": "Elimina inimigos com 1 hit (força o dano contra inimigos para 9999999 sem afetar você ou seus aliados).",
+      "name_en": "Super Damage / One Hit Kill",
+      "category_en": "Combat",
+      "description_en": "Eliminates enemies in 1 hit without affecting you or allies."
     },
     {
       "id": "damage_multiplier",
@@ -162,13 +207,16 @@
       "hotkeyUp": "Shift+F2",
       "hotkeyDown": "Ctrl+F2",
       "type": "slider",
-      "value": 1.0,
-      "defaultValue": 1.0,
-      "min": 1.0,
-      "max": 20.0,
-      "step": 1.0,
+      "value": 1,
+      "defaultValue": 1,
+      "min": 1,
+      "max": 20,
+      "step": 1,
       "category": "Combate",
-      "description": "Multiplica o dano causado apenas aos inimigos (1.0 = padrão do jogo até 20.0x)."
+      "description": "Multiplica o dano causado apenas aos inimigos (1.0 = padrão do jogo até 20.0x).",
+      "name_en": "Damage Multiplier",
+      "category_en": "Combat",
+      "description_en": "Multiplies damage dealt to enemies only (1.0x up to 20.0x)."
     },
     {
       "id": "defense_multiplier",
@@ -177,13 +225,16 @@
       "hotkeyUp": "Shift+F3",
       "hotkeyDown": "Ctrl+F3",
       "type": "slider",
-      "value": 1.0,
-      "defaultValue": 1.0,
-      "min": 1.0,
-      "max": 20.0,
-      "step": 1.0,
+      "value": 1,
+      "defaultValue": 1,
+      "min": 1,
+      "max": 20,
+      "step": 1,
       "category": "Jogador",
-      "description": "Divide o dano recebido pelo jogador pelo fator configurado (1.0 = padrão do jogo até 20.0x)."
+      "description": "Divide o dano recebido pelo jogador pelo fator configurado (1.0 = padrão do jogo até 20.0x).",
+      "name_en": "Defense Multiplier",
+      "category_en": "Player",
+      "description_en": "Divides damage taken by the player (1.0x up to 20.0x)."
     },
     {
       "id": "set_fov",
@@ -192,13 +243,16 @@
       "hotkeyUp": "Shift+F4",
       "hotkeyDown": "Ctrl+F4",
       "type": "slider",
-      "value": 0.0,
-      "defaultValue": 0.0,
-      "min": 0.0,
-      "max": 140.0,
-      "step": 5.0,
+      "value": 0,
+      "defaultValue": 0,
+      "min": 0,
+      "max": 140,
+      "step": 5,
       "category": "Câmera",
-      "description": "Define o campo de visão (FOV) da câmera. Use 0 para o padrão do jogo ou ajuste até 140 (ex: 100)."
+      "description": "Define o campo de visão (FOV) da câmera. Use 0 para o padrão do jogo ou ajuste até 140 (ex: 100).",
+      "name_en": "Set FOV",
+      "category_en": "Camera",
+      "description_en": "Sets camera FOV (0 = game default, up to 140)."
     },
     {
       "id": "move_speed",
@@ -207,13 +261,16 @@
       "hotkeyUp": "Shift+F1",
       "hotkeyDown": "Ctrl+F1",
       "type": "slider",
-      "value": 1.0,
-      "defaultValue": 1.0,
-      "min": 1.0,
-      "max": 10.0,
+      "value": 1,
+      "defaultValue": 1,
+      "min": 1,
+      "max": 10,
       "step": 0.5,
       "category": "Jogador",
-      "description": "Multiplica a velocidade de movimento apenas do jogador (1.0 = padrão do jogo até 10.0x)."
+      "description": "Multiplica a velocidade de movimento apenas do jogador (1.0 = padrão do jogo até 10.0x).",
+      "name_en": "Move Speed",
+      "category_en": "Player",
+      "description_en": "Multiplies player movement speed only (1.0x up to 10.0x)."
     }
   ],
   "ea_offer_id": null,
@@ -221,6 +278,6 @@
   "supported_platforms": [
     "steam"
   ],
-  "metadata_version": 7,
-  "updated_at": "2026-12-09T21:02:00.000Z"
+  "metadata_version": 8,
+  "updated_at": "2026-12-25T19:25:00.000Z"
 }
