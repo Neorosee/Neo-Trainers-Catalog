@@ -1,6 +1,6 @@
 {
   "id": "re4_remake",
-  "title": "Resident Evil 4 Remake",
+  "title": "Resident Evil 4",
   "steam_appid": 2050650,
   "process_name": "re4.exe",
   "version": "1.0.0",
@@ -102,6 +102,6 @@
   "supported_platforms": [
     "steam"
   ],
-  "metadata_version": 4,
-  "updated_at": "2026-12-25T20:30:00.000Z"
+  "metadata_version": 5,
+  "updated_at": "2026-12-25T20:35:00.000Z"
 }
