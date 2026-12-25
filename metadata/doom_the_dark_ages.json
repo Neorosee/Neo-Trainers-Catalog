@@ -15,69 +15,91 @@
     {
       "id": "god_mode",
       "name": "God Mode / Ignorar Golpes",
+      "name_en": "God Mode / Ignore Hits",
       "hotkey": "NUMPAD 1",
       "type": "toggle",
       "enabled": false,
       "category": "Jogador",
-      "description": "Impede que o Slayer receba qualquer golpe ou dano de inimigos."
+      "category_en": "Player",
+      "description": "Impede que o Slayer receba qualquer golpe ou dano de inimigos.",
+      "description_en": "Prevents the Slayer from taking any hits or damage from enemies."
     },
     {
       "id": "infinite_health",
-      "name": "Vida Infinita (Infinite Health)",
+      "name": "Vida Infinita",
+      "name_en": "Infinite Health",
       "hotkey": "NUMPAD 2",
       "type": "toggle",
       "enabled": false,
       "category": "Jogador",
-      "description": "Mantém a vida do Slayer sempre em 999.0."
+      "category_en": "Player",
+      "description": "Mantém a vida do Slayer sempre em 999.0.",
+      "description_en": "Keeps the Slayer's health locked at 999.0."
     },
     {
       "id": "infinite_armor",
-      "name": "Armadura Infinita (Infinite Armor)",
+      "name": "Armadura Infinita",
+      "name_en": "Infinite Armor",
       "hotkey": "NUMPAD 3",
       "type": "toggle",
       "enabled": false,
       "category": "Jogador",
-      "description": "Mantém a armadura do Slayer sempre em 999.0."
+      "category_en": "Player",
+      "description": "Mantém a armadura do Slayer sempre em 999.0.",
+      "description_en": "Keeps the Slayer's armor locked at 999.0."
     },
     {
       "id": "infinite_shield",
-      "name": "Energia do Escudo Infinita (Infinite Shield Energy)",
+      "name": "Energia do Escudo Infinita",
+      "name_en": "Infinite Shield Energy",
       "hotkey": "NUMPAD 4",
       "type": "toggle",
       "enabled": false,
       "category": "Defesa",
-      "description": "Mantém a energia do escudo sempre em 999.0."
+      "category_en": "Defense",
+      "description": "Mantém a energia do escudo sempre em 999.0.",
+      "description_en": "Keeps shield energy locked at 999.0."
     },
     {
       "id": "infinite_melee",
-      "name": "Cargas Corpo a Corpo Infinitas (Infinite Melee Charges)",
+      "name": "Cargas Corpo a Corpo Infinitas",
+      "name_en": "Infinite Melee Weapon Charges",
       "hotkey": "NUMPAD 5",
       "type": "toggle",
       "enabled": false,
       "category": "Combate",
-      "description": "Mantém as cargas de armas corpo a corpo sempre cheias."
+      "category_en": "Combat",
+      "description": "Mantém as cargas de armas corpo a corpo sempre cheias.",
+      "description_en": "Keeps melee weapon charges always full."
     },
     {
       "id": "infinite_ammo",
       "name": "Munição Infinita (100)",
+      "name_en": "Infinite Ammo (100)",
       "hotkey": "NUMPAD 6",
       "type": "toggle",
       "enabled": false,
       "category": "Armas",
-      "description": "Define e mantém a munição das armas em 100."
+      "category_en": "Weapons",
+      "description": "Define e mantém a munição das armas em 100.",
+      "description_en": "Sets and keeps weapon ammo at 100."
     },
     {
       "id": "no_recoil",
-      "name": "Sem Recuo (No Recoil)",
+      "name": "Sem Recuo",
+      "name_en": "No Recoil",
       "hotkey": "NUMPAD 7",
       "type": "toggle",
       "enabled": false,
       "category": "Armas",
-      "description": "Remove o recuo das armas ao atirar."
+      "category_en": "Weapons",
+      "description": "Remove o recuo das armas ao atirar.",
+      "description_en": "Removes weapon recoil when firing."
     },
     {
       "id": "movement_speed",
-      "name": "Velocidade de Movimento (Movement Speed)",
+      "name": "Velocidade de Movimento",
+      "name_en": "Set Movement Speed",
       "hotkey": "NUMPAD 8",
       "type": "slider",
       "value": 1,
@@ -85,29 +107,38 @@
       "max": 5,
       "step": 0.5,
       "category": "Movimentação",
-      "description": "Multiplica a velocidade de movimento do personagem (1.0 = padrão)."
+      "category_en": "Movement",
+      "description": "Multiplica a velocidade de movimento do personagem (1.0 = padrão).",
+      "description_en": "Multiplies player movement speed (1.0 = default)."
     },
     {
       "id": "one_hit_break_shield",
-      "name": "Quebrar Escudo com Um Golpe (One Hit Break Shields)",
+      "name": "Quebrar Escudo com Um Golpe",
+      "name_en": "One Hit Break Shields",
       "hotkey": "NUMPAD 0",
       "type": "toggle",
       "enabled": false,
       "category": "Combate",
-      "description": "Destrói instantaneamente o escudo defensivo dos inimigos com um único golpe."
+      "category_en": "Combat",
+      "description": "Destrói instantaneamente o escudo defensivo dos inimigos com um único golpe.",
+      "description_en": "Instantly breaks enemy defensive shields in a single hit."
     },
     {
       "id": "one_hit_kill",
-      "name": "Super Dano / Matar com Um Golpe (One Hit Kills)",
+      "name": "Super Dano / Matar com Um Golpe",
+      "name_en": "Super Damage / One Hit Kills",
       "hotkey": "DECIMAL",
       "type": "toggle",
       "enabled": false,
       "category": "Combate",
-      "description": "Elimina qualquer inimigo comum instantaneamente com um único golpe."
+      "category_en": "Combat",
+      "description": "Elimina qualquer inimigo comum instantaneamente com um único golpe.",
+      "description_en": "Eliminates enemies instantly with a single hit."
     },
     {
       "id": "damage_multiplier",
-      "name": "Multiplicador de Dano (Damage Multiplier)",
+      "name": "Multiplicador de Dano",
+      "name_en": "Damage Multiplier",
       "hotkey": "ADD",
       "type": "slider",
       "value": 1,
@@ -115,11 +146,14 @@
       "max": 100,
       "step": 1,
       "category": "Combate",
-      "description": "Multiplica o dano causado aos inimigos (1 = padrão)."
+      "category_en": "Combat",
+      "description": "Multiplica o dano causado aos inimigos (1 = padrão).",
+      "description_en": "Multiplies damage dealt to enemies (1 = default)."
     },
     {
       "id": "defense_multiplier",
-      "name": "Multiplicador de Defesa (Defense Multiplier)",
+      "name": "Multiplicador de Defesa",
+      "name_en": "Defense Multiplier",
       "hotkey": "SUBTRACT",
       "type": "slider",
       "value": 1,
@@ -127,97 +161,129 @@
       "max": 100,
       "step": 1,
       "category": "Defesa",
-      "description": "Divide o dano recebido pelo Slayer (1 = padrão)."
+      "category_en": "Defense",
+      "description": "Divide o dano recebido pelo Slayer (1 = padrão).",
+      "description_en": "Divides damage taken by the Slayer (1 = default)."
     },
     {
       "id": "mech_infinite_health",
-      "name": "Mech: Vida Infinita (Mech: Infinite Health)",
+      "name": "Mech: Vida Infinita",
+      "name_en": "Mech: Infinite Health",
       "hotkey": "Alt+NUMPAD 1",
       "type": "toggle",
       "enabled": false,
       "category": "Veículos",
-      "description": "Mantém a vida do Mech Atlan sempre no máximo (9999.0)."
+      "category_en": "Vehicles",
+      "description": "Mantém a vida do Mech Atlan sempre no máximo (9999.0).",
+      "description_en": "Keeps the Atlan Mech's health locked at 9999.0."
     },
     {
       "id": "dragon_infinite_health",
-      "name": "Dragão: Vida Infinita (Dragon: Infinite Health)",
+      "name": "Dragão: Vida Infinita",
+      "name_en": "Dragon: Infinite Health",
       "hotkey": "Alt+NUMPAD 2",
       "type": "toggle",
       "enabled": false,
       "category": "Veículos",
-      "description": "Mantém a vida do Dragão sempre no máximo."
+      "category_en": "Vehicles",
+      "description": "Mantém a vida do Dragão sempre no máximo.",
+      "description_en": "Keeps the Dragon's health locked at maximum."
     },
     {
       "id": "edit_gold",
-      "name": "Ouro Infinito (999.999 Gold)",
+      "name": "Ouro Infinito (999.999)",
+      "name_en": "Edit Gold (999,999)",
       "hotkey": "Ctrl+NUMPAD 1",
       "type": "toggle",
       "enabled": false,
       "category": "Economia",
-      "description": "Define o Ouro para 999.999 ao abrir/atualizar recursos."
+      "category_en": "Economy",
+      "description": "Define o Ouro para 999.999 ao abrir/atualizar recursos.",
+      "description_en": "Sets Gold to 999,999 when viewing or updating resources."
     },
     {
       "id": "edit_rubies",
-      "name": "Rubis Infinitos (999 Rubies)",
+      "name": "Rubis Infinitos (999)",
+      "name_en": "Edit Rubies (999)",
       "hotkey": "Ctrl+NUMPAD 2",
       "type": "toggle",
       "enabled": false,
       "category": "Economia",
-      "description": "Define os Rubis para 999 ao abrir/atualizar recursos."
+      "category_en": "Economy",
+      "description": "Define os Rubis para 999 ao abrir/atualizar recursos.",
+      "description_en": "Sets Rubies to 999 when viewing or updating resources."
     },
     {
       "id": "edit_wraithstones",
       "name": "Wraithstones Infinitas (999)",
+      "name_en": "Edit Wraithstones (999)",
       "hotkey": "Ctrl+NUMPAD 3",
       "type": "toggle",
       "enabled": false,
       "category": "Economia",
-      "description": "Define as Wraithstones para 999 ao abrir/atualizar recursos."
+      "category_en": "Economy",
+      "description": "Define as Wraithstones para 999 ao abrir/atualizar recursos.",
+      "description_en": "Sets Wraithstones to 999 when viewing or updating resources."
     },
     {
       "id": "chain_spear_inf_dash",
-      "name": "Chain Spear: Dash Infinito",
+      "name": "Lança-Corrente: Dash Infinito",
+      "name_en": "Chain Spear: Infinite Dash",
       "hotkey": "Shift+F1",
       "type": "toggle",
       "enabled": false,
       "category": "DLC Revelations",
-      "description": "Mantém as cargas de Dash da Lança-Corrente sempre cheias."
+      "category_en": "Revelations DLC",
+      "description": "Mantém as cargas de Dash da Lança-Corrente sempre cheias.",
+      "description_en": "Keeps Chain Spear dash charges always full."
     },
     {
       "id": "chain_spear_inf_charge",
-      "name": "Chain Spear: Carga Infinita",
+      "name": "Lança-Corrente: Carga Infinita",
+      "name_en": "Chain Spear: Infinite Charge",
       "hotkey": "Shift+F2",
       "type": "toggle",
       "enabled": false,
       "category": "DLC Revelations",
-      "description": "Mantém a barra de carga da Lança-Corrente sempre em 999.0."
+      "category_en": "Revelations DLC",
+      "description": "Mantém a barra de carga da Lança-Corrente sempre em 999.0.",
+      "description_en": "Keeps the Chain Spear charge bar locked at 999.0."
     },
     {
       "id": "chain_spear_no_slash_cd",
-      "name": "Chain Spear: Sem Recarga de Golpe",
+      "name": "Lança-Corrente: Sem Recarga de Golpe",
+      "name_en": "Chain Spear: No Slash Cooldown",
       "hotkey": "Shift+F3",
       "type": "toggle",
       "enabled": false,
       "category": "DLC Revelations",
-      "description": "Remove o tempo de recarga entre golpes da Lança-Corrente."
+      "category_en": "Revelations DLC",
+      "description": "Remove o tempo de recarga entre golpes da Lança-Corrente.",
+      "description_en": "Removes the cooldown between Chain Spear slashes."
     },
     {
       "id": "edit_platinum",
-      "name": "Platina Infinita (999 Platinum)",
+      "name": "Platina Infinita (999)",
+      "name_en": "Edit Platinum (999)",
       "hotkey": "Shift+F4",
       "type": "toggle",
       "enabled": false,
       "category": "DLC Revelations",
-      "description": "Define a Platina para 999 ao abrir/atualizar recursos."
+      "category_en": "Revelations DLC",
+      "description": "Define a Platina para 999 ao abrir/atualizar recursos.",
+      "description_en": "Sets Platinum to 999 when viewing or updating resources."
     },
     {
       "id": "edit_leader_shards",
       "name": "Fragmentos de Líder Infinitos (999)",
+      "name_en": "Edit Leader Essence Shards (999)",
       "hotkey": "Shift+F5",
       "type": "toggle",
       "enabled": false,
       "category": "DLC Revelations",
-      "description": "Define os Fragmentos de Essência de Líder para 999 ao abrir/atualizar recursos."
+      "category_en": "Revelations DLC",
+      "description": "Define os Fragmentos de Essência de Líder para 999 ao abrir/atualizar recursos.",
+      "description_en": "Sets Leader Essence Shards to 999 when viewing or updating resources."
     }
   ],
   "ea_offer_id": null,
@@ -227,5 +293,5 @@
     "xbox"
   ],
   "metadata_version": 5,
-  "updated_at": "2026-12-25T19:05:00.000Z"
+  "updated_at": "2026-12-25T19:15:00.000Z"
 }
