@@ -78,10 +78,10 @@
   },
   {
     "id": "re4_remake",
-    "title": "Resident Evil 4 Remake",
+    "title": "Resident Evil 4",
     "config_url": "https://raw.githubusercontent.com/Neorosee/Neo-Trainers-Catalog/main/metadata/re4_remake.json",
-    "metadata_version": 4,
-    "updated_at": "2026-12-25T20:30:00.000Z"
+    "metadata_version": 5,
+    "updated_at": "2026-12-25T20:35:00.000Z"
   },
   {
     "id": "sand_land",
