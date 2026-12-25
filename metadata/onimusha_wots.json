@@ -19,7 +19,10 @@
       "type": "toggle",
       "enabled": false,
       "category": "Jogador",
-      "description": "Ignora e anula qualquer dano ou ataque inimigo recebido."
+      "description": "Ignora e anula qualquer dano ou ataque inimigo recebido.",
+      "name_en": "God Mode / Ignore Hits",
+      "category_en": "Player",
+      "description_en": "Ignores and nullifies any incoming enemy damage or attack."
     },
     {
       "id": "inf_consumables",
@@ -28,7 +31,10 @@
       "type": "toggle",
       "enabled": false,
       "category": "Itens",
-      "description": "Mantém 100 unidades dos consumíveis e itens ao interagir no inventário."
+      "description": "Mantém 100 unidades dos consumíveis e itens ao interagir no inventário.",
+      "name_en": "Infinite Consumables (100x)",
+      "category_en": "Items",
+      "description_en": "Keeps 100 units of consumables and items when interacting in inventory."
     },
     {
       "id": "set_item_on_hand",
@@ -41,7 +47,10 @@
       "min": 1,
       "max": 999,
       "category": "Itens",
-      "description": "Modifica a quantidade do item selecionado em mãos. Abra o menu/inventário e posicione o cursor sobre o item antes de clicar em APPLY."
+      "description": "Modifica a quantidade do item selecionado em mãos. Abra o menu/inventário e posicione o cursor sobre o item antes de clicar em APPLY.",
+      "name_en": "Edit Selected Item (On Hand)",
+      "category_en": "Items",
+      "description_en": "Edits the quantity of the selected on-hand item. Open menu and hover item before clicking APPLY."
     },
     {
       "id": "set_item_in_storage",
@@ -54,7 +63,10 @@
       "min": 1,
       "max": 9999,
       "category": "Itens",
-      "description": "Modifica a quantidade do item selecionado no armazenamento/baú. Abra o menu/inventário e posicione o cursor sobre o item antes de clicar em APPLY."
+      "description": "Modifica a quantidade do item selecionado no armazenamento/baú. Abra o menu/inventário e posicione o cursor sobre o item antes de clicar em APPLY.",
+      "name_en": "Edit Selected Item (In Storage)",
+      "category_en": "Items",
+      "description_en": "Edits the quantity of the selected storage item. Open menu and hover item before clicking APPLY."
     },
     {
       "id": "soul_multiplier",
@@ -69,7 +81,10 @@
       "max": 100,
       "step": 1,
       "category": "Almas",
-      "description": "Multiplica o ganho de almas vermelhas absorvidas pelo jogador (ex: 5x, 10x, 25x)."
+      "description": "Multiplica o ganho de almas vermelhas absorvidas pelo jogador (ex: 5x, 10x, 25x).",
+      "name_en": "Red Souls Multiplier",
+      "category_en": "Souls",
+      "description_en": "Multiplies Red Souls absorbed by the player (e.g., 5x, 10x, 25x)."
     },
     {
       "id": "set_red_souls",
@@ -82,7 +97,10 @@
       "min": 0,
       "max": 999999,
       "category": "Almas",
-      "description": "Define a quantidade exata de almas vermelhas. Digite o valor desejado e clique em APPLY ou pressione NUMPAD 6."
+      "description": "Define a quantidade exata de almas vermelhas. Digite o valor desejado e clique em APPLY ou pressione NUMPAD 6.",
+      "name_en": "Edit Red Souls",
+      "category_en": "Souls",
+      "description_en": "Sets exact Red Souls amount. Enter value and click APPLY or press NUMPAD 6."
     },
     {
       "id": "damage_multiplier",
@@ -97,7 +115,10 @@
       "max": 100,
       "step": 1,
       "category": "Combate",
-      "description": "Multiplica o dano causado pelos seus ataques aos inimigos (ex: 2x, 5x, 10x)."
+      "description": "Multiplica o dano causado pelos seus ataques aos inimigos (ex: 2x, 5x, 10x).",
+      "name_en": "Damage Multiplier",
+      "category_en": "Combat",
+      "description_en": "Multiplies damage dealt by your attacks to enemies (e.g., 2x, 5x, 10x)."
     },
     {
       "id": "defense_multiplier",
@@ -112,7 +133,10 @@
       "max": 100,
       "step": 1,
       "category": "Combate",
-      "description": "Reduz o dano recebido pelo jogador dividindo pelo fator escolhido (ex: 2x reduz o dano pela metade, 5x reduz 80%)."
+      "description": "Reduz o dano recebido pelo jogador dividindo pelo fator escolhido (ex: 2x reduz o dano pela metade, 5x reduz 80%).",
+      "name_en": "Defense Multiplier",
+      "category_en": "Combat",
+      "description_en": "Reduces incoming damage by dividing by the chosen factor (e.g., 2x halves damage)."
     }
   ],
   "ea_offer_id": null,
@@ -120,6 +144,6 @@
   "supported_platforms": [
     "steam"
   ],
-  "metadata_version": 5,
-  "updated_at": "2026-11-03T23:30:00.000Z"
+  "metadata_version": 6,
+  "updated_at": "2026-12-25T19:25:00.000Z"
 }
