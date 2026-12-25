@@ -3,7 +3,7 @@
   "title": "DOOM: The Dark Ages",
   "steam_appid": 3017860,
   "process_name": "DOOMTheDarkAges.exe",
-  "version": "1.0.0",
+  "version": "1.1.0",
   "cover_url": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/3017860/library_600x900_2x.jpg",
   "poster_url": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/3017860/library_600x900_2x.jpg",
   "banner_url": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/3017860/header.jpg",
@@ -12,70 +12,213 @@
   "sha256": "bypass",
   "pipe_name": "\\\\.\\pipe\\DOOMTheDarkAges_Trainer",
   "cheats": [
-     {
-      "id": "infinite_health",
-      "name": "Vida Infinita",
+    {
+      "id": "god_mode",
+      "name": "God Mode / Ignorar Golpes",
       "hotkey": "NUMPAD 1",
       "type": "toggle",
       "enabled": false,
       "category": "Jogador",
-      "description": ""
+      "description": "Impede que o Slayer receba qualquer golpe ou dano de inimigos."
     },
-    
-       {
-      "id": "infinite_armor",
-      "name": "Armadura Infinita",
+    {
+      "id": "infinite_health",
+      "name": "Vida Infinita (Infinite Health)",
       "hotkey": "NUMPAD 2",
       "type": "toggle",
       "enabled": false,
       "category": "Jogador",
-      "description": ""
+      "description": "Mantém a vida do Slayer sempre em 999.0."
     },
-    
-    
     {
-      "id": "infinite_shield",
-      "name": "Energia do Escudo Infinita",
+      "id": "infinite_armor",
+      "name": "Armadura Infinita (Infinite Armor)",
       "hotkey": "NUMPAD 3",
       "type": "toggle",
       "enabled": false,
       "category": "Jogador",
-      "description": ""
+      "description": "Mantém a armadura do Slayer sempre em 999.0."
     },
-   {
-      "id": "infinite_ammo",
-      "name": "Munição Infinita",
+    {
+      "id": "infinite_shield",
+      "name": "Energia do Escudo Infinita (Infinite Shield Energy)",
       "hotkey": "NUMPAD 4",
       "type": "toggle",
       "enabled": false,
-      "category": "Armas",
-      "description": ""
+      "category": "Defesa",
+      "description": "Mantém a energia do escudo sempre em 999.0."
     },
- 
     {
-      "id": "one_hit_kill",
-      "name": "Matar com Um Golpe",
+      "id": "infinite_melee",
+      "name": "Cargas Corpo a Corpo Infinitas (Infinite Melee Charges)",
       "hotkey": "NUMPAD 5",
       "type": "toggle",
       "enabled": false,
-      "category": "Inimigos",
-      "description": "Alguns inimigos têm escudo ou armadura, você precisará quebrar o escudo e a armadura deles antes de poder matá-los. Alguns inimigos especiais (por exemplo, o chefe do capítulo 1) não podem ser mortos rápido demais, caso contrário pode não ser possível acionar eventos para continuar. Se você encontrar esse problema, por favor, carregue o último checkpoint."
+      "category": "Combate",
+      "description": "Mantém as cargas de armas corpo a corpo sempre cheias."
     },
-	
-	
-	{
-      "id": "one_hit_break_shield",
-      "name": "Quebrar Escudo com um Golpe (One-Hit Break Shield)",
+    {
+      "id": "infinite_ammo",
+      "name": "Munição Infinita (100)",
       "hotkey": "NUMPAD 6",
       "type": "toggle",
       "enabled": false,
+      "category": "Armas",
+      "description": "Define e mantém a munição das armas em 100."
+    },
+    {
+      "id": "no_recoil",
+      "name": "Sem Recuo (No Recoil)",
+      "hotkey": "NUMPAD 7",
+      "type": "toggle",
+      "enabled": false,
+      "category": "Armas",
+      "description": "Remove o recuo das armas ao atirar."
+    },
+    {
+      "id": "movement_speed",
+      "name": "Velocidade de Movimento (Movement Speed)",
+      "hotkey": "NUMPAD 8",
+      "type": "slider",
+      "value": 1,
+      "min": 1,
+      "max": 5,
+      "step": 0.5,
+      "category": "Movimentação",
+      "description": "Multiplica a velocidade de movimento do personagem (1.0 = padrão)."
+    },
+    {
+      "id": "one_hit_break_shield",
+      "name": "Quebrar Escudo com Um Golpe (One Hit Break Shields)",
+      "hotkey": "NUMPAD 0",
+      "type": "toggle",
+      "enabled": false,
       "category": "Combate",
-      "description": ""
+      "description": "Destrói instantaneamente o escudo defensivo dos inimigos com um único golpe."
+    },
+    {
+      "id": "one_hit_kill",
+      "name": "Super Dano / Matar com Um Golpe (One Hit Kills)",
+      "hotkey": "DECIMAL",
+      "type": "toggle",
+      "enabled": false,
+      "category": "Combate",
+      "description": "Elimina qualquer inimigo comum instantaneamente com um único golpe."
+    },
+    {
+      "id": "damage_multiplier",
+      "name": "Multiplicador de Dano (Damage Multiplier)",
+      "hotkey": "ADD",
+      "type": "slider",
+      "value": 1,
+      "min": 1,
+      "max": 100,
+      "step": 1,
+      "category": "Combate",
+      "description": "Multiplica o dano causado aos inimigos (1 = padrão)."
+    },
+    {
+      "id": "defense_multiplier",
+      "name": "Multiplicador de Defesa (Defense Multiplier)",
+      "hotkey": "SUBTRACT",
+      "type": "slider",
+      "value": 1,
+      "min": 1,
+      "max": 100,
+      "step": 1,
+      "category": "Defesa",
+      "description": "Divide o dano recebido pelo Slayer (1 = padrão)."
+    },
+    {
+      "id": "mech_infinite_health",
+      "name": "Mech: Vida Infinita (Mech: Infinite Health)",
+      "hotkey": "Alt+NUMPAD 1",
+      "type": "toggle",
+      "enabled": false,
+      "category": "Veículos",
+      "description": "Mantém a vida do Mech Atlan sempre no máximo (9999.0)."
+    },
+    {
+      "id": "dragon_infinite_health",
+      "name": "Dragão: Vida Infinita (Dragon: Infinite Health)",
+      "hotkey": "Alt+NUMPAD 2",
+      "type": "toggle",
+      "enabled": false,
+      "category": "Veículos",
+      "description": "Mantém a vida do Dragão sempre no máximo."
+    },
+    {
+      "id": "edit_gold",
+      "name": "Ouro Infinito (999.999 Gold)",
+      "hotkey": "Ctrl+NUMPAD 1",
+      "type": "toggle",
+      "enabled": false,
+      "category": "Economia",
+      "description": "Define o Ouro para 999.999 ao abrir/atualizar recursos."
+    },
+    {
+      "id": "edit_rubies",
+      "name": "Rubis Infinitos (999 Rubies)",
+      "hotkey": "Ctrl+NUMPAD 2",
+      "type": "toggle",
+      "enabled": false,
+      "category": "Economia",
+      "description": "Define os Rubis para 999 ao abrir/atualizar recursos."
+    },
+    {
+      "id": "edit_wraithstones",
+      "name": "Wraithstones Infinitas (999)",
+      "hotkey": "Ctrl+NUMPAD 3",
+      "type": "toggle",
+      "enabled": false,
+      "category": "Economia",
+      "description": "Define as Wraithstones para 999 ao abrir/atualizar recursos."
+    },
+    {
+      "id": "chain_spear_inf_dash",
+      "name": "Chain Spear: Dash Infinito",
+      "hotkey": "Shift+F1",
+      "type": "toggle",
+      "enabled": false,
+      "category": "DLC Revelations",
+      "description": "Mantém as cargas de Dash da Lança-Corrente sempre cheias."
+    },
+    {
+      "id": "chain_spear_inf_charge",
+      "name": "Chain Spear: Carga Infinita",
+      "hotkey": "Shift+F2",
+      "type": "toggle",
+      "enabled": false,
+      "category": "DLC Revelations",
+      "description": "Mantém a barra de carga da Lança-Corrente sempre em 999.0."
+    },
+    {
+      "id": "chain_spear_no_slash_cd",
+      "name": "Chain Spear: Sem Recarga de Golpe",
+      "hotkey": "Shift+F3",
+      "type": "toggle",
+      "enabled": false,
+      "category": "DLC Revelations",
+      "description": "Remove o tempo de recarga entre golpes da Lança-Corrente."
+    },
+    {
+      "id": "edit_platinum",
+      "name": "Platina Infinita (999 Platinum)",
+      "hotkey": "Shift+F4",
+      "type": "toggle",
+      "enabled": false,
+      "category": "DLC Revelations",
+      "description": "Define a Platina para 999 ao abrir/atualizar recursos."
+    },
+    {
+      "id": "edit_leader_shards",
+      "name": "Fragmentos de Líder Infinitos (999)",
+      "hotkey": "Shift+F5",
+      "type": "toggle",
+      "enabled": false,
+      "category": "DLC Revelations",
+      "description": "Define os Fragmentos de Essência de Líder para 999 ao abrir/atualizar recursos."
     }
-	
-	
-	
-	
   ],
   "ea_offer_id": null,
   "epic_app_name": null,
@@ -83,6 +226,6 @@
     "steam",
     "xbox"
   ],
-  "metadata_version": 3,
-  "updated_at": "2026-11-18T23:50:00.000Z"
+  "metadata_version": 5,
+  "updated_at": "2026-12-25T19:05:00.000Z"
 }
