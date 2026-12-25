@@ -17,7 +17,10 @@
       "type": "toggle",
       "enabled": false,
       "category": "Armas",
-      "description": "Dispare continuamente sem precisar recarregar o pente da arma"
+      "description": "Dispare continuamente sem precisar recarregar o pente da arma",
+      "name_en": "No Reload",
+      "category_en": "Weapons",
+      "description_en": "Fire continuously without ever needing to reload."
     },
     {
       "id": "inf_ammo",
@@ -26,12 +29,17 @@
       "type": "toggle",
       "enabled": false,
       "category": "Armas",
-      "description": "Trava a quantidade de munição na reserva em 99 ao disparar"
+      "description": "Trava a quantidade de munição na reserva em 99 ao disparar",
+      "name_en": "Infinite Ammo (Reserve)",
+      "category_en": "Weapons",
+      "description_en": "Locks reserve ammo at 99 when firing."
     }
   ],
   "ea_offer_id": null,
   "epic_app_name": null,
   "supported_platforms": [
     "steam"
-  ]
+  ],
+  "metadata_version": 3,
+  "updated_at": "2026-12-25T19:25:00.000Z"
 }
