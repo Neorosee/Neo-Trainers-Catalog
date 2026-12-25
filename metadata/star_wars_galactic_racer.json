@@ -4,9 +4,9 @@
   "steam_appid": 4078430,
   "process_name": "SWGR-Win64-Shipping.exe",
   "version": "1.0.0",
-  "cover_url": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/4078430/3c44afd74567d593c23049525c1b0376ae80e287/capsule_616x353.jpg",
-  "poster_url": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/4078430/3c44afd74567d593c23049525c1b0376ae80e287/capsule_616x353.jpg",
-  "banner_url": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/4078430/97215eb609882139ce6a28419116be23fcf5ac86/header.jpg",
+  "cover_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4078430/97215eb609882139ce6a28419116be23fcf5ac86/header.jpg?t=1797866947",
+  "poster_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4078430/97215eb609882139ce6a28419116be23fcf5ac86/header.jpg?t=1797866947",
+  "banner_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4078430/29af2e2fc26886a89d87897cb9d966dbb6309638/page_bg_raw.jpg?t=1797866947",
   "dll_url": "https://api.github.com/repos/Neorosee/Neo-Trainers-DLLS/releases/tags/V1.0.0",
   "dll_asset_name": "STARWARSGalacticRacerMod.dll",
   "sha256": "bypass",
@@ -31,6 +31,6 @@
     "steam",
     "epic"
   ],
-  "metadata_version": 2,
-  "updated_at": "2026-12-25T19:25:00.000Z"
+  "metadata_version": 3,
+  "updated_at": "2026-12-25T20:30:00.000Z"
 }
