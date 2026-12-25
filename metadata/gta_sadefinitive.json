@@ -17,7 +17,10 @@
       "type": "toggle",
       "enabled": false,
       "category": "Jogador",
-      "description": "Torna o CJ completamente invencível bloqueando todo dano recebido (tiros, explosões, fogo e quedas), mantendo NPCs vulneráveis normalmente."
+      "description": "Torna o CJ completamente invencível bloqueando todo dano recebido (tiros, explosões, fogo e quedas), mantendo NPCs vulneráveis normalmente.",
+      "name_en": "God Mode (Invincible)",
+      "category_en": "Player",
+      "description_en": "Makes CJ completely invincible against all damage while keeping NPCs vulnerable."
     },
     {
       "id": "super_damage",
@@ -26,7 +29,10 @@
       "type": "toggle",
       "enabled": false,
       "category": "Jogador",
-      "description": "Elimina qualquer inimigo ou NPC com apenas 1 golpe ou tiro (a pé ou de veículo, força o dano causado pelo jogador para 2000.0)."
+      "description": "Elimina qualquer inimigo ou NPC com apenas 1 golpe ou tiro (a pé ou de veículo, força o dano causado pelo jogador para 2000.0).",
+      "name_en": "Super Damage (One Hit Kill)",
+      "category_en": "Player",
+      "description_en": "Eliminates any enemy or NPC in 1 hit or shot (on foot or in a vehicle)."
     },
     {
       "id": "damage_multiplier",
@@ -41,7 +47,10 @@
       "max": 20,
       "step": 1,
       "category": "Jogador",
-      "description": "Multiplica o dano causado pelo CJ (1 = padrão do jogo, 2 a 20 = dano multiplicado a pé ou de veículo)."
+      "description": "Multiplica o dano causado pelo CJ (1 = padrão do jogo, 2 a 20 = dano multiplicado a pé ou de veículo).",
+      "name_en": "Damage Multiplier",
+      "category_en": "Player",
+      "description_en": "Multiplies damage dealt by CJ (1 = default, 2–20x on foot or in vehicle)."
     },
     {
       "id": "inf_health",
@@ -50,7 +59,10 @@
       "type": "toggle",
       "enabled": false,
       "category": "Jogador",
-      "description": "Mantém a vida do CJ sempre no máximo (999.0) de forma independente."
+      "description": "Mantém a vida do CJ sempre no máximo (999.0) de forma independente.",
+      "name_en": "Infinite Health",
+      "category_en": "Player",
+      "description_en": "Keeps CJ's health locked at maximum (999.0)."
     },
     {
       "id": "inf_armor",
@@ -59,7 +71,10 @@
       "type": "toggle",
       "enabled": false,
       "category": "Jogador",
-      "description": "Mantém o colete do CJ sempre no máximo (999.0) de forma independente."
+      "description": "Mantém o colete do CJ sempre no máximo (999.0) de forma independente.",
+      "name_en": "Infinite Armor",
+      "category_en": "Player",
+      "description_en": "Keeps CJ's armor locked at maximum (999.0)."
     },
     {
       "id": "wanted_level",
@@ -74,7 +89,10 @@
       "max": 6,
       "step": 1,
       "category": "Mundo",
-      "description": "Defina de -1 a 6 (-1 = Modo Padrão do Jogo/IA Livre, 0 = Nunca Procurado, 1 a 6 = Travar Estrelas)."
+      "description": "Defina de -1 a 6 (-1 = Modo Padrão do Jogo/IA Livre, 0 = Nunca Procurado, 1 a 6 = Travar Estrelas).",
+      "name_en": "Wanted Level (Stars)",
+      "category_en": "World",
+      "description_en": "Set from -1 to 6 (-1 = Game Default, 0 = Never Wanted, 1–6 = Lock Stars)."
     }
   ],
   "ea_offer_id": null,
@@ -83,6 +101,6 @@
     "steam",
     "epic"
   ],
-  "metadata_version": 8,
-  "updated_at": "2026-12-08T22:53:00.000Z"
+  "metadata_version": 9,
+  "updated_at": "2026-12-25T19:25:00.000Z"
 }
