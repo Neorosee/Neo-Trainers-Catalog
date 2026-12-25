@@ -38,8 +38,8 @@
     "id": "control_resonant",
     "title": "Control Resonant",
     "config_url": "https://raw.githubusercontent.com/Neorosee/Neo-Trainers-Catalog/main/metadata/control_resonant.json",
-    "metadata_version": 4,
-    "updated_at": "2026-12-25T20:30:00.000Z"
+    "metadata_version": 5,
+    "updated_at": "2026-12-25T20:46:00.000Z"
   },
   {
     "id": "hero_legend",
@@ -127,10 +127,10 @@
   },
   {
     "id": "onimusha_wots",
-    "title": "Onimusha: Warlords",
+    "title": "Onimusha: Way of the Sword",
     "config_url": "https://raw.githubusercontent.com/Neorosee/Neo-Trainers-Catalog/main/metadata/onimusha_wots.json",
-    "metadata_version": 7,
-    "updated_at": "2026-12-25T20:30:00.000Z"
+    "metadata_version": 8,
+    "updated_at": "2026-12-25T20:48:00.000Z"
   },
   {
     "id": "grounded",
