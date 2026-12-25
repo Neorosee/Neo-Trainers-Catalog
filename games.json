@@ -3,15 +3,15 @@
     "id": "gta_vcdefinitive",
     "title": "Grand Theft Auto: Vice City Definitive Edition",
     "config_url": "https://raw.githubusercontent.com/Neorosee/Neo-Trainers-Catalog/main/metadata/gta_vcdefinitive.json",
-    "metadata_version": 18,
-    "updated_at": "2026-12-25T20:20:00.000Z"
+    "metadata_version": 19,
+    "updated_at": "2026-12-25T20:25:00.000Z"
   },
   {
     "id": "gta_sadefinitive",
     "title": "Grand Theft Auto: San Andreas Definitive Edition",
     "config_url": "https://raw.githubusercontent.com/Neorosee/Neo-Trainers-Catalog/main/metadata/gta_sadefinitive.json",
-    "metadata_version": 10,
-    "updated_at": "2026-12-25T20:20:00.000Z"
+    "metadata_version": 11,
+    "updated_at": "2026-12-25T20:25:00.000Z"
   },
   {
     "id": "dying_light_beast",
