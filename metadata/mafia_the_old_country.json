@@ -21,7 +21,8 @@
       "enabled": false,
       "category": "Jogador",
       "category_en": "Player",
-      "description": "Mantém a vida do jogador sempre no máximo."
+      "description": "Mantém a vida do jogador sempre no máximo.",
+      "description_en": "Keeps player health locked at maximum."
     },
     {
       "id": "inf_ammo",
@@ -32,7 +33,8 @@
       "enabled": false,
       "category": "Armas",
       "category_en": "Weapons",
-      "description": "Impede o consumo de munição."
+      "description": "Impede o consumo de munição.",
+      "description_en": "Prevents ammo consumption."
     },
     {
       "id": "no_reload",
@@ -43,7 +45,8 @@
       "enabled": false,
       "category": "Armas",
       "category_en": "Weapons",
-      "description": "Permite atirar continuamente sem recarregar."
+      "description": "Permite atirar continuamente sem recarregar.",
+      "description_en": "Allows firing continuously without reloading."
     },
     {
       "id": "inf_bandages",
@@ -54,7 +57,8 @@
       "enabled": false,
       "category": "Jogador",
       "category_en": "Player",
-      "description": "Mantém a quantidade de bandagens sempre em 9."
+      "description": "Mantém a quantidade de bandagens sempre em 9.",
+      "description_en": "Keeps bandage count locked at 9."
     },
     {
       "id": "inf_whetstones",
@@ -65,7 +69,8 @@
       "enabled": false,
       "category": "Armas",
       "category_en": "Weapons",
-      "description": "Mantém a quantidade de pedras de amolar sempre em 9."
+      "description": "Mantém a quantidade de pedras de amolar sempre em 9.",
+      "description_en": "Keeps whetstone count locked at 9."
     },
     {
       "id": "inf_knife",
@@ -76,7 +81,8 @@
       "enabled": false,
       "category": "Armas",
       "category_en": "Weapons",
-      "description": "Mantém a durabilidade da faca sempre no máximo."
+      "description": "Mantém a durabilidade da faca sempre no máximo.",
+      "description_en": "Keeps knife durability always at maximum."
     },
     {
       "id": "horse_spur",
@@ -87,7 +93,8 @@
       "enabled": false,
       "category": "Cavalo",
       "category_en": "Horse",
-      "description": "Recarrega instantaneamente o impulso do cavalo."
+      "description": "Recarrega instantaneamente o impulso do cavalo.",
+      "description_en": "Instantly refills horse stamina/spur."
     },
     {
       "id": "stealth_mode",
@@ -98,7 +105,8 @@
       "enabled": false,
       "category": "Jogador",
       "category_en": "Player",
-      "description": "Impede que inimigos detectem o jogador."
+      "description": "Impede que inimigos detectem o jogador.",
+      "description_en": "Prevents enemies from detecting the player."
     },
     {
       "id": "duel_super_dodge",
@@ -109,7 +117,8 @@
       "enabled": false,
       "category": "Duelo",
       "category_en": "Duel",
-      "description": "Facilita e amplia a janela de esquiva nos duelos."
+      "description": "Facilita e amplia a janela de esquiva nos duelos.",
+      "description_en": "Widens and simplifies the dodge window in duels."
     },
     {
       "id": "duel_one_hit_kill",
@@ -120,35 +129,38 @@
       "enabled": false,
       "category": "Duelo",
       "category_en": "Duel",
-      "description": "Aplica dano máximo para derrotar inimigos em duelos com 1 golpe."
+      "description": "Aplica dano máximo para derrotar inimigos em duelos com 1 golpe.",
+      "description_en": "Applies maximum damage to defeat duel opponents in 1 hit."
     },
     {
       "id": "duel_damage_multiplier",
       "name": "Duelo: Multiplicador de Dano",
       "name_en": "Duel: Damage Multiplier",
       "type": "slider",
-      "value": 1.0,
-      "defaultValue": 1.0,
-      "min": 1.0,
-      "max": 100.0,
+      "value": 1,
+      "defaultValue": 1,
+      "min": 1,
+      "max": 100,
       "step": 0.5,
       "category": "Duelo",
       "category_en": "Duel",
-      "description": "Multiplica o dano causado nos duelos."
+      "description": "Multiplica o dano causado nos duelos.",
+      "description_en": "Multiplies damage dealt in duels."
     },
     {
       "id": "defense_multiplier",
       "name": "Duelo: Multiplicador de Defesa",
       "name_en": "Duel: Defense Multiplier",
       "type": "slider",
-      "value": 1.0,
-      "defaultValue": 1.0,
-      "min": 1.0,
-      "max": 100.0,
+      "value": 1,
+      "defaultValue": 1,
+      "min": 1,
+      "max": 100,
       "step": 0.5,
       "category": "Duelo",
       "category_en": "Duel",
-      "description": "Reduz o dano recebido nos duelos dividindo pelo multiplicador."
+      "description": "Reduz o dano recebido nos duelos dividindo pelo multiplicador.",
+      "description_en": "Reduces incoming duel damage by dividing by the multiplier."
     },
     {
       "id": "edit_dinari",
@@ -165,7 +177,8 @@
       "step": 1000,
       "category": "Inventário",
       "category_en": "Inventory",
-      "description": "Define a quantidade de Dinari."
+      "description": "Define a quantidade de Dinari.",
+      "description_en": "Sets Dinari amount."
     },
     {
       "id": "edit_trinacria",
@@ -182,37 +195,40 @@
       "step": 10,
       "category": "Inventário",
       "category_en": "Inventory",
-      "description": "Define a quantidade de Trinacria."
+      "description": "Define a quantidade de Trinacria.",
+      "description_en": "Sets Trinacria amount."
     },
     {
       "id": "movement_speed",
       "name": "Velocidade de Movimento",
       "name_en": "Set Movement Speed",
       "type": "slider",
-      "value": 1.0,
-      "defaultValue": 1.0,
+      "value": 1,
+      "defaultValue": 1,
       "min": 0.5,
-      "max": 10.0,
+      "max": 10,
       "step": 0.1,
       "hotkeyUp": "Ctrl+NUMPAD 3",
       "category": "Jogador",
       "category_en": "Player",
-      "description": "Multiplica a velocidade de movimento do jogador (1.0 = padrão)."
+      "description": "Multiplica a velocidade de movimento do jogador (1.0 = padrão).",
+      "description_en": "Multiplies player movement speed (1.0 = default)."
     },
     {
       "id": "game_speed",
       "name": "Velocidade do Jogo",
       "name_en": "Set Game Speed",
       "type": "slider",
-      "value": 1.0,
-      "defaultValue": 1.0,
+      "value": 1,
+      "defaultValue": 1,
       "min": 0.1,
-      "max": 10.0,
+      "max": 10,
       "step": 0.1,
       "hotkeyUp": "Ctrl+NUMPAD 4",
       "category": "Mundo",
       "category_en": "World",
-      "description": "Altera a velocidade global do jogo (1.0 = padrão)."
+      "description": "Altera a velocidade global do jogo (1.0 = padrão).",
+      "description_en": "Adjusts global game speed (1.0 = default)."
     },
     {
       "id": "save_location",
@@ -222,7 +238,8 @@
       "type": "action",
       "category": "Teleporte",
       "category_en": "Teleport",
-      "description": "Salva as coordenadas atuais do jogador."
+      "description": "Salva as coordenadas atuais do jogador.",
+      "description_en": "Saves the player's current coordinates."
     },
     {
       "id": "teleport",
@@ -232,7 +249,8 @@
       "type": "action",
       "category": "Teleporte",
       "category_en": "Teleport",
-      "description": "Teleporta o jogador para a posição salva."
+      "description": "Teleporta o jogador para a posição salva.",
+      "description_en": "Teleports the player to the saved position."
     },
     {
       "id": "undo_teleport",
@@ -242,7 +260,8 @@
       "type": "action",
       "category": "Teleporte",
       "category_en": "Teleport",
-      "description": "Retorna o jogador para a posição anterior ao teleporte."
+      "description": "Retorna o jogador para a posição anterior ao teleporte.",
+      "description_en": "Returns the player to the previous position before teleporting."
     }
   ],
   "ea_offer_id": null,
@@ -251,6 +270,6 @@
     "steam",
     "epic"
   ],
-  "metadata_version": 1,
-  "updated_at": "2026-12-25T11:06:00.000Z"
+  "metadata_version": 2,
+  "updated_at": "2026-12-25T19:25:00.000Z"
 }
