@@ -19,10 +19,10 @@
       "type": "action",
       "actionText": "Salvar",
       "category": "Teletransporte",
-      "description": "Grava as coordenadas atuais do jogador (X, Y, Z) na memória com confirmação sonora.",
+      "description": "",
       "name_en": "Save Current Location",
       "category_en": "Teleport",
-      "description_en": "Saves the player's current (X, Y, Z) coordinates in memory."
+      "description_en": ""
     },
     {
       "id": "teleport",
@@ -31,10 +31,10 @@
       "type": "action",
       "actionText": "Teleportar",
       "category": "Teletransporte",
-      "description": "Teleporta o jogador instantaneamente de volta para o ponto salvo com +2.0m de margem vertical de segurança.",
+      "description": "",
       "name_en": "Teleport to Saved Location",
       "category_en": "Teleport",
-      "description_en": "Instantly teleports the player back to the saved point with +2.0m vertical safety margin."
+      "description_en": ""
     }
   ],
   "ea_offer_id": null,
@@ -43,6 +43,6 @@
     "steam",
     "ubisoft"
   ],
-  "metadata_version": 4,
-  "updated_at": "2026-12-25T20:30:00.000Z"
+  "metadata_version": 5,
+  "updated_at": "2026-12-26T11:48:13.649Z"
 }
