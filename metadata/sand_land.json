@@ -19,10 +19,10 @@
       "type": "toggle",
       "enabled": false,
       "category": "Jogador",
-      "description": "Belzebu e o tanque/veículo ficam imunes a todo tipo de dano",
+      "description": "",
       "name_en": "Infinite Health (God Mode)",
       "category_en": "Player",
-      "description_en": "Beelzebub and the tank/vehicle become immune to all damage."
+      "description_en": ""
     },
     {
       "id": "inf_stamina",
@@ -31,10 +31,10 @@
       "type": "toggle",
       "enabled": false,
       "category": "Jogador",
-      "description": "Permite correr, esquivar e golpear sem gastar estamina",
+      "description": "",
       "name_en": "Infinite Stamina",
       "category_en": "Player",
-      "description_en": "Allows sprinting, dodging, and attacking without stamina drain."
+      "description_en": ""
     },
     {
       "id": "inf_water",
@@ -43,10 +43,10 @@
       "type": "toggle",
       "enabled": false,
       "category": "Sobrevivência",
-      "description": "Suprimento de água potável no deserto nunca se esgota",
+      "description": "",
       "name_en": "Infinite Water",
       "category_en": "Survival",
-      "description_en": "Desert drinking water supply never runs out."
+      "description_en": ""
     },
     {
       "id": "one_hit_kill",
@@ -55,10 +55,10 @@
       "type": "toggle",
       "enabled": false,
       "category": "Combate",
-      "description": "Elimina qualquer inimigo ou máquina adversária instantaneamente",
+      "description": "",
       "name_en": "One Hit Kill",
       "category_en": "Combat",
-      "description_en": "Eliminates any enemy or machine instantly."
+      "description_en": ""
     },
     {
       "id": "inf_vehicle_ammo",
@@ -67,10 +67,10 @@
       "type": "toggle",
       "enabled": false,
       "category": "Veículos",
-      "description": "Dispare canhões, mísseis e metralhadoras veiculares sem limites de munição",
+      "description": "",
       "name_en": "Infinite Vehicle Ammo",
       "category_en": "Vehicles",
-      "description_en": "Fire vehicle cannons, missiles, and machine guns with unlimited ammo."
+      "description_en": ""
     },
     {
       "id": "inf_money",
@@ -79,10 +79,10 @@
       "type": "action",
       "actionText": "Definir Máximo",
       "category": "Economia",
-      "description": "Define o dinheiro para o valor máximo permitido nas lojas",
+      "description": "",
       "name_en": "Max Money / Zeni",
       "category_en": "Economy",
-      "description_en": "Sets money to the maximum allowed in shops."
+      "description_en": ""
     }
   ],
   "ea_offer_id": null,
@@ -90,6 +90,6 @@
   "supported_platforms": [
     "steam"
   ],
-  "metadata_version": 4,
-  "updated_at": "2026-12-25T20:30:00.000Z"
+  "metadata_version": 5,
+  "updated_at": "2026-12-26T11:48:13.649Z"
 }
