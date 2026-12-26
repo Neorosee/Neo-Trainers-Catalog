@@ -73,6 +73,18 @@
       "description_en": "Allows infinite air dashes without touching the ground."
     },
     {
+      "id": "inf_power",
+      "name": "Poder Infinito",
+      "name_en": "Infinite Power",
+      "hotkey": "NUMPAD 6",
+      "type": "toggle",
+      "enabled": false,
+      "category": "Jogador",
+      "category_en": "Player",
+      "description": "Mantém a barra de poder sempre no máximo.",
+      "description_en": "Keeps the power bar always at maximum."
+    },
+    {
       "id": "inf_stun_duration",
       "name": "Duração de Atordoamento Infinita",
       "name_en": "Infinite Stun Duration",
@@ -163,6 +175,6 @@
     "steam",
     "epic"
   ],
-  "metadata_version": 6,
-  "updated_at": "2026-12-26T00:40:00.000Z"
+  "metadata_version": 7,
+  "updated_at": "2026-12-26T07:52:00.000Z"
 }
