@@ -19,10 +19,10 @@
       "type": "toggle",
       "enabled": false,
       "category": "Jogador",
-      "description": "Mantém a vida sempre em 9999.0 durante as verificações de dano e combate.",
+      "description": "",
       "name_en": "Infinite Health",
       "category_en": "Player",
-      "description_en": "Keeps health locked at 9999.0 during combat checks."
+      "description_en": ""
     },
     {
       "id": "god_mode",
@@ -31,10 +31,10 @@
       "type": "toggle",
       "enabled": false,
       "category": "Jogador",
-      "description": "Ignora golpes e dano recebido (ativa o bypass de dano/morte).",
+      "description": "",
       "name_en": "God Mode / Ignore Hits",
       "category_en": "Player",
-      "description_en": "Ignores hits and incoming damage."
+      "description_en": ""
     },
     {
       "id": "no_recoil",
@@ -43,10 +43,10 @@
       "type": "toggle",
       "enabled": false,
       "category": "Armas",
-      "description": "Elimina o recuo das armas ao disparar, mantendo a mira totalmente estável.",
+      "description": "",
       "name_en": "No Recoil",
       "category_en": "Weapons",
-      "description_en": "Eliminates weapon recoil when firing, keeping aim steady."
+      "description_en": ""
     },
     {
       "id": "super_accuracy",
@@ -55,10 +55,10 @@
       "type": "toggle",
       "enabled": false,
       "category": "Armas",
-      "description": "Zera a dispersão dos disparos para máxima precisão ao atirar.",
+      "description": "",
       "name_en": "Super Accuracy",
       "category_en": "Weapons",
-      "description_en": "Zeroes bullet spread for maximum shooting accuracy."
+      "description_en": ""
     },
     {
       "id": "no_sway",
@@ -67,10 +67,10 @@
       "type": "toggle",
       "enabled": false,
       "category": "Armas",
-      "description": "Remove o balanço/oscilação da câmera e da mira ao apontar a arma.",
+      "description": "",
       "name_en": "No Aim Sway",
       "category_en": "Weapons",
-      "description_en": "Removes camera and aim sway while aiming."
+      "description_en": ""
     },
     {
       "id": "rapid_fire",
@@ -79,10 +79,10 @@
       "type": "toggle",
       "enabled": false,
       "category": "Armas",
-      "description": "Zera o tempo de recarga entre disparos para atirar com cadência máxima.",
+      "description": "",
       "name_en": "Rapid Fire",
       "category_en": "Weapons",
-      "description_en": "Removes firing delay for maximum fire rate."
+      "description_en": ""
     },
     {
       "id": "instant_charge",
@@ -91,10 +91,10 @@
       "type": "toggle",
       "enabled": false,
       "category": "Armas",
-      "description": "Reduz drasticamente o tempo de carregamento dos tiros carregados (0.01x).",
+      "description": "",
       "name_en": "Instant Charged Shot",
       "category_en": "Weapons",
-      "description_en": "Drastically reduces charge time for charged shots (0.01x)."
+      "description_en": ""
     },
     {
       "id": "no_crafting",
@@ -103,10 +103,10 @@
       "type": "toggle",
       "enabled": false,
       "category": "Inventário",
-      "description": "Zera a quantidade exigida de recursos na criação de itens.",
+      "description": "",
       "name_en": "Free Crafting (No Requirements)",
       "category_en": "Inventory",
-      "description_en": "Zeroes resource requirements for crafting items."
+      "description_en": ""
     },
     {
       "id": "upgrade_no_core",
@@ -115,10 +115,10 @@
       "type": "toggle",
       "enabled": false,
       "category": "Melhorias",
-      "description": "Permite realizar melhorias mesmo sem núcleos exigidos (zera o requisito de Core).",
+      "description": "",
       "name_en": "Upgrade Without Core",
       "category_en": "Upgrades",
-      "description_en": "Allows upgrading without required Cores."
+      "description_en": ""
     },
     {
       "id": "edit_energy",
@@ -132,10 +132,10 @@
       "max": 9999999,
       "step": 1,
       "category": "Inventário",
-      "description": "Define a quantidade exata de Energia (Energy) no inventário. Digite o valor desejado e clique em APPLY ou pressione Ctrl+NUMPAD 1.",
+      "description": "",
       "name_en": "Edit Energy",
       "category_en": "Inventory",
-      "description_en": "Sets the exact Energy amount in inventory. Enter value and click APPLY or press Ctrl+NUMPAD 1."
+      "description_en": ""
     },
     {
       "id": "defense_multiplier",
@@ -149,10 +149,10 @@
       "hotkeyUp": "Shift+F1",
       "hotkeyDown": "Ctrl+F1",
       "category": "Jogador",
-      "description": "Divide o dano recebido pelo fator escolhido (1.0 mantém o padrão; acima de 1.0 aumenta a defesa).",
+      "description": "",
       "name_en": "Defense Multiplier",
       "category_en": "Player",
-      "description_en": "Divides incoming damage by the chosen factor (1.0 = default)."
+      "description_en": ""
     },
     {
       "id": "change_fov",
@@ -166,10 +166,10 @@
       "hotkeyUp": "Shift+F2",
       "hotkeyDown": "Ctrl+F2",
       "category": "Câmera",
-      "description": "Define o campo de visão (FOV) da câmera. Use 0 para manter o padrão do jogo ou ajuste entre 1 e 140 (ex.: 100).",
+      "description": "",
       "name_en": "Change FOV",
       "category_en": "Camera",
-      "description_en": "Sets camera FOV (0 = game default, or 1–140)."
+      "description_en": ""
     },
     {
       "id": "damage_multiplier",
@@ -183,10 +183,10 @@
       "hotkeyUp": "Shift+F3",
       "hotkeyDown": "Ctrl+F3",
       "category": "Combate",
-      "description": "Multiplica o dano causado aos inimigos pelo fator configurado (1.0 = padrão até 100.0x).",
+      "description": "",
       "name_en": "Damage Multiplier",
       "category_en": "Combat",
-      "description_en": "Multiplies damage dealt to enemies (1.0x up to 100.0x)."
+      "description_en": ""
     }
   ],
   "ea_offer_id": null,
@@ -195,6 +195,6 @@
     "steam",
     "epic"
   ],
-  "metadata_version": 4,
-  "updated_at": "2026-12-25T20:30:00.000Z"
+  "metadata_version": 5,
+  "updated_at": "2026-12-26T11:48:13.649Z"
 }
