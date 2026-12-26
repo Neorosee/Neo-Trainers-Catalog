@@ -16,10 +16,10 @@
       "hotkey": "CTRL+1",
       "enabled": false,
       "category": "Combate",
-      "description": "Mantém o HP no valor máximo (0x0158)",
+      "description": "",
       "name_en": "Infinite HP / Health",
       "category_en": "Combat",
-      "description_en": "Keeps HP at maximum value."
+      "description_en": ""
     },
     {
       "id": "inf_mp",
@@ -27,10 +27,10 @@
       "hotkey": "CTRL+2",
       "enabled": false,
       "category": "Combate",
-      "description": "Energia infinita para habilidades",
+      "description": "",
       "name_en": "Infinite MP / Energy",
       "category_en": "Combat",
-      "description_en": "Infinite energy for abilities."
+      "description_en": ""
     },
     {
       "id": "god_mode",
@@ -38,10 +38,10 @@
       "hotkey": "CTRL+3",
       "enabled": false,
       "category": "Combate",
-      "description": "Trava contador de invulnerabilidade",
+      "description": "",
       "name_en": "God Mode (Invulnerable)",
       "category_en": "Combat",
-      "description_en": "Locks invulnerability timer."
+      "description_en": ""
     },
     {
       "id": "super_speed",
@@ -49,10 +49,10 @@
       "hotkey": "CTRL+4",
       "enabled": false,
       "category": "Movimentação",
-      "description": "Modificador de velocidade do herói",
+      "description": "",
       "name_en": "Super Speed (2x)",
       "category_en": "Movement",
-      "description_en": "Hero movement speed modifier."
+      "description_en": ""
     },
     {
       "id": "one_hit_kill",
@@ -60,10 +60,10 @@
       "hotkey": "CTRL+5",
       "enabled": false,
       "category": "Combate",
-      "description": "Multiplicador de dano 999x",
+      "description": "",
       "name_en": "One Hit Kill",
       "category_en": "Combat",
-      "description_en": "999x damage multiplier."
+      "description_en": ""
     },
     {
       "id": "gold_multiplier",
@@ -71,10 +71,10 @@
       "hotkey": "CTRL+6",
       "enabled": false,
       "category": "Economia",
-      "description": "Altera o endereço de ouro no save",
+      "description": "",
       "name_en": "Gold Multiplier",
       "category_en": "Economy",
-      "description_en": "Edits gold amount in save data."
+      "description_en": ""
     }
   ],
   "ea_offer_id": null,
@@ -82,8 +82,8 @@
   "supported_platforms": [
     "steam"
   ],
-  "metadata_version": 5,
-  "updated_at": "2026-12-25T20:30:00.000Z",
+  "metadata_version": 6,
+  "updated_at": "2026-12-26T11:48:13.649Z",
   "poster_url": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/389170/library_600x900_2x.jpg",
   "banner_url": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/389170/library_hero_2x.jpg"
 }
