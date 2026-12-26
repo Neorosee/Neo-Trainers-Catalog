@@ -19,10 +19,10 @@
       "type": "toggle",
       "enabled": false,
       "category": "Jogador",
-      "description": "Torna a Kay completamente invencível contra qualquer dano recebido.",
+      "description": "",
       "name_en": "God Mode",
       "category_en": "Player",
-      "description_en": "Makes Kay completely invincible against any incoming damage."
+      "description_en": ""
     },
     {
       "id": "inf_health",
@@ -31,10 +31,10 @@
       "type": "toggle",
       "enabled": false,
       "category": "Jogador",
-      "description": "Mantém a vida da personagem sempre no máximo (999999.0).",
+      "description": "",
       "name_en": "Infinite Health",
       "category_en": "Player",
-      "description_en": "Keeps character health locked at maximum (999999.0)."
+      "description_en": ""
     },
     {
       "id": "inf_bacta",
@@ -43,10 +43,10 @@
       "type": "toggle",
       "enabled": false,
       "category": "Jogador",
-      "description": "Impede o consumo de Bacta Vials ao se curar.",
+      "description": "",
       "name_en": "Infinite Bacta Vials",
       "category_en": "Player",
-      "description_en": "Prevents Bacta Vials from being consumed when healing."
+      "description_en": ""
     },
     {
       "id": "inf_grenades",
@@ -55,10 +55,10 @@
       "type": "toggle",
       "enabled": false,
       "category": "Armas",
-      "description": "Impede o consumo de granadas e granadas de fumaça ao arremessar.",
+      "description": "",
       "name_en": "Infinite Grenades",
       "category_en": "Weapons",
-      "description_en": "Prevents grenades and smoke bombs from being consumed."
+      "description_en": ""
     },
     {
       "id": "inf_adrenaline",
@@ -67,10 +67,10 @@
       "type": "toggle",
       "enabled": false,
       "category": "Armas",
-      "description": "Mantém a barra de Adrenalina sempre cheia (100%).",
+      "description": "",
       "name_en": "Infinite Adrenaline",
       "category_en": "Weapons",
-      "description_en": "Keeps the Adrenaline gauge always full (100%)."
+      "description_en": ""
     },
     {
       "id": "no_overheat",
@@ -79,10 +79,10 @@
       "type": "toggle",
       "enabled": false,
       "category": "Armas",
-      "description": "Impede que o blaster superaqueça durante disparos contínuos.",
+      "description": "",
       "name_en": "No Weapon Overheat",
       "category_en": "Weapons",
-      "description_en": "Prevents the blaster from overheating during continuous fire."
+      "description_en": ""
     },
     {
       "id": "stun_instant_cd",
@@ -91,10 +91,10 @@
       "type": "toggle",
       "enabled": false,
       "category": "Armas",
-      "description": "Zera o tempo de recarga do tiro de atordoamento (Stun Shot).",
+      "description": "",
       "name_en": "Instant Stun Shot Cooldown",
       "category_en": "Weapons",
-      "description_en": "Resets Stun Shot cooldown to zero."
+      "description_en": ""
     },
     {
       "id": "stealth_mode",
@@ -103,10 +103,10 @@
       "type": "toggle",
       "enabled": false,
       "category": "Jogador",
-      "description": "Impede que os inimigos detectem a personagem.",
+      "description": "",
       "name_en": "Stealth Mode",
       "category_en": "Player",
-      "description_en": "Prevents enemies from detecting the character."
+      "description_en": ""
     },
     {
       "id": "one_hit_kill",
@@ -115,10 +115,10 @@
       "type": "toggle",
       "enabled": false,
       "category": "Combate",
-      "description": "Elimina qualquer inimigo (a pé, speeder ou nave) com um único golpe ou tiro.",
+      "description": "",
       "name_en": "Super Damage / One Hit Kill",
       "category_en": "Combat",
-      "description_en": "Eliminates any enemy (on foot, speeder, or ship) in a single hit."
+      "description_en": ""
     },
     {
       "id": "damage_multiplier",
@@ -132,10 +132,10 @@
       "max": 100,
       "step": 0.5,
       "category": "Combate",
-      "description": "Multiplica o dano causado aos inimigos pelo fator escolhido (1 = padrão).",
+      "description": "",
       "name_en": "Damage Multiplier",
       "category_en": "Combat",
-      "description_en": "Multiplies damage dealt to enemies by the chosen factor (1 = default)."
+      "description_en": ""
     },
     {
       "id": "defense_multiplier",
@@ -149,10 +149,10 @@
       "max": 100,
       "step": 0.5,
       "category": "Combate",
-      "description": "Divide o dano recebido pelo jogador, speeder e nave pelo fator escolhido (1 = padrão).",
+      "description": "",
       "name_en": "Defense Multiplier",
       "category_en": "Combat",
-      "description_en": "Divides damage taken by player, speeder, and ship by the chosen factor (1 = default)."
+      "description_en": ""
     },
     {
       "id": "speeder_inf_health",
@@ -161,10 +161,10 @@
       "type": "toggle",
       "enabled": false,
       "category": "Veículos",
-      "description": "Mantém a integridade/vida do Speeder sempre no máximo.",
+      "description": "",
       "name_en": "Infinite Speeder Health",
       "category_en": "Vehicles",
-      "description_en": "Keeps Speeder integrity/health always at maximum."
+      "description_en": ""
     },
     {
       "id": "ship_inf_health",
@@ -173,10 +173,10 @@
       "type": "toggle",
       "enabled": false,
       "category": "Veículos",
-      "description": "Mantém o casco da Trailblazer sempre no máximo.",
+      "description": "",
       "name_en": "Infinite Spaceship Health",
       "category_en": "Vehicles",
-      "description_en": "Keeps the Trailblazer's hull always at maximum."
+      "description_en": ""
     },
     {
       "id": "ship_inf_shield",
@@ -185,10 +185,10 @@
       "type": "toggle",
       "enabled": false,
       "category": "Veículos",
-      "description": "Mantém os escudos da Trailblazer sempre carregados.",
+      "description": "",
       "name_en": "Infinite Spaceship Shield",
       "category_en": "Vehicles",
-      "description_en": "Keeps the Trailblazer's shields always charged."
+      "description_en": ""
     },
     {
       "id": "empty_ai_shield",
@@ -197,10 +197,10 @@
       "type": "toggle",
       "enabled": false,
       "category": "Veículos",
-      "description": "Remove o escudo das naves inimigas no combate espacial.",
+      "description": "",
       "name_en": "Empty Enemy Spaceship Shield",
       "category_en": "Vehicles",
-      "description_en": "Removes shields from enemy ships in space combat."
+      "description_en": ""
     },
     {
       "id": "move_speed",
@@ -214,10 +214,10 @@
       "max": 10,
       "step": 0.5,
       "category": "Movimentação",
-      "description": "Ajusta o multiplicador de velocidade da personagem (1 = padrão).",
+      "description": "",
       "name_en": "Movement Speed",
       "category_en": "Movement",
-      "description_en": "Adjusts character movement speed multiplier (1 = default)."
+      "description_en": ""
     },
     {
       "id": "jump_height",
@@ -231,10 +231,10 @@
       "max": 10,
       "step": 0.5,
       "category": "Movimentação",
-      "description": "Ajusta o multiplicador de altura do pulo da personagem (1 = padrão).",
+      "description": "",
       "name_en": "Jump Height",
       "category_en": "Movement",
-      "description_en": "Adjusts character jump height multiplier (1 = default)."
+      "description_en": ""
     },
     {
       "id": "save_location",
@@ -245,10 +245,10 @@
       "actionText": "APPLY",
       "enabled": false,
       "category": "Teleporte",
-      "description": "Salva as coordenadas atuais da personagem para teleporte.",
+      "description": "",
       "name_en": "Save Location",
       "category_en": "Teleport",
-      "description_en": "Saves current character coordinates for teleporting."
+      "description_en": ""
     },
     {
       "id": "teleport_saved",
@@ -259,10 +259,10 @@
       "actionText": "APPLY",
       "enabled": false,
       "category": "Teleporte",
-      "description": "Teleporta a personagem para a última localização salva.",
+      "description": "",
       "name_en": "Teleport to Saved Location",
       "category_en": "Teleport",
-      "description_en": "Teleports the character to the last saved location."
+      "description_en": ""
     },
     {
       "id": "undo_teleport",
@@ -273,10 +273,10 @@
       "actionText": "APPLY",
       "enabled": false,
       "category": "Teleporte",
-      "description": "Retorna para a posição onde você estava antes do último teleporte.",
+      "description": "",
       "name_en": "Undo Teleport",
       "category_en": "Teleport",
-      "description_en": "Returns to the position you were at before the last teleport."
+      "description_en": ""
     },
     {
       "id": "edit_money",
@@ -290,10 +290,10 @@
       "max": 999999999,
       "step": 1,
       "category": "Economia",
-      "description": "Define a quantidade de Créditos desejada. Digite o valor e clique em APPLY.",
+      "description": "",
       "name_en": "Set Credits",
       "category_en": "Economy",
-      "description_en": "Sets desired Credits amount. Enter value and click APPLY."
+      "description_en": ""
     },
     {
       "id": "edit_selected_item",
@@ -307,10 +307,10 @@
       "max": 99999,
       "step": 1,
       "category": "Inventário",
-      "description": "Passe o mouse sobre um item no inventário, digite a quantidade desejada e clique em APPLY.",
+      "description": "",
       "name_en": "Edit Selected Item Amount",
       "category_en": "Inventory",
-      "description_en": "Hover over an inventory item, enter desired amount, and click APPLY."
+      "description_en": ""
     },
     {
       "id": "max_faction_rep",
@@ -319,10 +319,10 @@
       "type": "toggle",
       "enabled": false,
       "category": "Facções",
-      "description": "Define o ganho de reputação para o máximo (99999) ao receber reputação.",
+      "description": "",
       "name_en": "Max Faction Reputation",
       "category_en": "Factions",
-      "description_en": "Sets reputation gain to maximum (99999) when earning reputation."
+      "description_en": ""
     },
     {
       "id": "faction_rep_mult",
@@ -336,10 +336,10 @@
       "max": 50,
       "step": 0.5,
       "category": "Facções",
-      "description": "Multiplica a reputação ganha com as facções pelo fator escolhido (1 = padrão).",
+      "description": "",
       "name_en": "Reputation Multiplier",
       "category_en": "Factions",
-      "description_en": "Multiplies faction reputation earned by the chosen factor (1 = default)."
+      "description_en": ""
     },
     {
       "id": "rep_pyke",
@@ -353,10 +353,10 @@
       "max": 5,
       "step": 1,
       "category": "Facções",
-      "description": "Define o nível de reputação com o Pyke Syndicate (1 a 5, 0 = desativado).",
+      "description": "",
       "name_en": "Edit Reputation: Pyke Syndicate (0=Off | 1..5)",
       "category_en": "Factions",
-      "description_en": "Sets reputation rank with Pyke Syndicate (1 to 5, 0 = disabled)."
+      "description_en": ""
     },
     {
       "id": "rep_crimson",
@@ -370,10 +370,10 @@
       "max": 5,
       "step": 1,
       "category": "Facções",
-      "description": "Define o nível de reputação com o Crimson Dawn (1 a 5, 0 = desativado).",
+      "description": "",
       "name_en": "Edit Reputation: Crimson Dawn (0=Off | 1..5)",
       "category_en": "Factions",
-      "description_en": "Sets reputation rank with Crimson Dawn (1 to 5, 0 = disabled)."
+      "description_en": ""
     },
     {
       "id": "rep_hutt",
@@ -387,10 +387,10 @@
       "max": 5,
       "step": 1,
       "category": "Facções",
-      "description": "Define o nível de reputação com o Hutt Cartel (1 a 5, 0 = desativado).",
+      "description": "",
       "name_en": "Edit Reputation: Hutt Cartel (0=Off | 1..5)",
       "category_en": "Factions",
-      "description_en": "Sets reputation rank with Hutt Cartel (1 to 5, 0 = disabled)."
+      "description_en": ""
     }
   ],
   "ea_offer_id": null,
@@ -399,6 +399,6 @@
     "steam",
     "epic"
   ],
-  "metadata_version": 9,
-  "updated_at": "2026-12-25T20:30:00.000Z"
+  "metadata_version": 10,
+  "updated_at": "2026-12-26T11:48:13.649Z"
 }
