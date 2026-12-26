@@ -21,7 +21,8 @@
       "enabled": false,
       "category": "Jogador",
       "category_en": "Player",
-      "description": ""
+      "description": "",
+      "description_en": ""
     },
     {
       "id": "inf_stamina",
@@ -32,7 +33,8 @@
       "enabled": false,
       "category": "Jogador",
       "category_en": "Player",
-      "description": ""
+      "description": "",
+      "description_en": ""
     },
     {
       "id": "inf_immunity",
@@ -43,7 +45,8 @@
       "enabled": false,
       "category": "Jogador",
       "category_en": "Player",
-      "description": ""
+      "description": "",
+      "description_en": ""
     },
     {
       "id": "inf_weapon_dur",
@@ -54,7 +57,8 @@
       "enabled": false,
       "category": "Armas",
       "category_en": "Weapons",
-      "description": ""
+      "description": "",
+      "description_en": ""
     },
     {
       "id": "inf_craft_mat",
@@ -65,7 +69,8 @@
       "enabled": false,
       "category": "Inventário",
       "category_en": "Inventory",
-      "description": ""
+      "description": "",
+      "description_en": ""
     },
     {
       "id": "ignore_craft_req",
@@ -76,7 +81,8 @@
       "enabled": false,
       "category": "Inventário",
       "category_en": "Inventory",
-      "description": ""
+      "description": "",
+      "description_en": ""
     },
     {
       "id": "ignore_upgrade_req",
@@ -87,7 +93,8 @@
       "enabled": false,
       "category": "Inventário",
       "category_en": "Inventory",
-      "description": ""
+      "description": "",
+      "description_en": ""
     },
     {
       "id": "super_stamina_dmg",
@@ -98,7 +105,8 @@
       "enabled": false,
       "category": "Combate",
       "category_en": "Combat",
-      "description": ""
+      "description": "",
+      "description_en": ""
     },
     {
       "id": "one_hit_kill",
@@ -109,7 +117,8 @@
       "enabled": false,
       "category": "Combate",
       "category_en": "Combat",
-      "description": ""
+      "description": "",
+      "description_en": ""
     },
     {
       "id": "damage_multiplier",
@@ -125,7 +134,8 @@
       "step": 0.5,
       "category": "Combate",
       "category_en": "Combat",
-      "description": ""
+      "description": "",
+      "description_en": ""
     },
     {
       "id": "defense_multiplier",
@@ -141,7 +151,8 @@
       "step": 0.5,
       "category": "Combate",
       "category_en": "Combat",
-      "description": ""
+      "description": "",
+      "description_en": ""
     },
     {
       "id": "inf_ammo",
@@ -152,7 +163,8 @@
       "enabled": false,
       "category": "Armas",
       "category_en": "Weapons",
-      "description": ""
+      "description": "",
+      "description_en": ""
     },
     {
       "id": "no_reload",
@@ -163,7 +175,8 @@
       "enabled": false,
       "category": "Armas",
       "category_en": "Weapons",
-      "description": ""
+      "description": "",
+      "description_en": ""
     },
     {
       "id": "super_accuracy",
@@ -174,7 +187,8 @@
       "enabled": false,
       "category": "Armas",
       "category_en": "Weapons",
-      "description": ""
+      "description": "",
+      "description_en": ""
     },
     {
       "id": "no_recoil",
@@ -185,7 +199,8 @@
       "enabled": false,
       "category": "Armas",
       "category_en": "Weapons",
-      "description": ""
+      "description": "",
+      "description_en": ""
     },
     {
       "id": "freeze_timer",
@@ -196,7 +211,8 @@
       "enabled": false,
       "category": "Mundo",
       "category_en": "World",
-      "description": ""
+      "description": "",
+      "description_en": ""
     },
     {
       "id": "sprint_speed",
@@ -212,7 +228,8 @@
       "step": 0.25,
       "category": "Movimento",
       "category_en": "Movement",
-      "description": ""
+      "description": "",
+      "description_en": ""
     },
     {
       "id": "jump_height",
@@ -228,7 +245,8 @@
       "step": 0.5,
       "category": "Movimento",
       "category_en": "Movement",
-      "description": ""
+      "description": "",
+      "description_en": ""
     },
     {
       "id": "stealth_mode",
@@ -239,7 +257,8 @@
       "enabled": false,
       "category": "Jogador",
       "category_en": "Player",
-      "description": ""
+      "description": "",
+      "description_en": ""
     },
     {
       "id": "edit_money",
@@ -256,7 +275,8 @@
       "step": 1000,
       "category": "Inventário",
       "category_en": "Inventory",
-      "description": ""
+      "description": "",
+      "description_en": ""
     },
     {
       "id": "watcher_tokens",
@@ -273,7 +293,8 @@
       "step": 100,
       "category": "Inventário",
       "category_en": "Inventory",
-      "description": ""
+      "description": "",
+      "description_en": ""
     },
     {
       "id": "harper_tokens",
@@ -290,7 +311,8 @@
       "step": 100,
       "category": "Inventário",
       "category_en": "Inventory",
-      "description": ""
+      "description": "",
+      "description_en": ""
     },
     {
       "id": "hunter_tokens",
@@ -307,7 +329,8 @@
       "step": 100,
       "category": "Inventário",
       "category_en": "Inventory",
-      "description": ""
+      "description": "",
+      "description_en": ""
     },
     {
       "id": "mutation_samples",
@@ -324,7 +347,8 @@
       "step": 1000,
       "category": "Inventário",
       "category_en": "Inventory",
-      "description": ""
+      "description": "",
+      "description_en": ""
     },
     {
       "id": "inf_xp",
@@ -335,7 +359,8 @@
       "enabled": false,
       "category": "Progressão",
       "category_en": "Progression",
-      "description": ""
+      "description": "",
+      "description_en": ""
     },
     {
       "id": "xp_multiplier",
@@ -351,7 +376,8 @@
       "step": 0.5,
       "category": "Progressão",
       "category_en": "Progression",
-      "description": ""
+      "description": "",
+      "description_en": ""
     },
     {
       "id": "bounty_xp",
@@ -368,7 +394,8 @@
       "step": 1000,
       "category": "Progressão",
       "category_en": "Progression",
-      "description": ""
+      "description": "",
+      "description_en": ""
     },
     {
       "id": "freeze_daytime",
@@ -379,7 +406,8 @@
       "enabled": false,
       "category": "Mundo",
       "category_en": "World",
-      "description": ""
+      "description": "",
+      "description_en": ""
     },
     {
       "id": "daytime_plus_1h",
@@ -393,7 +421,8 @@
       "enabled": false,
       "category": "Mundo",
       "category_en": "World",
-      "description": ""
+      "description": "",
+      "description_en": ""
     },
     {
       "id": "save_location",
@@ -407,7 +436,8 @@
       "enabled": false,
       "category": "Teleporte",
       "category_en": "Teleport",
-      "description": ""
+      "description": "",
+      "description_en": ""
     },
     {
       "id": "teleport_saved",
@@ -421,7 +451,8 @@
       "enabled": false,
       "category": "Teleporte",
       "category_en": "Teleport",
-      "description": ""
+      "description": "",
+      "description_en": ""
     },
     {
       "id": "teleport_waypoint",
@@ -435,7 +466,8 @@
       "enabled": false,
       "category": "Teleporte",
       "category_en": "Teleport",
-      "description": ""
+      "description": "",
+      "description_en": ""
     },
     {
       "id": "easy_lockpick",
@@ -446,7 +478,8 @@
       "enabled": false,
       "category": "Jogador",
       "category_en": "Player",
-      "description": ""
+      "description": "",
+      "description_en": ""
     }
   ],
   "ea_offer_id": null,
@@ -454,6 +487,6 @@
   "supported_platforms": [
     "steam"
   ],
-  "metadata_version": 3,
-  "updated_at": "2026-12-25T20:30:00.000Z"
+  "metadata_version": 4,
+  "updated_at": "2026-12-26T11:48:13.649Z"
 }
