@@ -19,10 +19,10 @@
       "type": "action",
       "actionText": "Salvar",
       "category": "Teleporte",
-      "description": "Salva as coordenadas tridimensionais (X, Y, Z) exatas da posição atual do jogador.",
+      "description": "",
       "name_en": "Save Location",
       "category_en": "Teleport",
-      "description_en": "Saves the player's exact (X, Y, Z) coordinates."
+      "description_en": ""
     },
     {
       "id": "teleport",
@@ -31,10 +31,10 @@
       "type": "action",
       "actionText": "Teleportar",
       "category": "Teleporte",
-      "description": "Teleporta instantaneamente o jogador para as coordenadas previamente salvas na memória.",
+      "description": "",
       "name_en": "Teleport to Saved Location",
       "category_en": "Teleport",
-      "description_en": "Instantly teleports the player to the saved coordinates."
+      "description_en": ""
     }
   ],
   "ea_offer_id": null,
@@ -43,6 +43,6 @@
     "steam",
     "epic"
   ],
-  "metadata_version": 3,
-  "updated_at": "2026-12-25T20:30:00.000Z"
+  "metadata_version": 4,
+  "updated_at": "2026-12-26T11:48:13.649Z"
 }
