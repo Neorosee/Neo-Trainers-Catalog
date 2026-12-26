@@ -19,10 +19,10 @@
       "type": "toggle",
       "enabled": false,
       "category": "Jogador",
-      "description": "Mantém a vida do jogador sempre no máximo.",
+      "description": "",
       "name_en": "Infinite Health",
       "category_en": "Player",
-      "description_en": "Keeps player health locked at maximum."
+      "description_en": ""
     },
     {
       "id": "inf_energy",
@@ -31,10 +31,10 @@
       "type": "toggle",
       "enabled": false,
       "category": "Jogador",
-      "description": "Mantém a energia da luva sempre no máximo (999999.0).",
+      "description": "",
       "name_en": "Infinite Energy",
       "category_en": "Player",
-      "description_en": "Keeps glove energy locked at maximum (999999.0)."
+      "description_en": ""
     },
     {
       "id": "inf_ammo",
@@ -43,10 +43,10 @@
       "type": "toggle",
       "enabled": false,
       "category": "Armas",
-      "description": "Impede o consumo de munição no inventário.",
+      "description": "",
       "name_en": "Infinite Ammo",
       "category_en": "Weapons",
-      "description_en": "Prevents ammo from being consumed in inventory."
+      "description_en": ""
     },
     {
       "id": "no_reload",
@@ -55,10 +55,10 @@
       "type": "toggle",
       "enabled": false,
       "category": "Armas",
-      "description": "Mantém o carregador da arma sempre cheio (99).",
+      "description": "",
       "name_en": "No Reload",
       "category_en": "Weapons",
-      "description_en": "Keeps weapon magazine always full (99)."
+      "description_en": ""
     },
     {
       "id": "no_recoil",
@@ -67,10 +67,10 @@
       "type": "toggle",
       "enabled": false,
       "category": "Armas",
-      "description": "Remove o recuo das armas ao disparar.",
+      "description": "",
       "name_en": "No Recoil",
       "category_en": "Weapons",
-      "description_en": "Removes weapon recoil when firing."
+      "description_en": ""
     },
     {
       "id": "inf_cartridge",
@@ -79,10 +79,10 @@
       "type": "toggle",
       "enabled": false,
       "category": "Armas",
-      "description": "Mantém a energia dos cartuchos elementais sempre cheia.",
+      "description": "",
       "name_en": "Infinite Cartridge Energy",
       "category_en": "Weapons",
-      "description_en": "Keeps elemental cartridge energy always full."
+      "description_en": ""
     },
     {
       "id": "instant_dodge_cd",
@@ -91,10 +91,10 @@
       "type": "toggle",
       "enabled": false,
       "category": "Jogador",
-      "description": "Remove o tempo de recarga da esquiva.",
+      "description": "",
       "name_en": "Instant Dodge Cooldown",
       "category_en": "Player",
-      "description_en": "Removes dodge cooldown."
+      "description_en": ""
     },
     {
       "id": "instant_special_cd",
@@ -103,10 +103,10 @@
       "type": "toggle",
       "enabled": false,
       "category": "Jogador",
-      "description": "Remove o tempo de recarga das habilidades especiais da luva.",
+      "description": "",
       "name_en": "No Special Ability Cooldown",
       "category_en": "Player",
-      "description_en": "Removes cooldown on special glove abilities."
+      "description_en": ""
     },
     {
       "id": "one_hit_kill",
@@ -115,10 +115,10 @@
       "type": "toggle",
       "enabled": false,
       "category": "Combate",
-      "description": "Elimina qualquer inimigo com um único golpe ou tiro.",
+      "description": "",
       "name_en": "Super Damage / One Hit Kill",
       "category_en": "Combat",
-      "description_en": "Eliminates any enemy with a single hit or shot."
+      "description_en": ""
     },
     {
       "id": "damage_multiplier",
@@ -132,10 +132,10 @@
       "max": 100,
       "step": 0.5,
       "category": "Combate",
-      "description": "Multiplica o dano causado aos inimigos pelo fator escolhido (1 = padrão).",
+      "description": "",
       "name_en": "Damage Multiplier",
       "category_en": "Combat",
-      "description_en": "Multiplies damage dealt to enemies by the chosen factor (1 = default)."
+      "description_en": ""
     },
     {
       "id": "defense_multiplier",
@@ -149,10 +149,10 @@
       "max": 100,
       "step": 0.5,
       "category": "Combate",
-      "description": "Divide o dano recebido pelo jogador pelo fator escolhido (1 = padrão).",
+      "description": "",
       "name_en": "Defense Multiplier",
       "category_en": "Combat",
-      "description_en": "Divides damage taken by the player by the chosen factor (1 = default)."
+      "description_en": ""
     },
     {
       "id": "stealth_mode",
@@ -161,10 +161,10 @@
       "type": "toggle",
       "enabled": false,
       "category": "Jogador",
-      "description": "Impede que inimigos e câmeras detectem o jogador.",
+      "description": "",
       "name_en": "Stealth Mode",
       "category_en": "Player",
-      "description_en": "Prevents enemies and cameras from detecting the player."
+      "description_en": ""
     },
     {
       "id": "unlock_recipes",
@@ -173,10 +173,10 @@
       "type": "toggle",
       "enabled": false,
       "category": "Criação",
-      "description": "Desbloqueia todas as receitas de armas e melhorias na NORA.",
+      "description": "",
       "name_en": "Unlock All Recipes & Upgrades",
       "category_en": "Crafting",
-      "description_en": "Unlocks all weapon recipes and upgrades at NORA."
+      "description_en": ""
     },
     {
       "id": "no_craft_req",
@@ -185,10 +185,10 @@
       "type": "toggle",
       "enabled": false,
       "category": "Criação",
-      "description": "Permite criar e melhorar armas mesmo sem materiais.",
+      "description": "",
       "name_en": "No Crafting Requirements",
       "category_en": "Crafting",
-      "description_en": "Allows crafting and upgrading weapons without materials."
+      "description_en": ""
     },
     {
       "id": "player_speed",
@@ -202,10 +202,10 @@
       "max": 10,
       "step": 0.5,
       "category": "Movimentação",
-      "description": "Ajusta o multiplicador de velocidade geral do jogador (1 = padrão).",
+      "description": "",
       "name_en": "Set Player Speed",
       "category_en": "Movement",
-      "description_en": "Adjusts the player's overall speed multiplier (1 = default)."
+      "description_en": ""
     },
     {
       "id": "move_speed",
@@ -219,10 +219,10 @@
       "max": 10,
       "step": 0.5,
       "category": "Movimentação",
-      "description": "Ajusta o multiplicador de movimento ao andar/correr (1 = padrão).",
+      "description": "",
       "name_en": "Set Movement Speed",
       "category_en": "Movement",
-      "description_en": "Adjusts walk/run movement speed multiplier (1 = default)."
+      "description_en": ""
     },
     {
       "id": "jump_height",
@@ -236,10 +236,10 @@
       "max": 10,
       "step": 0.5,
       "category": "Movimentação",
-      "description": "Ajusta o multiplicador de altura do pulo (1 = padrão).",
+      "description": "",
       "name_en": "Set Jump Height",
       "category_en": "Movement",
-      "description_en": "Adjusts jump height multiplier (1 = default)."
+      "description_en": ""
     },
     {
       "id": "inf_consumables",
@@ -248,10 +248,10 @@
       "type": "toggle",
       "enabled": false,
       "category": "Inventário",
-      "description": "Impede o consumo de kits médicos e consumíveis no inventário.",
+      "description": "",
       "name_en": "Consumables Don't Decrease",
       "category_en": "Inventory",
-      "description_en": "Prevents medkits and consumables from decreasing."
+      "description_en": ""
     },
     {
       "id": "mat_metal",
@@ -265,10 +265,10 @@
       "max": 999999,
       "step": 1,
       "category": "Materiais",
-      "description": "Define a quantidade de Metal Parts (0 = desativado).",
+      "description": "",
       "name_en": "Edit Metal Parts (0 = Off)",
       "category_en": "Materials",
-      "description_en": "Sets Metal Parts amount (0 = disabled)."
+      "description_en": ""
     },
     {
       "id": "mat_synthetic",
@@ -282,10 +282,10 @@
       "max": 999999,
       "step": 1,
       "category": "Materiais",
-      "description": "Define a quantidade de Synthetic Materials (0 = desativado).",
+      "description": "",
       "name_en": "Edit Synthetic Materials (0 = Off)",
       "category_en": "Materials",
-      "description_en": "Sets Synthetic Materials amount (0 = disabled)."
+      "description_en": ""
     },
     {
       "id": "mat_biomaterials",
@@ -299,10 +299,10 @@
       "max": 999999,
       "step": 1,
       "category": "Materiais",
-      "description": "Define a quantidade de Biomaterials (0 = desativado).",
+      "description": "",
       "name_en": "Edit Biomaterials (0 = Off)",
       "category_en": "Materials",
-      "description_en": "Sets Biomaterials amount (0 = disabled)."
+      "description_en": ""
     },
     {
       "id": "mat_supercond",
@@ -316,10 +316,10 @@
       "max": 999999,
       "step": 1,
       "category": "Materiais",
-      "description": "Define a quantidade de Superconductors (0 = desativado).",
+      "description": "",
       "name_en": "Edit Superconductors (0 = Off)",
       "category_en": "Materials",
-      "description_en": "Sets Superconductors amount (0 = disabled)."
+      "description_en": ""
     },
     {
       "id": "mat_chemistries",
@@ -333,10 +333,10 @@
       "max": 999999,
       "step": 1,
       "category": "Materiais",
-      "description": "Define a quantidade de Chemistries (0 = desativado).",
+      "description": "",
       "name_en": "Edit Chemistries (0 = Off)",
       "category_en": "Materials",
-      "description_en": "Sets Chemistries amount (0 = disabled)."
+      "description_en": ""
     },
     {
       "id": "mat_microelec",
@@ -350,10 +350,10 @@
       "max": 999999,
       "step": 1,
       "category": "Materiais",
-      "description": "Define a quantidade de Microelectronics (0 = desativado).",
+      "description": "",
       "name_en": "Edit Microelectronics (0 = Off)",
       "category_en": "Materials",
-      "description_en": "Sets Microelectronics amount (0 = disabled)."
+      "description_en": ""
     },
     {
       "id": "mat_energymod",
@@ -367,10 +367,10 @@
       "max": 999999,
       "step": 1,
       "category": "Materiais",
-      "description": "Define a quantidade de Energy Modules (0 = desativado).",
+      "description": "",
       "name_en": "Edit Energy Modules (0 = Off)",
       "category_en": "Materials",
-      "description_en": "Sets Energy Modules amount (0 = disabled)."
+      "description_en": ""
     },
     {
       "id": "mat_neuromod",
@@ -384,10 +384,10 @@
       "max": 999999,
       "step": 1,
       "category": "Materiais",
-      "description": "Define a quantidade de Neuromodules (0 = desativado).",
+      "description": "",
       "name_en": "Edit Neuromodules (0 = Off)",
       "category_en": "Materials",
-      "description_en": "Sets Neuromodules amount (0 = disabled)."
+      "description_en": ""
     },
     {
       "id": "mat_neuropolymers",
@@ -401,10 +401,10 @@
       "max": 999999,
       "step": 1,
       "category": "Materiais",
-      "description": "Define a quantidade de Neuropolymers (0 = desativado).",
+      "description": "",
       "name_en": "Edit Neuropolymers (0 = Off)",
       "category_en": "Materials",
-      "description_en": "Sets Neuropolymers amount (0 = disabled)."
+      "description_en": ""
     }
   ],
   "ea_offer_id": null,
@@ -412,6 +412,6 @@
   "supported_platforms": [
     "steam"
   ],
-  "metadata_version": 3,
-  "updated_at": "2026-12-25T20:30:00.000Z"
+  "metadata_version": 4,
+  "updated_at": "2026-12-26T11:48:13.649Z"
 }
