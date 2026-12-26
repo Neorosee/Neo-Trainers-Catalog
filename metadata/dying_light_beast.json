@@ -17,7 +17,9 @@
       "enabled": false,
       "category": "Jogador",
       "name_en": "Infinite Health",
-      "category_en": "Player"
+      "category_en": "Player",
+      "description": "",
+      "description_en": ""
     },
     {
       "id": "inf_stamina",
@@ -26,7 +28,9 @@
       "enabled": false,
       "category": "Jogador",
       "name_en": "Infinite Stamina",
-      "category_en": "Player"
+      "category_en": "Player",
+      "description": "",
+      "description_en": ""
     },
     {
       "id": "inf_immunity",
@@ -35,7 +39,9 @@
       "enabled": false,
       "category": "Sobrevivência",
       "name_en": "Infinite Immunity",
-      "category_en": "Survival"
+      "category_en": "Survival",
+      "description": "",
+      "description_en": ""
     },
     {
       "id": "inf_weapon_dur",
@@ -44,7 +50,9 @@
       "enabled": false,
       "category": "Armas",
       "name_en": "Infinite Weapon Durability",
-      "category_en": "Weapons"
+      "category_en": "Weapons",
+      "description": "",
+      "description_en": ""
     },
     {
       "id": "one_hit_kill",
@@ -53,7 +61,9 @@
       "enabled": false,
       "category": "Combate",
       "name_en": "One Hit Kill",
-      "category_en": "Combat"
+      "category_en": "Combat",
+      "description": "",
+      "description_en": ""
     },
     {
       "id": "inf_items",
@@ -62,7 +72,9 @@
       "enabled": false,
       "category": "Inventário",
       "name_en": "Infinite Items & Resources",
-      "category_en": "Inventory"
+      "category_en": "Inventory",
+      "description": "",
+      "description_en": ""
     }
   ],
   "ea_offer_id": null,
@@ -71,8 +83,8 @@
     "steam",
     "epic"
   ],
-  "metadata_version": 5,
-  "updated_at": "2026-12-25T20:30:00.000Z",
+  "metadata_version": 6,
+  "updated_at": "2026-12-26T11:48:13.649Z",
   "poster_url": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/3008130/library_600x900_2x.jpg",
   "banner_url": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/3008130/library_hero_2x.jpg"
 }
