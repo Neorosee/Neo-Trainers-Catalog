@@ -19,10 +19,10 @@
       "type": "toggle",
       "enabled": false,
       "category": "Jogador",
-      "description": "Mantém a saúde do protagonista no valor máximo impedindo o dano.",
+      "description": "",
       "name_en": "Infinite Health (Crypto)",
       "category_en": "Player",
-      "description_en": "Keeps the protagonist's health at maximum, preventing damage."
+      "description_en": ""
     },
     {
       "id": "one_hit_kill",
@@ -31,10 +31,10 @@
       "type": "toggle",
       "enabled": false,
       "category": "Combate",
-      "description": "Elimina os inimigos instantaneamente.",
+      "description": "",
       "name_en": "One Hit Kill (Enemies)",
       "category_en": "Combat",
-      "description_en": "Eliminates enemies instantly."
+      "description_en": ""
     },
     {
       "id": "infiniteray",
@@ -43,10 +43,10 @@
       "type": "toggle",
       "enabled": false,
       "category": "Armas",
-      "description": "Impede o superaquecimento e esgotamento da Arma de Raio (Zap-O-Matic), permitindo disparos contínuos.",
+      "description": "",
       "name_en": "Infinite Zap-O-Matic (No Overheat)",
       "category_en": "Weapons",
-      "description_en": "Prevents the Zap-O-Matic from overheating or draining, allowing continuous fire."
+      "description_en": ""
     },
     {
       "id": "jump_height",
@@ -61,10 +61,10 @@
       "max": 15,
       "step": 1,
       "category": "Movimento",
-      "description": "Multiplica a altura do pulo do Crypto de 1 (700 normal) até 15 (10.500 máx). Cada nível adiciona 700 de altura (1 = 700, 2 = 1400, ..., 15 = 10500).",
+      "description": "",
       "name_en": "Jump Height Multiplier",
       "category_en": "Movement",
-      "description_en": "Multiplies Crypto's jump height from 1 (normal) up to 15 (max)."
+      "description_en": ""
     }
   ],
   "ea_offer_id": null,
@@ -73,6 +73,6 @@
     "steam",
     "epic"
   ],
-  "metadata_version": 4,
-  "updated_at": "2026-12-25T20:30:00.000Z"
+  "metadata_version": 5,
+  "updated_at": "2026-12-26T11:48:13.649Z"
 }
