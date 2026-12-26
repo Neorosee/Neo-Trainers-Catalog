@@ -97,6 +97,18 @@
         "description_en": ""
       },
       {
+        "id": "no_fall_bike",
+        "name": "Não Cair da Moto",
+        "hotkey": "NUMPAD 5",
+        "type": "toggle",
+        "enabled": false,
+        "category": "Jogador",
+        "description": "",
+        "name_en": "Can't Fall Off Bike",
+        "category_en": "Player",
+        "description_en": ""
+      },
+      {
         "id": "give_weapon_set_1",
         "name": "Kit de Armas 1 (Thug's Tools)",
         "hotkey": "F4",
