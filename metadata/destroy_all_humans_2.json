@@ -19,10 +19,10 @@
       "type": "toggle",
       "enabled": false,
       "category": "Jogador",
-      "description": "Mantém a saúde do Crypto no valor máximo durante as verificações de dano.",
+      "description": "",
       "name_en": "Infinite Health (Crypto)",
       "category_en": "Player",
-      "description_en": "Keeps Crypto's health at maximum during damage checks."
+      "description_en": ""
     },
     {
       "id": "one_hit_kill",
@@ -31,10 +31,10 @@
       "type": "toggle",
       "enabled": false,
       "category": "Combate",
-      "description": "Elimina os inimigos instantaneamente ao causar dano.",
+      "description": "",
       "name_en": "One Hit Kill",
       "category_en": "Combat",
-      "description_en": "Eliminates enemies instantly upon dealing damage."
+      "description_en": ""
     },
     {
       "id": "speed_multiplier",
@@ -48,10 +48,10 @@
       "hotkeyUp": "Shift+F1",
       "hotkeyDown": "Ctrl+F1",
       "category": "Movimento",
-      "description": "Multiplica a velocidade de movimento apenas do Crypto (de 1.0x até 10.0x).",
+      "description": "",
       "name_en": "Speed Multiplier (Super Speed)",
       "category_en": "Movement",
-      "description_en": "Multiplies Crypto's movement speed (1.0x up to 10.0x)."
+      "description_en": ""
     },
     {
       "id": "jump_multiplier",
@@ -65,10 +65,10 @@
       "hotkeyUp": "Shift+F2",
       "hotkeyDown": "Ctrl+F2",
       "category": "Movimento",
-      "description": "Multiplica a altura do pulo apenas do Crypto (de 1.0x até 10.0x).",
+      "description": "",
       "name_en": "Jump Height Multiplier (Super Jump)",
       "category_en": "Movement",
-      "description_en": "Multiplies Crypto's jump height (1.0x up to 10.0x)."
+      "description_en": ""
     }
   ],
   "ea_offer_id": null,
@@ -77,6 +77,6 @@
     "steam",
     "epic"
   ],
-  "metadata_version": 4,
-  "updated_at": "2026-12-25T20:30:00.000Z"
+  "metadata_version": 5,
+  "updated_at": "2026-12-26T11:48:13.649Z"
 }
