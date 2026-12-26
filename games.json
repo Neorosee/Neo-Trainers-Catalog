@@ -109,6 +109,36 @@
         "description_en": ""
       },
       {
+        "id": "super_jump",
+        "name": "Super Pulo",
+        "hotkey": "Shift+F4",
+        "type": "toggle",
+        "enabled": false,
+        "category": "Jogador",
+        "description": "",
+        "name_en": "Super Jump",
+        "category_en": "Player",
+        "description_en": ""
+      },
+      {
+        "id": "jump_multiplier",
+        "name": "Multiplicador de Pulo",
+        "hotkey": "Shift+F5",
+        "hotkeyUp": "Shift+F6",
+        "hotkeyDown": "Ctrl+F6",
+        "type": "slider",
+        "value": 3,
+        "defaultValue": 3,
+        "min": 1,
+        "max": 10,
+        "step": 1,
+        "category": "Jogador",
+        "description": "",
+        "name_en": "Jump Multiplier",
+        "category_en": "Player",
+        "description_en": ""
+      },
+      {
         "id": "give_weapon_set_1",
         "name": "Kit de Armas 1 (Thug's Tools)",
         "hotkey": "F4",
