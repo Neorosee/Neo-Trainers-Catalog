@@ -477,6 +477,58 @@
       "description_en": ""
     },
     {
+      "id": "tp_hidden_package",
+      "name": "Teleportar para Pacote Oculto (Hidden Package)",
+      "name_en": "Teleport to Hidden Package",
+      "hotkey": "CTRL+F6",
+      "type": "action",
+      "actionText": "TELEPORT",
+      "actionText_en": "TELEPORT",
+      "category": "Teleporte",
+      "category_en": "Teleport",
+      "description": "",
+      "description_en": ""
+    },
+    {
+      "id": "tp_rampage",
+      "name": "Teleportar para Rampage",
+      "name_en": "Teleport to Rampage",
+      "hotkey": "CTRL+F7",
+      "type": "action",
+      "actionText": "TELEPORT",
+      "actionText_en": "TELEPORT",
+      "category": "Teleporte",
+      "category_en": "Teleport",
+      "description": "",
+      "description_en": ""
+    },
+    {
+      "id": "tp_safehouse",
+      "name": "Teleportar para Safehouse Comprável",
+      "name_en": "Teleport to Purchasable Safehouse",
+      "hotkey": "CTRL+F8",
+      "type": "action",
+      "actionText": "TELEPORT",
+      "actionText_en": "TELEPORT",
+      "category": "Teleporte",
+      "category_en": "Teleport",
+      "description": "",
+      "description_en": ""
+    },
+    {
+      "id": "tp_asset",
+      "name": "Teleportar para Propriedade Comprável (Asset)",
+      "name_en": "Teleport to Purchasable Asset",
+      "hotkey": "CTRL+F9",
+      "type": "action",
+      "actionText": "TELEPORT",
+      "actionText_en": "TELEPORT",
+      "category": "Teleporte",
+      "category_en": "Teleport",
+      "description": "",
+      "description_en": ""
+    },
+    {
       "id": "tp_saved_location",
       "name": "Teleportar para Local Salvo",
       "name_en": "Teleport to Saved Location",
@@ -522,8 +574,8 @@
     "steam",
     "epic"
   ],
-  "metadata_version": 22,
-  "updated_at": "2026-12-26T09:35:00.000Z",
+  "metadata_version": 23,
+  "updated_at": "2026-12-26T10:10:00.000Z",
   "poster_url": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1546990/library_600x900_2x.jpg",
   "banner_url": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1546990/library_hero_2x.jpg"
 }
