@@ -19,10 +19,10 @@
       "type": "toggle",
       "enabled": false,
       "category": "Jogador",
-      "description": "Mantém a vida no máximo e zera dano recebido.",
+      "description": "",
       "name_en": "Infinite Health",
       "category_en": "Player",
-      "description_en": "Keeps health at maximum and zeroes incoming damage."
+      "description_en": ""
     },
     {
       "id": "inf_stamina",
@@ -31,10 +31,10 @@
       "type": "toggle",
       "enabled": false,
       "category": "Jogador",
-      "description": "Mantém a estamina sempre cheia durante ataques, bloqueios e esquivas.",
+      "description": "",
       "name_en": "Infinite Stamina",
       "category_en": "Player",
-      "description_en": "Keeps stamina always full during attacks, blocks, and dodges."
+      "description_en": ""
     },
     {
       "id": "always_parry",
@@ -43,10 +43,10 @@
       "type": "toggle",
       "enabled": false,
       "category": "Combate",
-      "description": "Qualquer bloqueio (melee ou projétil) vira Parry Perfeito em 360°, sem cooldown.",
+      "description": "",
       "name_en": "Always Perfect Parry 360°",
       "category_en": "Combat",
-      "description_en": "Any block (melee or projectile) becomes a 360° Perfect Parry with no cooldown."
+      "description_en": ""
     },
     {
       "id": "god_mode",
@@ -55,10 +55,10 @@
       "type": "toggle",
       "enabled": false,
       "category": "Jogador",
-      "description": "Desativa a flag bCanBeDamaged do personagem.",
+      "description": "",
       "name_en": "God Mode (Ignore Damage)",
       "category_en": "Player",
-      "description_en": "Disables the character's bCanBeDamaged flag."
+      "description_en": ""
     },
     {
       "id": "rest_anywhere",
@@ -67,10 +67,10 @@
       "type": "action",
       "actionText": "Descansar",
       "category": "Jogador",
-      "description": "Abre o menu da lanterna onde quer que você esteja e restaura você como se estivesse descansando na sua última lanterna.",
+      "description": "",
       "name_en": "Rest Anywhere",
       "category_en": "Player",
-      "description_en": "Opens the lantern menu anywhere and restores you as if resting at your last lantern."
+      "description_en": ""
     },
     {
       "id": "inf_flasks",
@@ -79,10 +79,10 @@
       "type": "toggle",
       "enabled": false,
       "category": "Jogador",
-      "description": "Mantém seus frascos de cura (tecla F) sempre no máximo.",
+      "description": "",
       "name_en": "Infinite Healing Flasks",
       "category_en": "Player",
-      "description_en": "Keeps your healing flasks (F key) always at maximum."
+      "description_en": ""
     },
     {
       "id": "inf_nephtoglobin",
@@ -91,10 +91,10 @@
       "type": "toggle",
       "enabled": false,
       "category": "Combate",
-      "description": "Mantém a Nephtoglobina sempre no máximo (BloodAttributes).",
+      "description": "",
       "name_en": "Infinite Nephtoglobin",
       "category_en": "Combat",
-      "description_en": "Keeps Nephtoglobin always at maximum."
+      "description_en": ""
     },
     {
       "id": "inf_ammo",
@@ -103,10 +103,10 @@
       "type": "toggle",
       "enabled": false,
       "category": "Armas",
-      "description": "Mantém carregador e reserva de Pistola, Bacamarte e Rifle sempre cheios e reduz o tempo de recarga.",
+      "description": "",
       "name_en": "Infinite Ammo & No Reload",
       "category_en": "Weapons",
-      "description_en": "Keeps Pistol, Blunderbuss, and Rifle magazines and reserves full and speeds up reload."
+      "description_en": ""
     },
     {
       "id": "dmg_mult",
@@ -118,10 +118,10 @@
       "max": 100,
       "step": 1,
       "category": "Combate",
-      "description": "Multiplica o dano melee, de armas de fogo e magias (use 100 para One-Hit Kill).",
+      "description": "",
       "name_en": "Damage Multiplier",
       "category_en": "Combat",
-      "description_en": "Multiplies melee, firearm, and magic damage (use 100 for One-Hit Kill)."
+      "description_en": ""
     },
     {
       "id": "add_gold",
@@ -130,10 +130,10 @@
       "type": "action",
       "actionText": "+100K Ouro",
       "category": "Economia",
-      "description": "Adiciona 100.000 de Ouro ao personagem.",
+      "description": "",
       "name_en": "Add +100,000 Gold",
       "category_en": "Economy",
-      "description_en": "Adds 100,000 Gold to the character."
+      "description_en": ""
     },
     {
       "id": "add_exp",
@@ -142,10 +142,10 @@
       "type": "action",
       "actionText": "+10K",
       "category": "Economia",
-      "description": "Adiciona 10.000 catalisadores imediatamente na tela via sistema oficial do jogo.",
+      "description": "",
       "name_en": "Add +10,000 Catalysts",
       "category_en": "Economy",
-      "description_en": "Adds 10,000 catalysts immediately via the game's official system."
+      "description_en": ""
     },
     {
       "id": "inf_jumps",
@@ -154,10 +154,10 @@
       "type": "toggle",
       "enabled": false,
       "category": "Movimentação",
-      "description": "Permite pular infinitamente no ar (altera JumpMaxCount para 999 e restaura para 1 ao desativar).",
+      "description": "",
       "name_en": "Infinite Jumps / Double Jump",
       "category_en": "Movement",
-      "description_en": "Allows jumping infinitely in mid-air."
+      "description_en": ""
     },
     {
       "id": "game_speed",
@@ -169,10 +169,10 @@
       "max": 3,
       "step": 0.1,
       "category": "Movimentação",
-      "description": "Ajusta a velocidade global do jogo (WorldSettings TimeDilation).",
+      "description": "",
       "name_en": "Game Speed",
       "category_en": "Movement",
-      "description_en": "Adjusts global game speed."
+      "description_en": ""
     },
     {
       "id": "save_pos",
@@ -181,10 +181,10 @@
       "type": "action",
       "actionText": "Salvar",
       "category": "Teleporte",
-      "description": "Salva as coordenadas tridimensionais (X, Y, Z) exatas da posição atual do jogador.",
+      "description": "",
       "name_en": "Save Location",
       "category_en": "Teleport",
-      "description_en": "Saves the player's exact (X, Y, Z) coordinates."
+      "description_en": ""
     },
     {
       "id": "teleport",
@@ -193,10 +193,10 @@
       "type": "action",
       "actionText": "Teleportar",
       "category": "Teleporte",
-      "description": "Teleporta instantaneamente o jogador para as coordenadas previamente salvas na memória.",
+      "description": "",
       "name_en": "Teleport to Saved Location",
       "category_en": "Teleport",
-      "description_en": "Instantly teleports the player to the saved coordinates."
+      "description_en": ""
     },
     {
       "id": "tp_last_lantern",
@@ -205,10 +205,10 @@
       "type": "action",
       "actionText": "Teleportar",
       "category": "Teleporte",
-      "description": "Teleporta instantaneamente o jogador para a última lanterna descansada (SaveSubsystem::ResetPlayerTransformToLastRestingPlace).",
+      "description": "",
       "name_en": "Teleport to Last Lantern",
       "category_en": "Teleport",
-      "description_en": "Instantly teleports the player to the last rested lantern."
+      "description_en": ""
     },
     {
       "id": "free_upgrades",
@@ -217,10 +217,10 @@
       "type": "toggle",
       "enabled": false,
       "category": "Economia",
-      "description": "Zera o custo em catalisadores e permite liberar qualquer melhoria gratuitamente sem descontar saldo.",
+      "description": "",
       "name_en": "Free Upgrades",
       "category_en": "Economy",
-      "description_en": "Zeroes catalyst cost so any upgrade can be unlocked for free."
+      "description_en": ""
     }
   ],
   "ea_offer_id": null,
@@ -229,6 +229,6 @@
     "steam",
     "epic"
   ],
-  "metadata_version": 15,
-  "updated_at": "2026-12-25T20:30:00.000Z"
+  "metadata_version": 16,
+  "updated_at": "2026-12-26T11:48:13.649Z"
 }
