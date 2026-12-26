@@ -24,7 +24,7 @@
     },
     {
       "id": "super_damage",
-      "name": "Super Damage (One Hit Kill)",
+      "name": "Super Dano (Abate com 1 Golpe)",
       "hotkey": "F8",
       "type": "toggle",
       "enabled": false,
@@ -36,7 +36,7 @@
     },
     {
       "id": "inf_health",
-      "name": "Vida Infinita (Infinite Health)",
+      "name": "Vida Ilimitada",
       "hotkey": "NUMPAD 1",
       "type": "toggle",
       "enabled": false,
@@ -48,7 +48,7 @@
     },
     {
       "id": "inf_armor",
-      "name": "Colete Infinito (Infinite Armor)",
+      "name": "Colete Ilimitado",
       "hotkey": "NUMPAD 2",
       "type": "toggle",
       "enabled": false,
@@ -60,7 +60,7 @@
     },
     {
       "id": "inf_stamina",
-      "name": "Stamina Infinita (Infinite Stamina)",
+      "name": "Estamina Ilimitada",
       "hotkey": "NUMPAD 6",
       "type": "toggle",
       "enabled": false,
@@ -72,7 +72,7 @@
     },
     {
       "id": "set_money",
-      "name": "Definir Dinheiro (Set Money)",
+      "name": "Definir Dinheiro",
       "hotkey": "NUMPAD 3",
       "type": "action_input",
       "actionText": "APPLY",
@@ -89,7 +89,7 @@
     },
     {
       "id": "inf_ammo",
-      "name": "Munição Infinita (Infinite Ammo)",
+      "name": "Munição Ilimitada",
       "hotkey": "NUMPAD 4",
       "type": "toggle",
       "enabled": false,
@@ -137,7 +137,7 @@
     },
     {
       "id": "freeze_clock",
-      "name": "Congelar Relógio do Jogo (Freeze Game Clock)",
+      "name": "Congelar Relógio do Jogo",
       "hotkey": "NUMPAD 5",
       "type": "toggle",
       "enabled": false,
@@ -167,7 +167,7 @@
     },
     {
       "id": "freeze_rampage_timer",
-      "name": "Congelar Tempo de Rampage/Desafio (Freeze Rampage Challenge Timer)",
+      "name": "Congelar Tempo de Rampage/Desafio",
       "hotkey": "NUMPAD 8",
       "type": "toggle",
       "enabled": false,
@@ -179,7 +179,7 @@
     },
     {
       "id": "repair_vehicle",
-      "name": "Reparar Veículo (Repair Vehicle)",
+      "name": "Reparar Veículo",
       "hotkey": "NUMPAD 9",
       "type": "action",
       "actionText": "REPARAR",
@@ -191,7 +191,7 @@
     },
     {
       "id": "no_fall_bike",
-      "name": "Não Cair da Moto (Can't Fall Off Bike)",
+      "name": "Não Cair da Moto",
       "hotkey": "NUMPAD 0",
       "type": "toggle",
       "enabled": false,
@@ -203,7 +203,7 @@
     },
     {
       "id": "vehicle_color",
-      "name": "Cor do Veículo (Vehicle Color)",
+      "name": "Cor do Veículo",
       "hotkey": "Shift+F2",
       "hotkeyUp": "Shift+F2",
       "hotkeyDown": "Ctrl+Alt+F2",
@@ -257,7 +257,7 @@
     },
     {
       "id": "spawn_vehicle",
-      "name": "Gerar Veículo (Spawn Vehicle)",
+      "name": "Gerar Veículo",
       "hotkey": "F3",
       "type": "action_input",
       "actionText": "SPAWN",
@@ -478,7 +478,7 @@
     },
     {
       "id": "tp_hidden_package",
-      "name": "Teleportar para Pacote Oculto (Hidden Package)",
+      "name": "Teleportar para Pacote Oculto",
       "name_en": "Teleport to Hidden Package",
       "hotkey": "CTRL+F6",
       "type": "action",
@@ -517,7 +517,7 @@
     },
     {
       "id": "tp_asset",
-      "name": "Teleportar para Propriedade Comprável (Asset)",
+      "name": "Teleportar para Propriedade Comprável",
       "name_en": "Teleport to Purchasable Asset",
       "hotkey": "CTRL+F9",
       "type": "action",
@@ -556,7 +556,7 @@
     },
     {
       "id": "tp_waypoint",
-      "name": "Teleportar para Marcador (Waypoint)",
+      "name": "Teleportar para Marcador",
       "name_en": "Teleport to Waypoint",
       "hotkey": "CTRL+F5",
       "type": "action",
@@ -574,8 +574,8 @@
     "steam",
     "epic"
   ],
-  "metadata_version": 24,
-  "updated_at": "2026-12-26T10:22:00.000Z",
+  "metadata_version": 25,
+  "updated_at": "2026-12-26T10:45:00.000Z",
   "poster_url": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1546990/library_600x900_2x.jpg",
   "banner_url": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1546990/library_hero_2x.jpg"
 }
