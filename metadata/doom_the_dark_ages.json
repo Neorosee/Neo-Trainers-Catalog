@@ -21,8 +21,8 @@
       "enabled": false,
       "category": "Jogador",
       "category_en": "Player",
-      "description": "Impede que o Slayer receba qualquer golpe ou dano de inimigos.",
-      "description_en": "Prevents the Slayer from taking any hits or damage from enemies."
+      "description": "",
+      "description_en": ""
     },
     {
       "id": "infinite_health",
@@ -33,8 +33,8 @@
       "enabled": false,
       "category": "Jogador",
       "category_en": "Player",
-      "description": "Mantém a vida do Slayer sempre em 999.0.",
-      "description_en": "Keeps the Slayer's health locked at 999.0."
+      "description": "",
+      "description_en": ""
     },
     {
       "id": "infinite_armor",
@@ -45,8 +45,8 @@
       "enabled": false,
       "category": "Jogador",
       "category_en": "Player",
-      "description": "Mantém a armadura do Slayer sempre em 999.0.",
-      "description_en": "Keeps the Slayer's armor locked at 999.0."
+      "description": "",
+      "description_en": ""
     },
     {
       "id": "infinite_shield",
@@ -57,8 +57,8 @@
       "enabled": false,
       "category": "Defesa",
       "category_en": "Defense",
-      "description": "Mantém a energia do escudo sempre em 999.0.",
-      "description_en": "Keeps shield energy locked at 999.0."
+      "description": "",
+      "description_en": ""
     },
     {
       "id": "infinite_melee",
@@ -69,8 +69,8 @@
       "enabled": false,
       "category": "Combate",
       "category_en": "Combat",
-      "description": "Mantém as cargas de armas corpo a corpo sempre cheias.",
-      "description_en": "Keeps melee weapon charges always full."
+      "description": "",
+      "description_en": ""
     },
     {
       "id": "infinite_ammo",
@@ -81,8 +81,8 @@
       "enabled": false,
       "category": "Armas",
       "category_en": "Weapons",
-      "description": "Define e mantém a munição das armas em 100.",
-      "description_en": "Sets and keeps weapon ammo at 100."
+      "description": "",
+      "description_en": ""
     },
     {
       "id": "no_recoil",
@@ -93,8 +93,8 @@
       "enabled": false,
       "category": "Armas",
       "category_en": "Weapons",
-      "description": "Remove o recuo das armas ao atirar.",
-      "description_en": "Removes weapon recoil when firing."
+      "description": "",
+      "description_en": ""
     },
     {
       "id": "movement_speed",
@@ -108,8 +108,8 @@
       "step": 0.5,
       "category": "Movimentação",
       "category_en": "Movement",
-      "description": "Multiplica a velocidade de movimento do personagem (1.0 = padrão).",
-      "description_en": "Multiplies player movement speed (1.0 = default)."
+      "description": "",
+      "description_en": ""
     },
     {
       "id": "one_hit_break_shield",
@@ -120,8 +120,8 @@
       "enabled": false,
       "category": "Combate",
       "category_en": "Combat",
-      "description": "Destrói instantaneamente o escudo defensivo dos inimigos com um único golpe.",
-      "description_en": "Instantly breaks enemy defensive shields in a single hit."
+      "description": "",
+      "description_en": ""
     },
     {
       "id": "one_hit_kill",
@@ -132,8 +132,8 @@
       "enabled": false,
       "category": "Combate",
       "category_en": "Combat",
-      "description": "Elimina qualquer inimigo comum instantaneamente com um único golpe.",
-      "description_en": "Eliminates enemies instantly with a single hit."
+      "description": "",
+      "description_en": ""
     },
     {
       "id": "damage_multiplier",
@@ -147,8 +147,8 @@
       "step": 1,
       "category": "Combate",
       "category_en": "Combat",
-      "description": "Multiplica o dano causado aos inimigos (1 = padrão).",
-      "description_en": "Multiplies damage dealt to enemies (1 = default)."
+      "description": "",
+      "description_en": ""
     },
     {
       "id": "defense_multiplier",
@@ -162,8 +162,8 @@
       "step": 1,
       "category": "Defesa",
       "category_en": "Defense",
-      "description": "Divide o dano recebido pelo Slayer (1 = padrão).",
-      "description_en": "Divides damage taken by the Slayer (1 = default)."
+      "description": "",
+      "description_en": ""
     },
     {
       "id": "mech_infinite_health",
@@ -174,8 +174,8 @@
       "enabled": false,
       "category": "Veículos",
       "category_en": "Vehicles",
-      "description": "Mantém a vida do Mech Atlan sempre no máximo (9999.0).",
-      "description_en": "Keeps the Atlan Mech's health locked at 9999.0."
+      "description": "",
+      "description_en": ""
     },
     {
       "id": "dragon_infinite_health",
@@ -186,8 +186,8 @@
       "enabled": false,
       "category": "Veículos",
       "category_en": "Vehicles",
-      "description": "Mantém a vida do Dragão sempre no máximo.",
-      "description_en": "Keeps the Dragon's health locked at maximum."
+      "description": "",
+      "description_en": ""
     },
     {
       "id": "edit_gold",
@@ -198,8 +198,8 @@
       "enabled": false,
       "category": "Economia",
       "category_en": "Economy",
-      "description": "Define o Ouro para 999.999 ao abrir/atualizar recursos.",
-      "description_en": "Sets Gold to 999,999 when viewing or updating resources."
+      "description": "",
+      "description_en": ""
     },
     {
       "id": "edit_rubies",
@@ -210,8 +210,8 @@
       "enabled": false,
       "category": "Economia",
       "category_en": "Economy",
-      "description": "Define os Rubis para 999 ao abrir/atualizar recursos.",
-      "description_en": "Sets Rubies to 999 when viewing or updating resources."
+      "description": "",
+      "description_en": ""
     },
     {
       "id": "edit_wraithstones",
@@ -222,8 +222,8 @@
       "enabled": false,
       "category": "Economia",
       "category_en": "Economy",
-      "description": "Define as Wraithstones para 999 ao abrir/atualizar recursos.",
-      "description_en": "Sets Wraithstones to 999 when viewing or updating resources."
+      "description": "",
+      "description_en": ""
     },
     {
       "id": "chain_spear_inf_dash",
@@ -234,8 +234,8 @@
       "enabled": false,
       "category": "DLC Revelations",
       "category_en": "Revelations DLC",
-      "description": "Mantém as cargas de Dash da Lança-Corrente sempre cheias.",
-      "description_en": "Keeps Chain Spear dash charges always full."
+      "description": "",
+      "description_en": ""
     },
     {
       "id": "chain_spear_inf_charge",
@@ -246,8 +246,8 @@
       "enabled": false,
       "category": "DLC Revelations",
       "category_en": "Revelations DLC",
-      "description": "Mantém a barra de carga da Lança-Corrente sempre em 999.0.",
-      "description_en": "Keeps the Chain Spear charge bar locked at 999.0."
+      "description": "",
+      "description_en": ""
     },
     {
       "id": "chain_spear_no_slash_cd",
@@ -258,8 +258,8 @@
       "enabled": false,
       "category": "DLC Revelations",
       "category_en": "Revelations DLC",
-      "description": "Remove o tempo de recarga entre golpes da Lança-Corrente.",
-      "description_en": "Removes the cooldown between Chain Spear slashes."
+      "description": "",
+      "description_en": ""
     },
     {
       "id": "edit_platinum",
@@ -270,8 +270,8 @@
       "enabled": false,
       "category": "DLC Revelations",
       "category_en": "Revelations DLC",
-      "description": "Define a Platina para 999 ao abrir/atualizar recursos.",
-      "description_en": "Sets Platinum to 999 when viewing or updating resources."
+      "description": "",
+      "description_en": ""
     },
     {
       "id": "edit_leader_shards",
@@ -282,8 +282,8 @@
       "enabled": false,
       "category": "DLC Revelations",
       "category_en": "Revelations DLC",
-      "description": "Define os Fragmentos de Essência de Líder para 999 ao abrir/atualizar recursos.",
-      "description_en": "Sets Leader Essence Shards to 999 when viewing or updating resources."
+      "description": "",
+      "description_en": ""
     }
   ],
   "ea_offer_id": null,
@@ -292,6 +292,6 @@
     "steam",
     "xbox"
   ],
-  "metadata_version": 6,
-  "updated_at": "2026-12-25T20:30:00.000Z"
+  "metadata_version": 7,
+  "updated_at": "2026-12-26T11:48:13.649Z"
 }
