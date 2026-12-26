@@ -21,8 +21,8 @@
       "enabled": false,
       "category": "Jogador",
       "category_en": "Player",
-      "description": "Mantém o HP do jogador sempre em 100%.",
-      "description_en": "Keeps player HP locked at 100%."
+      "description": "",
+      "description_en": ""
     },
     {
       "id": "god_mode",
@@ -33,8 +33,8 @@
       "enabled": false,
       "category": "Jogador",
       "category_en": "Player",
-      "description": "Ignora golpes e anula qualquer dano recebido pelo jogador.",
-      "description_en": "Ignores hits and nullifies any incoming damage."
+      "description": "",
+      "description_en": ""
     },
     {
       "id": "edit_max_health",
@@ -50,8 +50,8 @@
       "actionText_en": "Apply",
       "category": "Jogador",
       "category_en": "Player",
-      "description": "Define a vida máxima do personagem (0 = desativado).",
-      "description_en": "Sets character maximum health (0 = off)."
+      "description": "",
+      "description_en": ""
     },
     {
       "id": "inf_dashes",
@@ -62,8 +62,8 @@
       "enabled": false,
       "category": "Movimentação",
       "category_en": "Movement",
-      "description": "Permite usar Dash no chão infinitamente sem recarga.",
-      "description_en": "Allows infinite ground dashes with no cooldown."
+      "description": "",
+      "description_en": ""
     },
     {
       "id": "inf_air_dashes",
@@ -74,8 +74,8 @@
       "enabled": false,
       "category": "Movimentação",
       "category_en": "Movement",
-      "description": "Permite usar Dash no ar infinitamente sem tocar o chão.",
-      "description_en": "Allows infinite air dashes without touching the ground."
+      "description": "",
+      "description_en": ""
     },
     {
       "id": "inf_power",
@@ -86,8 +86,8 @@
       "enabled": false,
       "category": "Jogador",
       "category_en": "Player",
-      "description": "Mantém a barra de poder sempre no máximo.",
-      "description_en": "Keeps the power bar always at maximum."
+      "description": "",
+      "description_en": ""
     },
     {
       "id": "inf_stun_duration",
@@ -98,8 +98,8 @@
       "enabled": false,
       "category": "Combate",
       "category_en": "Combat",
-      "description": "Impede que a barra de atordoamento dos inimigos diminua.",
-      "description_en": "Prevents enemy stun duration from decreasing."
+      "description": "",
+      "description_en": ""
     },
     {
       "id": "one_hit_kill",
@@ -110,8 +110,8 @@
       "enabled": false,
       "category": "Combate",
       "category_en": "Combat",
-      "description": "Elimina qualquer inimigo ou chefe instantaneamente com 1 golpe.",
-      "description_en": "Eliminates any enemy or boss instantly in 1 hit."
+      "description": "",
+      "description_en": ""
     },
     {
       "id": "one_hit_stun",
@@ -122,8 +122,8 @@
       "enabled": false,
       "category": "Combate",
       "category_en": "Combat",
-      "description": "Atordoa qualquer inimigo instantaneamente com 1 golpe.",
-      "description_en": "Stuns any enemy instantly with a single hit."
+      "description": "",
+      "description_en": ""
     },
     {
       "id": "dmg_multiplier",
@@ -138,8 +138,8 @@
       "hotkeyDown": "CTRL+ALT+NUMPAD 8",
       "category": "Combate",
       "category_en": "Combat",
-      "description": "Multiplica o dano causado contra os inimigos (1 = padrão).",
-      "description_en": "Multiplies damage dealt against enemies (1 = default)."
+      "description": "",
+      "description_en": ""
     },
     {
       "id": "def_multiplier",
@@ -154,8 +154,8 @@
       "hotkeyDown": "CTRL+ALT+NUMPAD 9",
       "category": "Combate",
       "category_en": "Combat",
-      "description": "Divide o dano recebido pelo jogador (1 = padrão).",
-      "description_en": "Divides damage taken by the player (1 = default)."
+      "description": "",
+      "description_en": ""
     },
     {
       "id": "falter_multiplier",
@@ -170,8 +170,8 @@
       "hotkeyDown": "CTRL+ALT+NUMPAD 7",
       "category": "Combate",
       "category_en": "Combat",
-      "description": "Multiplica o dano de atordoamento causado aos inimigos (1 = padrão).",
-      "description_en": "Multiplies falter/stun damage dealt to enemies (1 = default)."
+      "description": "",
+      "description_en": ""
     },
     {
       "id": "no_aberrant_req",
@@ -182,8 +182,8 @@
       "enabled": false,
       "category": "Criação e Upgrades",
       "category_en": "Crafting & Upgrades",
-      "description": "Permite fazer upgrades Aberrantes sem possuir os materiais exigidos.",
-      "description_en": "Allows Aberrant upgrades without having the required materials."
+      "description": "",
+      "description_en": ""
     },
     {
       "id": "no_artifact_req",
@@ -194,8 +194,8 @@
       "enabled": false,
       "category": "Criação e Upgrades",
       "category_en": "Crafting & Upgrades",
-      "description": "Permite formar Artefatos sem possuir os recursos exigidos.",
-      "description_en": "Allows Artifact formation without having the required resources."
+      "description": "",
+      "description_en": ""
     },
     {
       "id": "fly_mode",
@@ -206,8 +206,8 @@
       "enabled": false,
       "category": "Movimentação",
       "category_en": "Movement",
-      "description": "Mantém o personagem flutuando no ar na altura atual.",
-      "description_en": "Keeps the character floating in the air at the current height."
+      "description": "",
+      "description_en": ""
     },
     {
       "id": "fly_height_up",
@@ -220,8 +220,8 @@
       "actionText_en": "Fly Up",
       "category": "Movimentação",
       "category_en": "Movement",
-      "description": "Eleva a altura do personagem em +2.5m.",
-      "description_en": "Raises the character height by +2.5m."
+      "description": "",
+      "description_en": ""
     },
     {
       "id": "fly_height_down",
@@ -234,8 +234,8 @@
       "actionText_en": "Fly Down",
       "category": "Movimentação",
       "category_en": "Movement",
-      "description": "Abaixa a altura do personagem em -2.5m.",
-      "description_en": "Lowers the character height by -2.5m."
+      "description": "",
+      "description_en": ""
     },
     {
       "id": "save_location",
@@ -248,8 +248,8 @@
       "actionText_en": "Save",
       "category": "Teleporte",
       "category_en": "Teleport",
-      "description": "Salva as coordenadas atuais do personagem.",
-      "description_en": "Saves the character's current coordinates."
+      "description": "",
+      "description_en": ""
     },
     {
       "id": "tp_saved_location",
@@ -262,8 +262,8 @@
       "actionText_en": "Teleport",
       "category": "Teleporte",
       "category_en": "Teleport",
-      "description": "Teleporta o personagem para as coordenadas salvas.",
-      "description_en": "Teleports the character to the saved coordinates."
+      "description": "",
+      "description_en": ""
     },
     {
       "id": "tp_marker_location",
@@ -276,8 +276,8 @@
       "actionText_en": "Teleport",
       "category": "Teleporte",
       "category_en": "Teleport",
-      "description": "Teleporta o personagem para a localização do marcador ativo.",
-      "description_en": "Teleports the character to the active marker location."
+      "description": "",
+      "description_en": ""
     },
     {
       "id": "edit_source",
@@ -293,8 +293,8 @@
       "actionText_en": "Apply",
       "category": "Recursos",
       "category_en": "Resources",
-      "description": "Define a quantidade de Source ao atualizar o menu.",
-      "description_en": "Sets Source amount when refreshing the menu."
+      "description": "",
+      "description_en": ""
     },
     {
       "id": "source_multiplier",
@@ -309,8 +309,8 @@
       "hotkeyDown": "CTRL+ALT+NUMPAD 2",
       "category": "Recursos",
       "category_en": "Resources",
-      "description": "Multiplica o Source obtido (1 = padrão).",
-      "description_en": "Multiplies Source gained (1 = default)."
+      "description": "",
+      "description_en": ""
     },
     {
       "id": "edit_talent_points",
@@ -326,8 +326,8 @@
       "actionText_en": "Apply",
       "category": "Recursos",
       "category_en": "Resources",
-      "description": "Define os pontos de talento ao atualizar o menu.",
-      "description_en": "Sets Talent Points when refreshing the menu."
+      "description": "",
+      "description_en": ""
     },
     {
       "id": "edit_reset_item",
@@ -343,8 +343,8 @@
       "actionText_en": "Apply",
       "category": "Recursos",
       "category_en": "Resources",
-      "description": "Define a quantidade do item de reset ao atualizar o menu.",
-      "description_en": "Sets Reset Item amount when refreshing the menu."
+      "description": "",
+      "description_en": ""
     },
     {
       "id": "edit_material_amounts",
@@ -360,8 +360,8 @@
       "actionText_en": "Apply",
       "category": "Recursos",
       "category_en": "Resources",
-      "description": "Define a quantidade dos materiais exibidos (0 = desativado).",
-      "description_en": "Sets displayed material amounts (0 = off)."
+      "description": "",
+      "description_en": ""
     },
     {
       "id": "edit_aberrant_amounts",
@@ -377,8 +377,8 @@
       "actionText_en": "Apply",
       "category": "Recursos",
       "category_en": "Resources",
-      "description": "Define a quantidade dos itens aberrantes exibidos (0 = desativado).",
-      "description_en": "Sets displayed aberrant item amounts (0 = off)."
+      "description": "",
+      "description_en": ""
     },
     {
       "id": "edit_artifact_amounts",
@@ -394,8 +394,8 @@
       "actionText_en": "Apply",
       "category": "Recursos",
       "category_en": "Resources",
-      "description": "Define a quantidade dos artefatos exibidos (0 = desativado).",
-      "description_en": "Sets displayed artifact amounts (0 = off)."
+      "description": "",
+      "description_en": ""
     }
   ],
   "ea_offer_id": null,
@@ -404,6 +404,6 @@
     "steam",
     "epic"
   ],
-  "metadata_version": 10,
-  "updated_at": "2026-12-26T08:45:00.000Z"
+  "metadata_version": 11,
+  "updated_at": "2026-12-26T08:50:00.000Z"
 }
