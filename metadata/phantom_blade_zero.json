@@ -17,11 +17,11 @@
       "type": "toggle",
       "name_en": "God Mode",
       "category": "Combate",
-      "description": "Invencibilidade contra golpes e ataques inimigos.",
+      "description": "",
       "hotkey": "NUMPAD 1",
       "name": "Modo Deus",
       "category_en": "Combat",
-      "description_en": "Invincibility against enemy hits and attacks.",
+      "description_en": "",
       "enabled": false
     },
     {
@@ -29,11 +29,11 @@
       "type": "toggle",
       "name_en": "One-Hit Kills",
       "category": "Combate",
-      "description": "Derrota inimigos com apenas um ataque.",
+      "description": "",
       "hotkey": "NUMPAD +",
       "name": "Matar em Um Golpe",
       "category_en": "Combat",
-      "description_en": "Defeat enemies in a single hit.",
+      "description_en": "",
       "enabled": false
     },
     {
@@ -41,11 +41,11 @@
       "type": "toggle",
       "name_en": "One-Hit Break",
       "category": "Combate",
-      "description": "Quebra a postura dos inimigos em um golpe.",
+      "description": "",
       "hotkey": "Ctrl+NUMPAD +",
       "name": "Quebra de Postura Instantânea",
       "category_en": "Combat",
-      "description_en": "Break enemy posture in one hit.",
+      "description_en": "",
       "enabled": false
     },
     {
@@ -53,11 +53,11 @@
       "id": "damage_mult",
       "hotkeyUp": "NUMPAD -",
       "defaultValue": 1,
-      "description_en": "Multiplies damage dealt to enemies.",
+      "description_en": "",
       "category_en": "Combat",
       "name": "Multiplicador de Dano",
       "type": "slider",
-      "description": "Multiplica o dano causado aos inimigos.",
+      "description": "",
       "name_en": "Damage Multiplier",
       "max": 100,
       "hotkeyDown": "Ctrl+NUMPAD -",
@@ -70,11 +70,11 @@
       "id": "defense_mult",
       "hotkeyUp": "NUMPAD /",
       "defaultValue": 1,
-      "description_en": "Reduces damage taken by the player.",
+      "description_en": "",
       "category_en": "Combat",
       "name": "Multiplicador de Defesa",
       "type": "slider",
-      "description": "Reduz o dano recebido pelo jogador.",
+      "description": "",
       "name_en": "Defense Multiplier",
       "max": 100,
       "hotkeyDown": "Ctrl+NUMPAD /",
@@ -87,11 +87,11 @@
       "id": "break_mult",
       "hotkeyUp": "NUMPAD *",
       "defaultValue": 1,
-      "description_en": "Multiplies posture break damage dealt.",
+      "description_en": "",
       "category_en": "Combat",
       "name": "Multiplicador de Quebra de Postura",
       "type": "slider",
-      "description": "Multiplica o dano de postura causado aos inimigos.",
+      "description": "",
       "name_en": "Break Multiplier",
       "max": 100,
       "hotkeyDown": "Ctrl+NUMPAD *",
@@ -104,11 +104,11 @@
       "type": "toggle",
       "name_en": "Stealth Mode",
       "category": "Combate",
-      "description": "Impede que os inimigos detectem você.",
+      "description": "",
       "hotkey": "F1",
       "name": "Modo Furtivo",
       "category_en": "Combat",
-      "description_en": "Prevents enemies from detecting you.",
+      "description_en": "",
       "enabled": false
     },
     {
@@ -116,11 +116,11 @@
       "type": "toggle",
       "name_en": "Fast Weapon Swap",
       "category": "Combate",
-      "description": "Remove o tempo de recarga ao trocar de arma.",
+      "description": "",
       "hotkey": "F2",
       "name": "Troca Rápida de Arma (Sem Recarga)",
       "category_en": "Combat",
-      "description_en": "Removes weapon swap cooldown.",
+      "description_en": "",
       "enabled": false
     },
     {
@@ -128,11 +128,11 @@
       "type": "toggle",
       "name_en": "Infinite Health",
       "category": "Jogador",
-      "description": "Mantém sua barra de vida sempre cheia.",
+      "description": "",
       "hotkey": "NUMPAD 2",
       "name": "Vida Ilimitada",
       "category_en": "Player",
-      "description_en": "Keeps your health bar full.",
+      "description_en": "",
       "enabled": false
     },
     {
@@ -140,11 +140,11 @@
       "type": "toggle",
       "name_en": "Infinite Sha-Chi",
       "category": "Jogador",
-      "description": "Mantém sua energia Sha-Chi sempre cheia.",
+      "description": "",
       "hotkey": "NUMPAD 3",
       "name": "Sha-Chi Ilimitado",
       "category_en": "Player",
-      "description_en": "Keeps your Sha-Chi gauge full.",
+      "description_en": "",
       "enabled": false
     },
     {
@@ -152,11 +152,11 @@
       "type": "toggle",
       "name_en": "Infinite Sha-Chi Essence",
       "category": "Jogador",
-      "description": "Mantém a essência Sha-Chi no máximo.",
+      "description": "",
       "hotkey": "NUMPAD 4",
       "name": "Essência Sha-Chi Ilimitada",
       "category_en": "Player",
-      "description_en": "Keeps Sha-Chi Essence maxed out.",
+      "description_en": "",
       "enabled": false
     },
     {
@@ -164,11 +164,11 @@
       "type": "toggle",
       "name_en": "Infinite Remnant Spark",
       "category": "Jogador",
-      "description": "Mantém as cargas de Centelha Remanescente no máximo.",
+      "description": "",
       "hotkey": "NUMPAD 5",
       "name": "Centelha Remanescente Ilimitada",
       "category_en": "Player",
-      "description_en": "Keeps Remnant Spark charges full.",
+      "description_en": "",
       "enabled": false
     },
     {
@@ -179,11 +179,11 @@
       "category_en": "Player",
       "name": "Taxa de Consumo de Sha-Chi",
       "type": "slider",
-      "description": "Ajusta a velocidade de consumo de Sha-Chi (menor = gasta menos).",
+      "description": "",
       "name_en": "Sha-Chi Consumption Rate",
       "max": 10,
       "min": 0.1,
-      "description_en": "Adjusts Sha-Chi consumption rate.",
+      "description_en": "",
       "value": 1
     },
     {
@@ -194,11 +194,11 @@
       "category_en": "Player",
       "name": "Taxa de Ganho de Essência Sha-Chi",
       "type": "slider",
-      "description": "Multiplica o ganho de Essência Sha-Chi.",
+      "description": "",
       "name_en": "Sha-Chi Essence Gain Rate",
       "max": 50,
       "min": 1,
-      "description_en": "Multiplies Sha-Chi Essence gain.",
+      "description_en": "",
       "value": 1
     },
     {
@@ -209,11 +209,11 @@
       "category_en": "Player",
       "name": "Multiplicador de Poeira Remanescente",
       "type": "slider",
-      "description": "Multiplica a Poeira Remanescente obtida.",
+      "description": "",
       "name_en": "Remnant Dust Multiplier",
       "max": 100,
       "min": 1,
-      "description_en": "Multiplies Remnant Dust gained.",
+      "description_en": "",
       "value": 1
     },
     {
@@ -225,12 +225,12 @@
       "name": "Editar Dias Restantes",
       "type": "action_input",
       "actionText_en": "APPLY",
-      "description": "Define a quantidade de dias restantes do personagem.",
+      "description": "",
       "name_en": "Edit Remaining Days",
       "max": 999,
       "min": 0,
       "category": "Jogador",
-      "description_en": "Sets remaining days counter.",
+      "description_en": "",
       "value": 66
     },
     {
@@ -242,12 +242,12 @@
       "name": "Editar Poeira da Consciência",
       "type": "action_input",
       "actionText_en": "APPLY",
-      "description": "Define a quantidade de Poeira da Consciência.",
+      "description": "",
       "name_en": "Edit Consciousness Dust",
       "max": 99999999,
       "min": 0,
       "category": "Jogador",
-      "description_en": "Sets Consciousness Dust amount.",
+      "description_en": "",
       "value": 99999
     },
     {
@@ -255,11 +255,11 @@
       "type": "toggle",
       "name_en": "Medicines Never Decrease",
       "category": "Itens",
-      "description": "Usar medicamentos não reduz sua quantidade.",
+      "description": "",
       "hotkey": "NUMPAD 6",
       "name": "Medicamentos Nunca Diminuem",
       "category_en": "Items",
-      "description_en": "Using medicines does not consume them.",
+      "description_en": "",
       "enabled": false
     },
     {
@@ -267,11 +267,11 @@
       "type": "toggle",
       "name_en": "Items Never Decrease",
       "category": "Itens",
-      "description": "Itens consumíveis não diminuem ao usar.",
+      "description": "",
       "hotkey": "NUMPAD 7",
       "name": "Itens Nunca Diminuem",
       "category_en": "Items",
-      "description_en": "Consumable items never decrease.",
+      "description_en": "",
       "enabled": false
     },
     {
@@ -279,11 +279,11 @@
       "type": "toggle",
       "name_en": "Shop Items Never Decrease",
       "category": "Itens",
-      "description": "Itens à venda na loja não esgotam ao comprar.",
+      "description": "",
       "hotkey": "NUMPAD 8",
       "name": "Estoque da Loja Nunca Diminui",
       "category_en": "Items",
-      "description_en": "Shop stock never decreases on purchase.",
+      "description_en": "",
       "enabled": false
     },
     {
@@ -291,11 +291,11 @@
       "type": "toggle",
       "name_en": "Ignore Upgrade Requirements",
       "category": "Itens",
-      "description": "Permite melhorar itens e equipamentos sem materiais suficientes.",
+      "description": "",
       "hotkey": "NUMPAD 9",
       "name": "Ignorar Requisitos de Melhoria",
       "category_en": "Items",
-      "description_en": "Allows upgrading without required materials.",
+      "description_en": "",
       "enabled": false
     },
     {
@@ -307,12 +307,12 @@
       "name": "Editar Quantidade do Item Selecionado",
       "type": "action_input",
       "actionText_en": "APPLY",
-      "description": "Selecione o item no inventário e clique em APLICAR.",
+      "description": "",
       "name_en": "Edit Selected Item Amount",
       "max": 9999,
       "min": 1,
       "category": "Itens",
-      "description_en": "Select an item in inventory and click APPLY.",
+      "description_en": "",
       "value": 99
     },
     {
@@ -323,11 +323,11 @@
       "category_en": "Movement",
       "name": "Velocidade de Movimento",
       "type": "slider",
-      "description": "Multiplica a velocidade de corrida/movimento do jogador.",
+      "description": "",
       "name_en": "Move Speed",
       "max": 10,
       "min": 1,
-      "description_en": "Multiplies player movement speed.",
+      "description_en": "",
       "value": 1
     },
     {
@@ -338,11 +338,11 @@
       "category_en": "Movement",
       "name": "Velocidade do Jogador (Animação)",
       "type": "slider",
-      "description": "Altera a velocidade global das ações do jogador.",
+      "description": "",
       "name_en": "Player Speed",
       "max": 10,
       "min": 0.5,
-      "description_en": "Adjusts overall player action speed.",
+      "description_en": "",
       "value": 1
     },
     {
@@ -353,11 +353,11 @@
       "category_en": "Movement",
       "name": "Velocidade da IA / Inimigos",
       "type": "slider",
-      "description": "Deixa inimigos mais lentos ou mais rápidos.",
+      "description": "",
       "name_en": "AI Speed",
       "max": 5,
       "min": 0.1,
-      "description_en": "Slows down or speeds up enemy AI.",
+      "description_en": "",
       "value": 1
     },
     {
@@ -368,11 +368,11 @@
       "category_en": "Movement",
       "name": "Altura do Pulo",
       "type": "slider",
-      "description": "Multiplica a altura do pulo do jogador.",
+      "description": "",
       "name_en": "Jump Height",
       "max": 10,
       "min": 1,
-      "description_en": "Multiplies player jump height.",
+      "description_en": "",
       "value": 1
     },
     {
@@ -383,11 +383,11 @@
       "category_en": "Movement",
       "name": "Multiplicador de Gravidade",
       "type": "slider",
-      "description": "Ajusta a gravidade aplicada ao jogador.",
+      "description": "",
       "name_en": "Gravity",
       "max": 5,
       "min": 0.1,
-      "description_en": "Adjusts player gravity.",
+      "description_en": "",
       "value": 1
     },
     {
@@ -398,11 +398,11 @@
       "category_en": "Movement",
       "name": "Campo de Visão (FOV)",
       "type": "slider",
-      "description": "Define o FOV da câmera (0 = padrão do jogo).",
+      "description": "",
       "name_en": "Field of View (FOV)",
       "max": 140,
       "min": 0,
-      "description_en": "Sets camera FOV (0 = game default).",
+      "description_en": "",
       "value": 0
     },
     {
@@ -410,11 +410,11 @@
       "type": "toggle",
       "name_en": "Fly Mode",
       "category": "Movimento",
-      "description": "Permite voar pelo mapa sem cair.",
+      "description": "",
       "hotkey": "F3",
       "name": "Modo Voar",
       "category_en": "Movement",
-      "description_en": "Allows flying freely.",
+      "description_en": "",
       "enabled": false
     },
     {
@@ -427,8 +427,8 @@
       "hotkey": "PageUp",
       "name": "Subir Altura (Voo)",
       "category_en": "Movement",
-      "description": "Move o personagem para cima usando o passo de voo.",
-      "description_en": "Moves character up by fly step.",
+      "description": "",
+      "description_en": "",
       "isAction": true
     },
     {
@@ -441,8 +441,8 @@
       "hotkey": "PageDown",
       "name": "Descer Altura (Voo)",
       "category_en": "Movement",
-      "description": "Move o personagem para baixo usando o passo de voo.",
-      "description_en": "Moves character down by fly step.",
+      "description": "",
+      "description_en": "",
       "isAction": true
     },
     {
@@ -453,11 +453,11 @@
       "category_en": "Movement",
       "name": "Passo de Altura do Voo",
       "type": "slider",
-      "description": "Distância vertical por clique de Subir/Descer.",
+      "description": "",
       "name_en": "Fly Step",
       "max": 1000,
       "min": 50,
-      "description_en": "Vertical distance per Fly Up/Down click.",
+      "description_en": "",
       "value": 150
     },
     {
@@ -470,8 +470,8 @@
       "hotkey": "F5",
       "name": "Salvar Posição",
       "category_en": "Teleport",
-      "description": "Salva a posição atual do jogador.",
-      "description_en": "Saves current player location.",
+      "description": "",
+      "description_en": "",
       "isAction": true
     },
     {
@@ -484,8 +484,8 @@
       "hotkey": "F6",
       "name": "Teleportar para Posição Salva",
       "category_en": "Teleport",
-      "description": "Teleporta para a última posição salva.",
-      "description_en": "Teleports to saved location.",
+      "description": "",
+      "description_en": "",
       "isAction": true
     },
     {
@@ -498,8 +498,8 @@
       "hotkey": "F7",
       "name": "Desfazer Teleporte",
       "category_en": "Teleport",
-      "description": "Retorna para a posição anterior ao teleporte.",
-      "description_en": "Returns to position before teleport.",
+      "description": "",
+      "description_en": "",
       "isAction": true
     },
     {
@@ -512,8 +512,8 @@
       "hotkey": "F8",
       "name": "Descanse em Qualquer Lugar (Menu do Sino)",
       "category_en": "Teleport",
-      "description": "Abre o menu do Sino Melodioso em qualquer lugar.",
-      "description_en": "Opens the Melodious Bell menu anywhere.",
+      "description": "",
+      "description_en": "",
       "isAction": true
     },
     {
@@ -526,8 +526,8 @@
       "hotkey": "F9",
       "name": "Teleportar para Último Sino",
       "category_en": "Teleport",
-      "description": "Teleporta para o Sino ativado mais próximo.",
-      "description_en": "Teleports to the nearest activated Bell.",
+      "description": "",
+      "description_en": "",
       "isAction": true
     }
   ],
@@ -537,6 +537,6 @@
     "steam",
     "epic"
   ],
-  "metadata_version": 3,
-  "updated_at": "2026-12-25T20:30:00.000Z"
+  "metadata_version": 4,
+  "updated_at": "2026-12-26T11:48:13.649Z"
 }
