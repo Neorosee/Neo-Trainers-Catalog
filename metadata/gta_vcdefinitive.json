@@ -17,10 +17,10 @@
       "type": "toggle",
       "enabled": false,
       "category": "Jogador",
-      "description": "Torna o Tommy completamente invencível bloqueando todo dano recebido (tiros, explosões, fogo e quedas), mantendo NPCs vulneráveis normalmente.",
+      "description": "",
       "name_en": "God Mode (Invincible)",
       "category_en": "Player",
-      "description_en": "Makes Tommy completely invincible against all damage while keeping NPCs vulnerable."
+      "description_en": ""
     },
     {
       "id": "super_damage",
@@ -29,10 +29,10 @@
       "type": "toggle",
       "enabled": false,
       "category": "Jogador",
-      "description": "Elimina qualquer inimigo ou NPC com apenas 1 golpe ou tiro (força o dano causado pelo jogador para 2000.0).",
+      "description": "",
       "name_en": "Super Damage (One Hit Kill)",
       "category_en": "Player",
-      "description_en": "Eliminates any enemy or NPC in 1 hit or shot."
+      "description_en": ""
     },
     {
       "id": "inf_health",
@@ -41,10 +41,10 @@
       "type": "toggle",
       "enabled": false,
       "category": "Jogador",
-      "description": "Mantém a vida do jogador sempre no máximo (22222.0) de forma independente.",
+      "description": "",
       "name_en": "Infinite Health",
       "category_en": "Player",
-      "description_en": "Keeps player health locked at maximum (22222.0)."
+      "description_en": ""
     },
     {
       "id": "inf_armor",
@@ -53,10 +53,10 @@
       "type": "toggle",
       "enabled": false,
       "category": "Jogador",
-      "description": "Mantém o colete do jogador sempre no máximo (223.0) de forma independente.",
+      "description": "",
       "name_en": "Infinite Armor",
       "category_en": "Player",
-      "description_en": "Keeps player armor locked at maximum (223.0)."
+      "description_en": ""
     },
     {
       "id": "inf_stamina",
@@ -65,10 +65,10 @@
       "type": "toggle",
       "enabled": false,
       "category": "Jogador",
-      "description": "Impede a redução da stamina ao correr para correr sem se cansar.",
+      "description": "",
       "name_en": "Infinite Stamina",
       "category_en": "Player",
-      "description_en": "Prevents stamina drain so you can sprint endlessly."
+      "description_en": ""
     },
     {
       "id": "set_money",
@@ -82,10 +82,10 @@
       "max": 99999999,
       "step": 1,
       "category": "Economia",
-      "description": "Define o dinheiro desejado sem congelar o valor. Digite a quantia e clique em APPLY ou pressione NUMPAD 3; depois disso você pode ganhar e gastar dinheiro normalmente no jogo.",
+      "description": "",
       "name_en": "Set Money",
       "category_en": "Economy",
-      "description_en": "Sets desired money without freezing it. Enter amount and click APPLY or press NUMPAD 3."
+      "description_en": ""
     },
     {
       "id": "inf_ammo",
@@ -94,10 +94,10 @@
       "type": "toggle",
       "enabled": false,
       "category": "Armas",
-      "description": "Mantém o pente (100) e a reserva (1099) de munição sempre cheios ao atirar.",
+      "description": "",
       "name_en": "Infinite Ammo",
       "category_en": "Weapons",
-      "description_en": "Keeps magazine (100) and reserve ammo (1099) always full when firing."
+      "description_en": ""
     },
     {
       "id": "give_thugstools",
@@ -106,10 +106,10 @@
       "type": "action",
       "actionText": "DAR",
       "category": "Armas",
-      "description": "Entrega o conjunto de armas THUGSTOOLS (Soco Inglês, Taco, Molotov, Colt .45, Tec-9, Ruger, Escopeta, Sniper e Lança-chamas).",
+      "description": "",
       "name_en": "Weapon Set: THUGSTOOLS",
       "category_en": "Weapons",
-      "description_en": "Grants the THUGSTOOLS weapon set."
+      "description_en": ""
     },
     {
       "id": "give_professionaltools",
@@ -118,10 +118,10 @@
       "type": "action",
       "actionText": "DAR",
       "category": "Armas",
-      "description": "Entrega o conjunto de armas PROFESSIONALTOOLS (Katana, Granadas Remotas, Python .357, MP5, M4, Stubby, Sniper Laser e RPG).",
+      "description": "",
       "name_en": "Weapon Set: PROFESSIONALTOOLS",
       "category_en": "Weapons",
-      "description_en": "Grants the PROFESSIONALTOOLS weapon set."
+      "description_en": ""
     },
     {
       "id": "give_nuttertools",
@@ -130,10 +130,10 @@
       "type": "action",
       "actionText": "DAR",
       "category": "Armas",
-      "description": "Entrega o conjunto de armas NUTTERTOOLS (Motosserra, Granada, Python .357, MP5, M4, SPAS-12, Sniper Laser e Minigun).",
+      "description": "",
       "name_en": "Weapon Set: NUTTERTOOLS",
       "category_en": "Weapons",
-      "description_en": "Grants the NUTTERTOOLS weapon set."
+      "description_en": ""
     },
     {
       "id": "freeze_clock",
@@ -142,10 +142,10 @@
       "type": "toggle",
       "enabled": false,
       "category": "Mundo",
-      "description": "Congela o relógio do jogo no horário atual para missões ou exploração sem o tempo passar.",
+      "description": "",
       "name_en": "Freeze Game Clock",
       "category_en": "World",
-      "description_en": "Freezes the in-game clock at the current time."
+      "description_en": ""
     },
     {
       "id": "wanted_level",
@@ -160,10 +160,10 @@
       "max": 6,
       "step": 1,
       "category": "Mundo",
-      "description": "Defina de -1 a 6 (-1 = Modo Padrão do Jogo/IA Livre, 0 = Nunca Procurado, 1 a 6 = Travar Estrelas).",
+      "description": "",
       "name_en": "Wanted Level (Stars)",
       "category_en": "World",
-      "description_en": "Set from -1 to 6 (-1 = Game Default, 0 = Never Wanted, 1–6 = Lock Stars)."
+      "description_en": ""
     },
     {
       "id": "freeze_rampage_timer",
@@ -172,10 +172,10 @@
       "type": "toggle",
       "enabled": false,
       "category": "Missões",
-      "description": "Congela o cronômetro durante desafios Rampage e missões cronometradas.",
+      "description": "",
       "name_en": "Freeze Rampage / Challenge Timer",
       "category_en": "Missions",
-      "description_en": "Freezes the timer during Rampage challenges and timed missions."
+      "description_en": ""
     },
     {
       "id": "repair_vehicle",
@@ -184,10 +184,10 @@
       "type": "action",
       "actionText": "REPARAR",
       "category": "Veículos",
-      "description": "Restaura a vida do veículo atual para 1000 e conserta portas, vidros e lataria danificada.",
+      "description": "",
       "name_en": "Repair Vehicle",
       "category_en": "Vehicles",
-      "description_en": "Restores current vehicle health to 1000 and repairs all damage."
+      "description_en": ""
     },
     {
       "id": "no_fall_bike",
@@ -196,10 +196,10 @@
       "type": "toggle",
       "enabled": false,
       "category": "Veículos",
-      "description": "Impede que o jogador seja arremessado da moto em colisões (NPCs continuam caindo normalmente).",
+      "description": "",
       "name_en": "Can't Fall Off Bike",
       "category_en": "Vehicles",
-      "description_en": "Prevents the player from being knocked off motorcycles on impact."
+      "description_en": ""
     },
     {
       "id": "vehicle_color",
@@ -250,10 +250,10 @@
         "#F4F4F5"
       ],
       "category": "Veículos",
-      "description": "Altera a cor primária e secundária do veículo atual com nomes pré-definidos.",
+      "description": "",
       "name_en": "Vehicle Color",
       "category_en": "Vehicles",
-      "description_en": "Changes the primary and secondary colors of the current vehicle."
+      "description_en": ""
     },
     {
       "id": "spawn_vehicle",
@@ -376,10 +376,10 @@
         "POLICE CHEETAH (236)"
       ],
       "category": "Veículos",
-      "description": "Selecione o veículo na lista e clique em SPAWN (ou pressione F3) para gerá-lo na sua frente.",
+      "description": "",
       "name_en": "Spawn Vehicle",
       "category_en": "Vehicles",
-      "description_en": "Select a vehicle from the list and click SPAWN (or press F3) to spawn it in front of you."
+      "description_en": ""
     }
   ],
   "ea_offer_id": null,
@@ -388,8 +388,8 @@
     "steam",
     "epic"
   ],
-  "metadata_version": 20,
-  "updated_at": "2026-12-25T20:30:00.000Z",
+  "metadata_version": 21,
+  "updated_at": "2026-12-26T11:48:13.649Z",
   "poster_url": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1546990/library_600x900_2x.jpg",
   "banner_url": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1546990/library_hero_2x.jpg"
 }
