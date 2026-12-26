@@ -21,8 +21,8 @@
       "enabled": false,
       "category": "Jogador",
       "category_en": "Player",
-      "description": "Mantém a vida do Deacon sempre no máximo (9999.0).",
-      "description_en": "Keeps Deacon's health locked at maximum (9999.0)."
+      "description": "",
+      "description_en": ""
     },
     {
       "id": "god_mode",
@@ -33,8 +33,8 @@
       "enabled": false,
       "category": "Jogador",
       "category_en": "Player",
-      "description": "Impede que o jogador receba dano de qualquer ataque ou queda.",
-      "description_en": "Prevents the player from taking damage from any attack or fall."
+      "description": "",
+      "description_en": ""
     },
     {
       "id": "inf_stamina",
@@ -45,8 +45,8 @@
       "enabled": false,
       "category": "Jogador",
       "category_en": "Player",
-      "description": "Mantém a estamina sempre cheia ao correr, esquivar ou atacar.",
-      "description_en": "Keeps stamina always full while sprinting, dodging, or attacking."
+      "description": "",
+      "description_en": ""
     },
     {
       "id": "inf_focus",
@@ -57,8 +57,8 @@
       "enabled": false,
       "category": "Jogador",
       "category_en": "Player",
-      "description": "Mantém a barra de Foco em câmera lenta sempre cheia.",
-      "description_en": "Keeps the slow-motion Focus gauge always full."
+      "description": "",
+      "description_en": ""
     },
     {
       "id": "inf_ammo",
@@ -69,8 +69,8 @@
       "enabled": false,
       "category": "Armas",
       "category_en": "Weapons",
-      "description": "Mantém a munição reserva sempre cheia (99).",
-      "description_en": "Keeps reserve ammo always full (99)."
+      "description": "",
+      "description_en": ""
     },
     {
       "id": "no_reload",
@@ -81,8 +81,8 @@
       "enabled": false,
       "category": "Armas",
       "category_en": "Weapons",
-      "description": "Permite atirar continuamente sem recarregar e acelera a cadência.",
-      "description_en": "Fire continuously without reloading and increases fire rate."
+      "description": "",
+      "description_en": ""
     },
     {
       "id": "super_accuracy",
@@ -93,8 +93,8 @@
       "enabled": false,
       "category": "Armas",
       "category_en": "Weapons",
-      "description": "Zera a dispersão dos disparos para mira perfeita.",
-      "description_en": "Zeroes weapon spread for pinpoint accuracy."
+      "description": "",
+      "description_en": ""
     },
     {
       "id": "no_recoil",
@@ -105,8 +105,8 @@
       "enabled": false,
       "category": "Armas",
       "category_en": "Weapons",
-      "description": "Remove o recuo das armas ao atirar.",
-      "description_en": "Removes weapon recoil when firing."
+      "description": "",
+      "description_en": ""
     },
     {
       "id": "no_weapon_sway",
@@ -117,8 +117,8 @@
       "enabled": false,
       "category": "Armas",
       "category_en": "Weapons",
-      "description": "Remove a oscilação da mira ao apontar.",
-      "description_en": "Removes aim sway while aiming."
+      "description": "",
+      "description_en": ""
     },
     {
       "id": "inf_weapon_durability",
@@ -129,8 +129,8 @@
       "enabled": false,
       "category": "Armas",
       "category_en": "Weapons",
-      "description": "Mantém a durabilidade das armas corpo a corpo sempre em 100%.",
-      "description_en": "Keeps melee weapon durability at 100%."
+      "description": "",
+      "description_en": ""
     },
     {
       "id": "inf_weapon_mod_durability",
@@ -141,8 +141,8 @@
       "enabled": false,
       "category": "Armas",
       "category_en": "Weapons",
-      "description": "Impede o desgaste de silenciadores e mods acoplados.",
-      "description_en": "Prevents suppressors and weapon mods from degrading."
+      "description": "",
+      "description_en": ""
     },
     {
       "id": "one_hit_kill",
@@ -153,8 +153,8 @@
       "enabled": false,
       "category": "Combate",
       "category_en": "Combat",
-      "description": "Elimina qualquer inimigo ou frenético com um único golpe ou tiro.",
-      "description_en": "Eliminates any enemy or Freaker with a single hit or shot."
+      "description": "",
+      "description_en": ""
     },
     {
       "id": "damage_multiplier",
@@ -168,8 +168,8 @@
       "step": 1,
       "category": "Combate",
       "category_en": "Combat",
-      "description": "Multiplica o dano causado aos inimigos (1 = padrão).",
-      "description_en": "Multiplies damage dealt to enemies (1 = default)."
+      "description": "",
+      "description_en": ""
     },
     {
       "id": "stealth_mode",
@@ -180,8 +180,8 @@
       "enabled": false,
       "category": "Combate",
       "category_en": "Combat",
-      "description": "Impede que inimigos e frenéticos detectem você.",
-      "description_en": "Prevents enemies and Freakers from detecting you."
+      "description": "",
+      "description_en": ""
     },
     {
       "id": "bike_inf_health",
@@ -192,8 +192,8 @@
       "enabled": false,
       "category": "Veículo",
       "category_en": "Vehicle",
-      "description": "Impede que a moto sofra danos por colisão ou ataques.",
-      "description_en": "Prevents your bike from taking damage from crashes or attacks."
+      "description": "",
+      "description_en": ""
     },
     {
       "id": "bike_inf_fuel",
@@ -204,8 +204,8 @@
       "enabled": false,
       "category": "Veículo",
       "category_en": "Vehicle",
-      "description": "Impede o consumo de combustível da moto.",
-      "description_en": "Prevents bike fuel consumption."
+      "description": "",
+      "description_en": ""
     },
     {
       "id": "bike_inf_nitro",
@@ -216,8 +216,8 @@
       "enabled": false,
       "category": "Veículo",
       "category_en": "Vehicle",
-      "description": "Mantém o nitro da moto sempre disponível.",
-      "description_en": "Keeps bike nitrous boost always full."
+      "description": "",
+      "description_en": ""
     },
     {
       "id": "inf_scraps",
@@ -228,8 +228,8 @@
       "enabled": false,
       "category": "Criação",
       "category_en": "Crafting",
-      "description": "Mantém a sucata sempre em 100 no inventário.",
-      "description_en": "Keeps Scraps locked at 100 in inventory."
+      "description": "",
+      "description_en": ""
     },
     {
       "id": "unlock_all_recipes",
@@ -240,8 +240,8 @@
       "enabled": false,
       "category": "Criação",
       "category_en": "Crafting",
-      "description": "Libera todas as receitas de criação imediatamente.",
-      "description_en": "Unlocks all crafting recipes immediately."
+      "description": "",
+      "description_en": ""
     },
     {
       "id": "ignore_crafting_req",
@@ -252,8 +252,8 @@
       "enabled": false,
       "category": "Criação",
       "category_en": "Crafting",
-      "description": "Permite criar itens mesmo sem ter os materiais.",
-      "description_en": "Allows crafting items without having the required materials."
+      "description": "",
+      "description_en": ""
     },
     {
       "id": "freeze_daytime",
@@ -264,8 +264,8 @@
       "enabled": false,
       "category": "Mundo",
       "category_en": "World",
-      "description": "Congela a passagem do tempo do dia.",
-      "description_en": "Freezes the time-of-day progression."
+      "description": "",
+      "description_en": ""
     },
     {
       "id": "add_one_hour",
@@ -276,8 +276,8 @@
       "actionText": "+1 Hora",
       "category": "Mundo",
       "category_en": "World",
-      "description": "Avança o relógio do jogo em 1 hora.",
-      "description_en": "Advances the in-game clock by 1 hour."
+      "description": "",
+      "description_en": ""
     },
     {
       "id": "inf_credits",
@@ -288,8 +288,8 @@
       "enabled": false,
       "category": "Economia",
       "category_en": "Economy",
-      "description": "Define os créditos dos acampamentos para 9.999.999.",
-      "description_en": "Sets camp credits to 9,999,999."
+      "description": "",
+      "description_en": ""
     },
     {
       "id": "credits_multiplier",
@@ -303,8 +303,8 @@
       "step": 1,
       "category": "Economia",
       "category_en": "Economy",
-      "description": "Multiplica os créditos ganhos nos acampamentos (1 = padrão).",
-      "description_en": "Multiplies credits earned at camps (1 = default)."
+      "description": "",
+      "description_en": ""
     },
     {
       "id": "max_trust",
@@ -315,8 +315,8 @@
       "enabled": false,
       "category": "Economia",
       "category_en": "Economy",
-      "description": "Eleva a confiança do acampamento ao máximo ao ganhar Trust.",
-      "description_en": "Maxes out camp trust when gaining Trust."
+      "description": "",
+      "description_en": ""
     },
     {
       "id": "trust_multiplier",
@@ -330,8 +330,8 @@
       "step": 1,
       "category": "Economia",
       "category_en": "Economy",
-      "description": "Multiplica a confiança ganha nos acampamentos (1 = padrão).",
-      "description_en": "Multiplies camp trust gained (1 = default)."
+      "description": "",
+      "description_en": ""
     },
     {
       "id": "inf_skill_points",
@@ -342,8 +342,8 @@
       "enabled": false,
       "category": "Evolução",
       "category_en": "Progression",
-      "description": "Mantém 99 pontos de habilidade disponíveis.",
-      "description_en": "Keeps 99 skill points available."
+      "description": "",
+      "description_en": ""
     },
     {
       "id": "exp_multiplier",
@@ -359,8 +359,8 @@
       "hotkeyDown": "Ctrl+F2",
       "category": "Evolução",
       "category_en": "Progression",
-      "description": "Multiplica a experiência (XP) recebida pelo jogador (1.0 padrão).",
-      "description_en": "Multiplies XP earned by the player (1.0 = default)."
+      "description": "",
+      "description_en": ""
     },
     {
       "id": "player_speed",
@@ -374,8 +374,8 @@
       "step": 0.5,
       "category": "Movimentação",
       "category_en": "Movement",
-      "description": "Multiplica a velocidade de movimento do Deacon (1.0 = padrão).",
-      "description_en": "Multiplies Deacon's movement speed (1.0 = default)."
+      "description": "",
+      "description_en": ""
     },
     {
       "id": "chal_inf_credits",
@@ -386,8 +386,8 @@
       "enabled": false,
       "category": "Desafios",
       "category_en": "Challenge Mode",
-      "description": "Define os créditos do Modo Desafio para 666.666.",
-      "description_en": "Sets Challenge Mode credits to 666,666."
+      "description": "",
+      "description_en": ""
     },
     {
       "id": "chal_max_rep",
@@ -398,8 +398,8 @@
       "enabled": false,
       "category": "Desafios",
       "category_en": "Challenge Mode",
-      "description": "Define a reputação do Modo Desafio para o nível máximo.",
-      "description_en": "Sets Challenge Mode reputation to maximum level."
+      "description": "",
+      "description_en": ""
     },
     {
       "id": "chal_freeze_timer",
@@ -410,8 +410,8 @@
       "enabled": false,
       "category": "Desafios",
       "category_en": "Challenge Mode",
-      "description": "Trava o cronômetro durante os desafios.",
-      "description_en": "Freezes the timer during Challenge Mode."
+      "description": "",
+      "description_en": ""
     },
     {
       "id": "chal_max_score",
@@ -422,8 +422,8 @@
       "enabled": false,
       "category": "Desafios",
       "category_en": "Challenge Mode",
-      "description": "Define a pontuação do desafio para o máximo (99.999.999).",
-      "description_en": "Sets Challenge Mode score to maximum (99,999,999)."
+      "description": "",
+      "description_en": ""
     }
   ],
   "ea_offer_id": null,
@@ -432,6 +432,6 @@
     "steam",
     "epic"
   ],
-  "metadata_version": 10,
-  "updated_at": "2026-12-25T20:30:00.000Z"
+  "metadata_version": 11,
+  "updated_at": "2026-12-26T11:48:13.649Z"
 }
