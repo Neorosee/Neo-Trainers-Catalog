@@ -38,15 +38,20 @@
     },
     {
       "id": "edit_max_health",
-      "name": "Vida Máxima (9999)",
-      "name_en": "Edit Max Health (9999)",
+      "name": "Definir Vida Máxima",
+      "name_en": "Edit Max Health",
       "hotkey": "NUMPAD 3",
-      "type": "toggle",
+      "type": "action_input",
+      "value": 9999,
+      "min": 0,
+      "max": 999999,
       "enabled": false,
+      "actionText": "Aplicar",
+      "actionText_en": "Apply",
       "category": "Jogador",
       "category_en": "Player",
-      "description": "Define a vida máxima do personagem para 9999.",
-      "description_en": "Sets character maximum health to 9999."
+      "description": "Define a vida máxima do personagem (0 = desativado).",
+      "description_en": "Sets character maximum health (0 = off)."
     },
     {
       "id": "inf_dashes",
@@ -343,39 +348,54 @@
     },
     {
       "id": "edit_material_amounts",
-      "name": "Materiais em 9999",
-      "name_en": "Edit Material Amounts (9999)",
+      "name": "Editar Quantidade de Materiais",
+      "name_en": "Edit Material Amounts",
       "hotkey": "CTRL+NUMPAD 5",
-      "type": "toggle",
+      "type": "action_input",
+      "value": 999,
+      "min": 0,
+      "max": 999999,
       "enabled": false,
+      "actionText": "Aplicar",
+      "actionText_en": "Apply",
       "category": "Recursos",
       "category_en": "Resources",
-      "description": "Define todos os materiais exibidos para 9999.",
-      "description_en": "Sets all displayed material amounts to 9999."
+      "description": "Define a quantidade dos materiais exibidos (0 = desativado).",
+      "description_en": "Sets displayed material amounts (0 = off)."
     },
     {
       "id": "edit_aberrant_amounts",
-      "name": "Itens Aberrantes em 999",
-      "name_en": "Edit Aberrant Item Amounts (999)",
+      "name": "Editar Itens Aberrantes",
+      "name_en": "Edit Aberrant Item Amounts",
       "hotkey": "CTRL+NUMPAD 6",
-      "type": "toggle",
+      "type": "action_input",
+      "value": 999,
+      "min": 0,
+      "max": 999999,
       "enabled": false,
+      "actionText": "Aplicar",
+      "actionText_en": "Apply",
       "category": "Recursos",
       "category_en": "Resources",
-      "description": "Define todos os itens aberrantes exibidos para 999.",
-      "description_en": "Sets all displayed aberrant item amounts to 999."
+      "description": "Define a quantidade dos itens aberrantes exibidos (0 = desativado).",
+      "description_en": "Sets displayed aberrant item amounts (0 = off)."
     },
     {
       "id": "edit_artifact_amounts",
-      "name": "Artefatos em 999",
-      "name_en": "Edit Artifact Amounts (999)",
+      "name": "Editar Quantidade de Artefatos",
+      "name_en": "Edit Artifact Amounts",
       "hotkey": "CTRL+NUMPAD 7",
-      "type": "toggle",
+      "type": "action_input",
+      "value": 999,
+      "min": 0,
+      "max": 999999,
       "enabled": false,
+      "actionText": "Aplicar",
+      "actionText_en": "Apply",
       "category": "Recursos",
       "category_en": "Resources",
-      "description": "Define todos os artefatos exibidos para 999.",
-      "description_en": "Sets all displayed artifact amounts to 999."
+      "description": "Define a quantidade dos artefatos exibidos (0 = desativado).",
+      "description_en": "Sets displayed artifact amounts (0 = off)."
     }
   ],
   "ea_offer_id": null,
@@ -384,6 +404,6 @@
     "steam",
     "epic"
   ],
-  "metadata_version": 9,
-  "updated_at": "2026-12-26T08:40:00.000Z"
+  "metadata_version": 10,
+  "updated_at": "2026-12-26T08:45:00.000Z"
 }
