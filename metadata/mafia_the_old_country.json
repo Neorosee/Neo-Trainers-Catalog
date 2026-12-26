@@ -21,8 +21,8 @@
       "enabled": false,
       "category": "Jogador",
       "category_en": "Player",
-      "description": "Mantém a vida do jogador sempre no máximo.",
-      "description_en": "Keeps player health locked at maximum."
+      "description": "",
+      "description_en": ""
     },
     {
       "id": "inf_ammo",
@@ -33,8 +33,8 @@
       "enabled": false,
       "category": "Armas",
       "category_en": "Weapons",
-      "description": "Impede o consumo de munição.",
-      "description_en": "Prevents ammo consumption."
+      "description": "",
+      "description_en": ""
     },
     {
       "id": "no_reload",
@@ -45,8 +45,8 @@
       "enabled": false,
       "category": "Armas",
       "category_en": "Weapons",
-      "description": "Permite atirar continuamente sem recarregar.",
-      "description_en": "Allows firing continuously without reloading."
+      "description": "",
+      "description_en": ""
     },
     {
       "id": "inf_bandages",
@@ -57,8 +57,8 @@
       "enabled": false,
       "category": "Jogador",
       "category_en": "Player",
-      "description": "Mantém a quantidade de bandagens sempre em 9.",
-      "description_en": "Keeps bandage count locked at 9."
+      "description": "",
+      "description_en": ""
     },
     {
       "id": "inf_whetstones",
@@ -69,8 +69,8 @@
       "enabled": false,
       "category": "Armas",
       "category_en": "Weapons",
-      "description": "Mantém a quantidade de pedras de amolar sempre em 9.",
-      "description_en": "Keeps whetstone count locked at 9."
+      "description": "",
+      "description_en": ""
     },
     {
       "id": "inf_knife",
@@ -81,8 +81,8 @@
       "enabled": false,
       "category": "Armas",
       "category_en": "Weapons",
-      "description": "Mantém a durabilidade da faca sempre no máximo.",
-      "description_en": "Keeps knife durability always at maximum."
+      "description": "",
+      "description_en": ""
     },
     {
       "id": "horse_spur",
@@ -93,8 +93,8 @@
       "enabled": false,
       "category": "Cavalo",
       "category_en": "Horse",
-      "description": "Recarrega instantaneamente o impulso do cavalo.",
-      "description_en": "Instantly refills horse stamina/spur."
+      "description": "",
+      "description_en": ""
     },
     {
       "id": "stealth_mode",
@@ -105,8 +105,8 @@
       "enabled": false,
       "category": "Jogador",
       "category_en": "Player",
-      "description": "Impede que inimigos detectem o jogador.",
-      "description_en": "Prevents enemies from detecting the player."
+      "description": "",
+      "description_en": ""
     },
     {
       "id": "duel_super_dodge",
@@ -117,8 +117,8 @@
       "enabled": false,
       "category": "Duelo",
       "category_en": "Duel",
-      "description": "Facilita e amplia a janela de esquiva nos duelos.",
-      "description_en": "Widens and simplifies the dodge window in duels."
+      "description": "",
+      "description_en": ""
     },
     {
       "id": "duel_one_hit_kill",
@@ -129,8 +129,8 @@
       "enabled": false,
       "category": "Duelo",
       "category_en": "Duel",
-      "description": "Aplica dano máximo para derrotar inimigos em duelos com 1 golpe.",
-      "description_en": "Applies maximum damage to defeat duel opponents in 1 hit."
+      "description": "",
+      "description_en": ""
     },
     {
       "id": "duel_damage_multiplier",
@@ -144,8 +144,8 @@
       "step": 0.5,
       "category": "Duelo",
       "category_en": "Duel",
-      "description": "Multiplica o dano causado nos duelos.",
-      "description_en": "Multiplies damage dealt in duels."
+      "description": "",
+      "description_en": ""
     },
     {
       "id": "defense_multiplier",
@@ -159,8 +159,8 @@
       "step": 0.5,
       "category": "Duelo",
       "category_en": "Duel",
-      "description": "Reduz o dano recebido nos duelos dividindo pelo multiplicador.",
-      "description_en": "Reduces incoming duel damage by dividing by the multiplier."
+      "description": "",
+      "description_en": ""
     },
     {
       "id": "edit_dinari",
@@ -177,8 +177,8 @@
       "step": 1000,
       "category": "Inventário",
       "category_en": "Inventory",
-      "description": "Define a quantidade de Dinari.",
-      "description_en": "Sets Dinari amount."
+      "description": "",
+      "description_en": ""
     },
     {
       "id": "edit_trinacria",
@@ -195,8 +195,8 @@
       "step": 10,
       "category": "Inventário",
       "category_en": "Inventory",
-      "description": "Define a quantidade de Trinacria.",
-      "description_en": "Sets Trinacria amount."
+      "description": "",
+      "description_en": ""
     },
     {
       "id": "movement_speed",
@@ -211,8 +211,8 @@
       "hotkeyUp": "Ctrl+NUMPAD 3",
       "category": "Jogador",
       "category_en": "Player",
-      "description": "Multiplica a velocidade de movimento do jogador (1.0 = padrão).",
-      "description_en": "Multiplies player movement speed (1.0 = default)."
+      "description": "",
+      "description_en": ""
     },
     {
       "id": "game_speed",
@@ -227,8 +227,8 @@
       "hotkeyUp": "Ctrl+NUMPAD 4",
       "category": "Mundo",
       "category_en": "World",
-      "description": "Altera a velocidade global do jogo (1.0 = padrão).",
-      "description_en": "Adjusts global game speed (1.0 = default)."
+      "description": "",
+      "description_en": ""
     },
     {
       "id": "save_location",
@@ -238,8 +238,8 @@
       "type": "action",
       "category": "Teleporte",
       "category_en": "Teleport",
-      "description": "Salva as coordenadas atuais do jogador.",
-      "description_en": "Saves the player's current coordinates."
+      "description": "",
+      "description_en": ""
     },
     {
       "id": "teleport",
@@ -249,8 +249,8 @@
       "type": "action",
       "category": "Teleporte",
       "category_en": "Teleport",
-      "description": "Teleporta o jogador para a posição salva.",
-      "description_en": "Teleports the player to the saved position."
+      "description": "",
+      "description_en": ""
     },
     {
       "id": "undo_teleport",
@@ -260,8 +260,8 @@
       "type": "action",
       "category": "Teleporte",
       "category_en": "Teleport",
-      "description": "Retorna o jogador para a posição anterior ao teleporte.",
-      "description_en": "Returns the player to the previous position before teleporting."
+      "description": "",
+      "description_en": ""
     }
   ],
   "ea_offer_id": null,
@@ -270,6 +270,6 @@
     "steam",
     "epic"
   ],
-  "metadata_version": 3,
-  "updated_at": "2026-12-25T20:30:00.000Z"
+  "metadata_version": 4,
+  "updated_at": "2026-12-26T11:48:13.649Z"
 }
