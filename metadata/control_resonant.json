@@ -167,6 +167,112 @@
       "category_en": "Combat",
       "description": "Multiplica o dano de atordoamento causado aos inimigos (1 = padrão).",
       "description_en": "Multiplies falter/stun damage dealt to enemies (1 = default)."
+    },
+    {
+      "id": "no_aberrant_req",
+      "name": "Sem Requisito de Upgrade Aberrante",
+      "name_en": "No Aberrant Upgrade Requirement",
+      "hotkey": "ALT+NUMPAD 1",
+      "type": "toggle",
+      "enabled": false,
+      "category": "Criação e Upgrades",
+      "category_en": "Crafting & Upgrades",
+      "description": "Permite fazer upgrades Aberrantes sem possuir os materiais exigidos.",
+      "description_en": "Allows Aberrant upgrades without having the required materials."
+    },
+    {
+      "id": "no_artifact_req",
+      "name": "Sem Requisito de Formação de Artefato",
+      "name_en": "No Artifact Formation Requirement",
+      "hotkey": "ALT+NUMPAD 2",
+      "type": "toggle",
+      "enabled": false,
+      "category": "Criação e Upgrades",
+      "category_en": "Crafting & Upgrades",
+      "description": "Permite formar Artefatos sem possuir os recursos exigidos.",
+      "description_en": "Allows Artifact formation without having the required resources."
+    },
+    {
+      "id": "fly_mode",
+      "name": "Modo Voar (Fly Mode)",
+      "name_en": "Fly Mode",
+      "hotkey": "ALT+NUMPAD 3",
+      "type": "toggle",
+      "enabled": false,
+      "category": "Movimentação",
+      "category_en": "Movement",
+      "description": "Mantém o personagem flutuando no ar na altura atual.",
+      "description_en": "Keeps the character floating in the air at the current height."
+    },
+    {
+      "id": "fly_height_up",
+      "name": "Subir Altura (Fly)",
+      "name_en": "Fly Height Up",
+      "hotkey": "ALT+NUMPAD 4",
+      "type": "action",
+      "enabled": false,
+      "actionText": "Subir",
+      "actionText_en": "Fly Up",
+      "category": "Movimentação",
+      "category_en": "Movement",
+      "description": "Eleva a altura do personagem em +2.5m.",
+      "description_en": "Raises the character height by +2.5m."
+    },
+    {
+      "id": "fly_height_down",
+      "name": "Descer Altura (Fly)",
+      "name_en": "Fly Height Down",
+      "hotkey": "ALT+NUMPAD 5",
+      "type": "action",
+      "enabled": false,
+      "actionText": "Descer",
+      "actionText_en": "Fly Down",
+      "category": "Movimentação",
+      "category_en": "Movement",
+      "description": "Abaixa a altura do personagem em -2.5m.",
+      "description_en": "Lowers the character height by -2.5m."
+    },
+    {
+      "id": "save_location",
+      "name": "Salvar Localização",
+      "name_en": "Save Location",
+      "hotkey": "ALT+NUMPAD /",
+      "type": "action",
+      "enabled": false,
+      "actionText": "Salvar",
+      "actionText_en": "Save",
+      "category": "Teleporte",
+      "category_en": "Teleport",
+      "description": "Salva as coordenadas atuais do personagem.",
+      "description_en": "Saves the character's current coordinates."
+    },
+    {
+      "id": "tp_saved_location",
+      "name": "Teleportar para Local Salvo",
+      "name_en": "Teleport To Saved Location",
+      "hotkey": "ALT+NUMPAD *",
+      "type": "action",
+      "enabled": false,
+      "actionText": "Teleportar",
+      "actionText_en": "Teleport",
+      "category": "Teleporte",
+      "category_en": "Teleport",
+      "description": "Teleporta o personagem para as coordenadas salvas.",
+      "description_en": "Teleports the character to the saved coordinates."
+    },
+    {
+      "id": "tp_marker_location",
+      "name": "Teleportar para Marcador do Mapa",
+      "name_en": "Teleport To Marker Location",
+      "hotkey": "ALT+NUMPAD -",
+      "type": "action",
+      "enabled": false,
+      "actionText": "Teleportar",
+      "actionText_en": "Teleport",
+      "category": "Teleporte",
+      "category_en": "Teleport",
+      "description": "Teleporta o personagem para a localização do marcador ativo.",
+      "description_en": "Teleports the character to the active marker location."
     }
   ],
   "ea_offer_id": null,
@@ -175,6 +281,6 @@
     "steam",
     "epic"
   ],
-  "metadata_version": 7,
-  "updated_at": "2026-12-26T07:52:00.000Z"
+  "metadata_version": 8,
+  "updated_at": "2026-12-26T08:25:00.000Z"
 }
