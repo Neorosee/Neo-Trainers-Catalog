@@ -17,7 +17,7 @@
   "cheats": [
     {
       "id": "inf_health",
-      "name": "Vida Infinita (Infinite Health)",
+      "name": "Vida Infinita",
       "hotkey": "NUMPAD 1",
       "type": "toggle",
       "enabled": false,
@@ -29,7 +29,7 @@
     },
     {
       "id": "inf_stamina",
-      "name": "Stamina Infinita (Infinite Stamina)",
+      "name": "Stamina Infinita",
       "hotkey": "NUMPAD 2",
       "type": "toggle",
       "enabled": false,
@@ -41,7 +41,7 @@
     },
     {
       "id": "inf_ram",
-      "name": "RAM Infinita (Infinite RAM)",
+      "name": "RAM Infinita",
       "hotkey": "ALT+NUMPAD 1",
       "type": "toggle",
       "enabled": false,
@@ -53,7 +53,7 @@
     },
     {
       "id": "super_accuracy",
-      "name": "Super Precisão (Super Accuracy)",
+      "name": "Super Precisão",
       "hotkey": "NUMPAD 8",
       "type": "toggle",
       "enabled": false,
@@ -65,7 +65,7 @@
     },
     {
       "id": "no_recoil",
-      "name": "Sem Recuo (No Recoil)",
+      "name": "Sem Recuo",
       "hotkey": "NUMPAD 9",
       "type": "toggle",
       "enabled": false,
@@ -77,7 +77,7 @@
     },
     {
       "id": "stealth_mode",
-      "name": "Modo Furtivo (Stealth Mode)",
+      "name": "Modo Furtivo",
       "hotkey": "NUMPAD -",
       "type": "toggle",
       "enabled": false,
