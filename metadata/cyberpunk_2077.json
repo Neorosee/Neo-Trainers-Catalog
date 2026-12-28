@@ -1,0 +1,91 @@
+{
+  "id": "cyberpunk_2077",
+  "title": "Cyberpunk 2077",
+  "steam_appid": 1091500,
+  "process_name": "Cyberpunk2077.exe",
+  "version": "1.0.0",
+  "cover_url": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1091500/library_600x900_2x.jpg",
+  "poster_url": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1091500/library_600x900_2x.jpg",
+  "banner_url": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1091500/library_hero_2x.jpg",
+  "header_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1091500/e9047d8ec47ae3d94bb8b464fb0fc9e9972b4ac7/header.jpg?t=1794474878",
+  "dll_url": "https://api.github.com/repos/Neorosee/Neo-Trainers-DLLS/releases/tags/V1.0.0",
+  "dll_asset_name": "Cyberpunk2077Mod.dll",
+  "sha256": "bypass",
+  "pipe_name": "\\\\.\\pipe\\Cyberpunk2077_Trainer",
+  "metadata_version": 1,
+  "updated_at": "2026-12-28T23:34:32.094Z",
+  "cheats": [
+    {
+      "id": "inf_health",
+      "name": "Vida Infinita (Infinite Health)",
+      "hotkey": "NUMPAD 1",
+      "type": "toggle",
+      "enabled": false,
+      "category": "Jogador",
+      "description": "",
+      "name_en": "Infinite Health",
+      "category_en": "Player",
+      "description_en": ""
+    },
+    {
+      "id": "inf_stamina",
+      "name": "Stamina Infinita (Infinite Stamina)",
+      "hotkey": "NUMPAD 2",
+      "type": "toggle",
+      "enabled": false,
+      "category": "Jogador",
+      "description": "",
+      "name_en": "Infinite Stamina",
+      "category_en": "Player",
+      "description_en": ""
+    },
+    {
+      "id": "inf_ram",
+      "name": "RAM Infinita (Infinite RAM)",
+      "hotkey": "ALT+NUMPAD 1",
+      "type": "toggle",
+      "enabled": false,
+      "category": "Jogador",
+      "description": "",
+      "name_en": "Infinite RAM",
+      "category_en": "Player",
+      "description_en": ""
+    },
+    {
+      "id": "super_accuracy",
+      "name": "Super Precisão (Super Accuracy)",
+      "hotkey": "NUMPAD 8",
+      "type": "toggle",
+      "enabled": false,
+      "category": "Combate",
+      "description": "",
+      "name_en": "Super Accuracy",
+      "category_en": "Combat",
+      "description_en": ""
+    },
+    {
+      "id": "no_recoil",
+      "name": "Sem Recuo (No Recoil)",
+      "hotkey": "NUMPAD 9",
+      "type": "toggle",
+      "enabled": false,
+      "category": "Combate",
+      "description": "",
+      "name_en": "No Recoil",
+      "category_en": "Combat",
+      "description_en": ""
+    },
+    {
+      "id": "stealth_mode",
+      "name": "Modo Furtivo (Stealth Mode)",
+      "hotkey": "NUMPAD -",
+      "type": "toggle",
+      "enabled": false,
+      "category": "Jogador",
+      "description": "",
+      "name_en": "Stealth Mode",
+      "category_en": "Player",
+      "description_en": ""
+    }
+  ]
+}
