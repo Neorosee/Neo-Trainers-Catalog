@@ -1,5 +1,13 @@
 [
   {
+    "id": "cyberpunk_2077",
+    "title": "Cyberpunk 2077",
+    "config_url": "https://raw.githubusercontent.com/Neorosee/Neo-Trainers-Catalog/main/metadata/cyberpunk_2077.json",
+    "cheat_count": 6,
+    "metadata_version": 1,
+    "updated_at": "2026-12-28T23:34:32.094Z"
+  },
+  {
     "id": "gta_vcdefinitive",
     "title": "Grand Theft Auto: Vice City Definitive Edition",
     "config_url": "https://raw.githubusercontent.com/Neorosee/Neo-Trainers-Catalog/main/metadata/gta_vcdefinitive.json",
