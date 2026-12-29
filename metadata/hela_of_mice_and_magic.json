@@ -14,7 +14,7 @@
   "cheats": [
     {
       "id": "save_pos",
-      "name": "Salvar Posição (Save Location)",
+      "name": "Salvar Posição",
       "hotkey": "F5",
       "type": "action",
       "actionText": "Salvar",
