@@ -199,7 +199,7 @@
     },
     {
       "id": "fly_mode",
-      "name": "Modo Voar (Fly Mode)",
+      "name": "Modo Voar",
       "name_en": "Fly Mode",
       "hotkey": "ALT+NUMPAD 3",
       "type": "toggle",
@@ -211,7 +211,7 @@
     },
     {
       "id": "fly_height_up",
-      "name": "Subir Altura (Fly)",
+      "name": "Subir Altura",
       "name_en": "Fly Height Up",
       "hotkey": "ALT+NUMPAD 4",
       "type": "action",
@@ -225,7 +225,7 @@
     },
     {
       "id": "fly_height_down",
-      "name": "Descer Altura (Fly)",
+      "name": "Descer Altura",
       "name_en": "Fly Height Down",
       "hotkey": "ALT+NUMPAD 5",
       "type": "action",
