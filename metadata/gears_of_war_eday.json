@@ -14,7 +14,7 @@
   "cheats": [
     {
       "id": "inf_health",
-      "name": "Vida Infinita (Infinite Health)",
+      "name": "Vida Infinita",
       "hotkey": "NUMPAD 1",
       "type": "toggle",
       "enabled": false,
@@ -26,7 +26,7 @@
     },
     {
       "id": "inf_companions_health",
-      "name": "Vida Infinita para Aliados (Infinite Companions Health)",
+      "name": "Vida Infinita para Aliados",
       "hotkey": "NUMPAD 3",
       "type": "toggle",
       "enabled": false,
@@ -38,7 +38,7 @@
     },
     {
       "id": "inf_ammo",
-      "name": "Munição Infinita (Infinite Ammo)",
+      "name": "Munição Infinita",
       "hotkey": "NUMPAD 8",
       "type": "toggle",
       "enabled": false,
@@ -50,7 +50,7 @@
     },
     {
       "id": "no_reload",
-      "name": "Sem Recarga (No Reload)",
+      "name": "Sem Recarga",
       "hotkey": "NUMPAD 9",
       "type": "toggle",
       "enabled": false,
@@ -62,7 +62,7 @@
     },
     {
       "id": "inf_grenades",
-      "name": "Granadas Infinitas (Infinite Grenades)",
+      "name": "Granadas Infinitas",
       "hotkey": "NUMPAD 0",
       "type": "toggle",
       "enabled": false,
@@ -74,7 +74,7 @@
     },
     {
       "id": "instant_reload",
-      "name": "Recarga Instantânea (Instant Reload)",
+      "name": "Recarga Instantânea",
       "hotkey": "F1",
       "type": "toggle",
       "enabled": false,
@@ -86,7 +86,7 @@
     },
     {
       "id": "rapid_fire",
-      "name": "Tiro Rápido (Rapid Fire)",
+      "name": "Tiro Rápido",
       "hotkey": "F2",
       "type": "toggle",
       "enabled": false,
@@ -98,7 +98,7 @@
     },
     {
       "id": "super_accuracy",
-      "name": "Precisão Máxima (Super Accuracy / No Spread)",
+      "name": "Precisão Máxima",
       "hotkey": "F4",
       "type": "toggle",
       "enabled": false,
@@ -110,7 +110,7 @@
     },
     {
       "id": "no_recoil",
-      "name": "Sem Recuo (No Recoil)",
+      "name": "Sem Recuo",
       "hotkey": "F5",
       "type": "toggle",
       "enabled": false,
@@ -122,7 +122,7 @@
     },
     {
       "id": "no_overheat",
-      "name": "Sem Superaquecimento (No Weapon Overheat)",
+      "name": "Sem Superaquecimento",
       "hotkey": "F6",
       "type": "toggle",
       "enabled": false,
@@ -158,7 +158,7 @@
     },
     {
       "id": "spawn_weapon",
-      "name": "Gerar Arma (Weapon Spawner)",
+      "name": "Gerar Arma",
       "hotkey": "F7",
       "type": "action_input",
       "actionText": "GERAR",
@@ -178,7 +178,7 @@
     },
     {
       "id": "instant_cooldown",
-      "name": "Recarga de Habilidade Instantânea (Instant Gear Cooldown)",
+      "name": "Recarga de Habilidade Instantânea",
       "hotkey": "NUMPAD 7",
       "type": "toggle",
       "enabled": false,
@@ -202,7 +202,7 @@
     },
     {
       "id": "damage_multiplier",
-      "name": "Multiplicador de Dano (Damage Multiplier)",
+      "name": "Multiplicador de Dano",
       "hotkey": "NUMPAD 5",
       "hotkeyUp": "Shift+F2",
       "hotkeyDown": "Ctrl+F2",
@@ -220,7 +220,7 @@
     },
     {
       "id": "defense_multiplier",
-      "name": "Multiplicador de Defesa (Defense Multiplier)",
+      "name": "Multiplicador de Defesa",
       "hotkey": "NUMPAD 6",
       "hotkeyUp": "Shift+F3",
       "hotkeyDown": "Ctrl+F3",
@@ -238,7 +238,7 @@
     },
     {
       "id": "set_fov",
-      "name": "Campo de Visão (Set FOV)",
+      "name": "Campo de Visão",
       "hotkey": "F3",
       "hotkeyUp": "Shift+F4",
       "hotkeyDown": "Ctrl+F4",
@@ -256,7 +256,7 @@
     },
     {
       "id": "move_speed",
-      "name": "Velocidade de Movimento (Move Speed)",
+      "name": "Velocidade de Movimento",
       "hotkey": "NUMPAD 2",
       "hotkeyUp": "Shift+F1",
       "hotkeyDown": "Ctrl+F1",
