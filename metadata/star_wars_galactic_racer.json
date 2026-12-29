@@ -14,7 +14,7 @@
   "cheats": [
     {
       "id": "infinite_vehicle_health",
-      "name": "Vida Infinita do Veículo (Infinite Vehicle Health)",
+      "name": "Vida Infinita do Veículo",
       "hotkey": "NUMPAD 1",
       "type": "toggle",
       "enabled": false,
