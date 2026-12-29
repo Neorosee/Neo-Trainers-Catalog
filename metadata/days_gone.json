@@ -308,7 +308,7 @@
     },
     {
       "id": "max_trust",
-      "name": "Confiança Máxima (Max Trust)",
+      "name": "Confiança Máxima",
       "name_en": "Max Trust",
       "hotkey": "Ctrl+NUMPAD 5",
       "type": "toggle",
