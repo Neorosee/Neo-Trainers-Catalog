@@ -14,7 +14,7 @@
   "cheats": [
     {
       "id": "inf_ammo",
-      "name": "Munição Infinita (Infinite Ammo)",
+      "name": "Munição Infinita",
       "hotkey": "NUMPAD 1",
       "type": "toggle",
       "enabled": false,
@@ -26,7 +26,7 @@
     },
     {
       "id": "no_reload",
-      "name": "Sem Recarga (No Reload)",
+      "name": "Sem Recarga",
       "hotkey": "NUMPAD 2",
       "type": "toggle",
       "enabled": false,
