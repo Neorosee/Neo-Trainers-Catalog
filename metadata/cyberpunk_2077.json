@@ -12,8 +12,8 @@
   "dll_asset_name": "Cyberpunk2077Mod.dll",
   "sha256": "bypass",
   "pipe_name": "\\\\.\\pipe\\Cyberpunk2077_Trainer",
-  "metadata_version": 1,
-  "updated_at": "2026-12-28T23:34:32.094Z",
+  "metadata_version": 2,
+  "updated_at": "2026-12-29T00:49:24.767Z",
   "cheats": [
     {
       "id": "inf_health",
@@ -85,6 +85,30 @@
       "description": "",
       "name_en": "Stealth Mode",
       "category_en": "Player",
+      "description_en": ""
+    },
+    {
+      "id": "inf_items",
+      "name": "Itens/Munição Ilimitados",
+      "hotkey": "NUMPAD 3",
+      "type": "toggle",
+      "enabled": false,
+      "category": "Inventário",
+      "description": "",
+      "name_en": "Infinite Items/Ammo",
+      "category_en": "Inventory",
+      "description_en": ""
+    },
+    {
+      "id": "items_no_decrease",
+      "name": "Itens Não Diminuem",
+      "hotkey": "NUMPAD 4",
+      "type": "toggle",
+      "enabled": false,
+      "category": "Inventário",
+      "description": "",
+      "name_en": "Items Won't Decrease",
+      "category_en": "Inventory",
       "description_en": ""
     }
   ]
