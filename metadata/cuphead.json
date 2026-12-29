@@ -1,0 +1,103 @@
+{
+  "id": "cuphead",
+  "title": "Cuphead",
+  "steam_appid": 268910,
+  "process_name": "Cuphead.exe",
+  "version": "1.0.0",
+  "cover_url": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/268910/library_600x900_2x.jpg",
+  "poster_url": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/268910/library_600x900_2x.jpg",
+  "banner_url": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/268910/library_hero_2x.jpg",
+  "header_url": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/268910/header.jpg?t=1709068852",
+  "dll_url": "https://api.github.com/repos/Neorosee/Neo-Trainers-DLLS/releases/tags/V1.0.0",
+  "dll_asset_name": "CupheadMod.dll",
+  "sha256": "bypass",
+  "pipe_name": "\\\\.\\pipe\\Cuphead_Trainer",
+  "metadata_version": 1,
+  "updated_at": "2026-12-29T10:02:36.949Z",
+  "cheats": [
+    {
+      "id": "godmode",
+      "name": "Modo Deus",
+      "hotkey": "NUMPAD 1",
+      "type": "toggle",
+      "enabled": false,
+      "category": "Jogador",
+      "description": "",
+      "name_en": "God Mode",
+      "category_en": "Player",
+      "description_en": ""
+    },
+    {
+      "id": "inf_health",
+      "name": "Vida Ilimitada",
+      "hotkey": "NUMPAD 2",
+      "type": "toggle",
+      "enabled": false,
+      "category": "Jogador",
+      "description": "",
+      "name_en": "Infinite Health",
+      "category_en": "Player",
+      "description_en": ""
+    },
+    {
+      "id": "inf_super",
+      "name": "Super Ilimitado",
+      "hotkey": "NUMPAD 3",
+      "type": "toggle",
+      "enabled": false,
+      "category": "Combate",
+      "description": "",
+      "name_en": "Infinite Super",
+      "category_en": "Combat",
+      "description_en": ""
+    },
+    {
+      "id": "inf_coins",
+      "name": "Moedas Ilimitadas",
+      "hotkey": "NUMPAD 4",
+      "type": "toggle",
+      "enabled": false,
+      "category": "Inventário",
+      "description": "",
+      "name_en": "Infinite Coins",
+      "category_en": "Inventory",
+      "description_en": ""
+    },
+    {
+      "id": "inf_jump",
+      "name": "Pulo / Dash no Ar Ilimitado",
+      "hotkey": "NUMPAD 5",
+      "type": "toggle",
+      "enabled": false,
+      "category": "Movimentação",
+      "description": "",
+      "name_en": "Infinite Air Jump / Dash",
+      "category_en": "Movement",
+      "description_en": ""
+    },
+    {
+      "id": "fast_parry",
+      "name": "Parry Automático / Sem Recarga",
+      "hotkey": "NUMPAD 6",
+      "type": "toggle",
+      "enabled": false,
+      "category": "Combate",
+      "description": "",
+      "name_en": "Auto Parry / No Cooldown",
+      "category_en": "Combat",
+      "description_en": ""
+    },
+    {
+      "id": "one_hit_kill",
+      "name": "Morte em Um Golpe",
+      "hotkey": "NUMPAD 7",
+      "type": "toggle",
+      "enabled": false,
+      "category": "Combate",
+      "description": "",
+      "name_en": "One Hit Kill",
+      "category_en": "Combat",
+      "description_en": ""
+    }
+  ]
+}
