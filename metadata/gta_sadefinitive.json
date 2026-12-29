@@ -138,7 +138,7 @@
     },
     {
       "id": "give_weapon_set_1",
-      "name": "Kit de Armas 1 (Thug's Tools)",
+      "name": "Kit de Armas 1",
       "hotkey": "F4",
       "type": "action",
       "actionText": "DAR",
@@ -151,7 +151,7 @@
     },
     {
       "id": "give_weapon_set_2",
-      "name": "Kit de Armas 2 (Nutter Tools)",
+      "name": "Kit de Armas 2",
       "hotkey": "F5",
       "type": "action",
       "actionText": "DAR",
@@ -164,7 +164,7 @@
     },
     {
       "id": "give_weapon_set_3",
-      "name": "Kit de Armas 3 (Professional Tools)",
+      "name": "Kit de Armas 3",
       "hotkey": "F6",
       "type": "action",
       "actionText": "DAR",
