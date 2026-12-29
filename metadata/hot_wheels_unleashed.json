@@ -14,7 +14,7 @@
   "cheats": [
     {
       "id": "infinite_boost",
-      "name": "Impulso Ilimitado (Infinite Boost)",
+      "name": "Impulso Ilimitado",
       "hotkey": "NUMPAD 1",
       "type": "toggle",
       "enabled": false,
@@ -26,7 +26,7 @@
     },
     {
       "id": "freeze_timer",
-      "name": "Congelar Tempo da Corrida (Freeze Race Timer)",
+      "name": "Congelar Tempo da Corrida",
       "hotkey": "NUMPAD 2",
       "type": "toggle",
       "enabled": false,
@@ -38,7 +38,7 @@
     },
     {
       "id": "empty_opponents_boost",
-      "name": "Esvaziar Impulso dos Oponentes (Empty Opponents Boost)",
+      "name": "Esvaziar Impulso dos Oponentes",
       "hotkey": "NUMPAD 3",
       "type": "toggle",
       "enabled": false,
@@ -50,7 +50,7 @@
     },
     {
       "id": "slow_opponents",
-      "name": "Reduzir a Velocidade dos Oponentes (Slow Down Opponents)",
+      "name": "Reduzir a Velocidade dos Oponentes",
       "hotkey": "NUMPAD 4",
       "type": "toggle",
       "enabled": false,
