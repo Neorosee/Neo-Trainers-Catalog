@@ -14,7 +14,7 @@
   "cheats": [
     {
       "id": "inf_jump",
-      "name": "Pulo Infinito (Infinite Jump)",
+      "name": "Pulo Infinito",
       "hotkey": "NUMPAD 1",
       "type": "toggle",
       "enabled": false,
@@ -26,7 +26,7 @@
     },
     {
       "id": "inf_stamina",
-      "name": "Stamina Infinita (Infinite Stamina)",
+      "name": "Stamina Infinita",
       "hotkey": "NUMPAD 2",
       "type": "toggle",
       "enabled": false,
@@ -38,7 +38,7 @@
     },
     {
       "id": "inf_oxygen",
-      "name": "Oxigênio Infinito (Infinite Oxygen)",
+      "name": "Oxigênio Infinito",
       "hotkey": "NUMPAD 3",
       "type": "toggle",
       "enabled": false,
@@ -98,7 +98,7 @@
     },
     {
       "id": "one_hit_kill",
-      "name": "Abate com 1 Golpe (One Hit Kill)",
+      "name": "Abate com 1 Golpe",
       "hotkey": "NUMPAD 0",
       "type": "toggle",
       "enabled": false,
