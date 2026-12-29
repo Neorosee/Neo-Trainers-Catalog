@@ -38,7 +38,7 @@
     },
     {
       "id": "set_item_on_hand",
-      "name": "Edit Selected Item (On Hand)",
+      "name": "Edit Selected Item",
       "hotkey": "Ctrl+NUMPAD 4",
       "type": "action_input",
       "actionText": "APPLY",
@@ -54,7 +54,7 @@
     },
     {
       "id": "set_item_in_storage",
-      "name": "Edit Selected Item (In Storage)",
+      "name": "Edit Selected Item",
       "hotkey": "Ctrl+NUMPAD 5",
       "type": "action_input",
       "actionText": "APPLY",
