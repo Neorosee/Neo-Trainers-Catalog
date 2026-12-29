@@ -1,5 +1,13 @@
 [
   {
+    "id": "cuphead",
+    "title": "Cuphead",
+    "config_url": "https://raw.githubusercontent.com/Neorosee/Neo-Trainers-Catalog/main/metadata/cuphead.json",
+    "cheat_count": 7,
+    "metadata_version": 1,
+    "updated_at": "2026-12-29T10:02:36.949Z"
+  },
+  {
     "id": "cyberpunk_2077",
     "title": "Cyberpunk 2077",
     "config_url": "https://raw.githubusercontent.com/Neorosee/Neo-Trainers-Catalog/main/metadata/cyberpunk_2077.json",
