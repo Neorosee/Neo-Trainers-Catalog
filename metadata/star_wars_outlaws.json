@@ -26,7 +26,7 @@
     },
     {
       "id": "inf_health",
-      "name": "Vida Ilimitada (Infinite Health)",
+      "name": "Vida Ilimitada",
       "hotkey": "NUMPAD 2",
       "type": "toggle",
       "enabled": false,
@@ -38,7 +38,7 @@
     },
     {
       "id": "inf_bacta",
-      "name": "Frascos de Bacta Ilimitados (Infinite Bacta Vials)",
+      "name": "Frascos de Bacta Ilimitados",
       "hotkey": "NUMPAD 3",
       "type": "toggle",
       "enabled": false,
@@ -50,7 +50,7 @@
     },
     {
       "id": "inf_grenades",
-      "name": "Granadas Ilimitadas (Infinite Grenades)",
+      "name": "Granadas Ilimitadas",
       "hotkey": "NUMPAD 4",
       "type": "toggle",
       "enabled": false,
@@ -62,7 +62,7 @@
     },
     {
       "id": "inf_adrenaline",
-      "name": "Adrenalina Ilimitada (Infinite Adrenaline)",
+      "name": "Adrenalina Ilimitada",
       "hotkey": "NUMPAD 5",
       "type": "toggle",
       "enabled": false,
@@ -74,7 +74,7 @@
     },
     {
       "id": "no_overheat",
-      "name": "Sem Superaquecimento (Weapon No Overheat)",
+      "name": "Sem Superaquecimento",
       "hotkey": "NUMPAD 6",
       "type": "toggle",
       "enabled": false,
@@ -86,7 +86,7 @@
     },
     {
       "id": "stun_instant_cd",
-      "name": "Stun Shot Sem Recarga (Instant Cooldown)",
+      "name": "Stun Shot Sem Recarga",
       "hotkey": "NUMPAD 7",
       "type": "toggle",
       "enabled": false,
@@ -98,7 +98,7 @@
     },
     {
       "id": "stealth_mode",
-      "name": "Modo Furtivo (Stealth Mode)",
+      "name": "Modo Furtivo",
       "hotkey": "NUMPAD 8",
       "type": "toggle",
       "enabled": false,
@@ -122,7 +122,7 @@
     },
     {
       "id": "damage_multiplier",
-      "name": "Multiplicador de Dano (Damage Multiplier)",
+      "name": "Multiplicador de Dano",
       "hotkeyUp": "Shift+F1",
       "hotkeyDown": "Ctrl+F1",
       "type": "slider",
@@ -139,7 +139,7 @@
     },
     {
       "id": "defense_multiplier",
-      "name": "Multiplicador de Defesa (Defense Multiplier)",
+      "name": "Multiplicador de Defesa",
       "hotkeyUp": "Shift+F2",
       "hotkeyDown": "Ctrl+F2",
       "type": "slider",
@@ -168,7 +168,7 @@
     },
     {
       "id": "ship_inf_health",
-      "name": "Vida Ilimitada da Nave (Spaceship)",
+      "name": "Vida Ilimitada da Nave",
       "hotkey": "Alt+NUMPAD 2",
       "type": "toggle",
       "enabled": false,
@@ -180,7 +180,7 @@
     },
     {
       "id": "ship_inf_shield",
-      "name": "Escudo Ilimitado da Nave (Spaceship Shield)",
+      "name": "Escudo Ilimitado da Nave",
       "hotkey": "Alt+NUMPAD 3",
       "type": "toggle",
       "enabled": false,
@@ -204,7 +204,7 @@
     },
     {
       "id": "move_speed",
-      "name": "Velocidade de Movimento (Movement Speed)",
+      "name": "Velocidade de Movimento",
       "hotkeyUp": "Shift+F3",
       "hotkeyDown": "Ctrl+F3",
       "type": "slider",
@@ -221,7 +221,7 @@
     },
     {
       "id": "jump_height",
-      "name": "Altura do Pulo (Jump Height)",
+      "name": "Altura do Pulo",
       "hotkeyUp": "Shift+F4",
       "hotkeyDown": "Ctrl+F4",
       "type": "slider",
@@ -238,7 +238,7 @@
     },
     {
       "id": "save_location",
-      "name": "Salvar Localização (Save Location)",
+      "name": "Salvar Localização",
       "hotkey": "Alt+NUMPAD 7",
       "type": "action",
       "isAction": true,
@@ -266,7 +266,7 @@
     },
     {
       "id": "undo_teleport",
-      "name": "Desfazer Teleporte (Undo Teleport)",
+      "name": "Desfazer Teleporte",
       "hotkey": "Alt+NUMPAD 9",
       "type": "action",
       "isAction": true,
@@ -280,7 +280,7 @@
     },
     {
       "id": "edit_money",
-      "name": "Definir Créditos (Credits)",
+      "name": "Definir Créditos",
       "hotkey": "Ctrl+NUMPAD 1",
       "type": "action_input",
       "actionText": "APPLY",
