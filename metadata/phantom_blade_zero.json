@@ -220,7 +220,7 @@
       "step": 1,
       "id": "edit_remaining_days",
       "actionText": "APLICAR",
-      "defaultValue": 66,
+      "defaultValue": 0,
       "category_en": "Player",
       "name": "Editar Dias Restantes",
       "type": "action_input",
@@ -231,13 +231,13 @@
       "min": 0,
       "category": "Jogador",
       "description_en": "",
-      "value": 66
+      "value": 0
     },
     {
       "step": 1000,
       "id": "edit_consciousness_dust",
       "actionText": "APLICAR",
-      "defaultValue": 99999,
+      "defaultValue": 0,
       "category_en": "Player",
       "name": "Editar Poeira da Consciência",
       "type": "action_input",
@@ -248,7 +248,7 @@
       "min": 0,
       "category": "Jogador",
       "description_en": "",
-      "value": 99999
+      "value": 0
     },
     {
       "id": "medicines_no_dec",
@@ -302,7 +302,7 @@
       "step": 1,
       "id": "edit_selected_item_amount",
       "actionText": "APLICAR",
-      "defaultValue": 99,
+      "defaultValue": 1,
       "category_en": "Items",
       "name": "Editar Quantidade do Item Selecionado",
       "type": "action_input",
@@ -313,7 +313,7 @@
       "min": 1,
       "category": "Itens",
       "description_en": "",
-      "value": 99
+      "value": 1
     },
     {
       "step": 0.25,
